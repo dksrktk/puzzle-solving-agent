@@ -1,0 +1,49 @@
+{
+  "model": "gpt-6.2-astra",
+  "carry_notes": false,
+  "runs": [
+    {
+      "status": "output_budget",
+      "solved": false,
+      "stop_reason": "output_budget",
+      "vertices": 256,
+      "faces": 217,
+      "edges": 472,
+      "input_tokens": 74794,
+      "output_tokens": 16384,
+      "cached_tokens": 47163,
+      "reasoning_tokens": 15679,
+      "model_calls": 4,
+      "tool_calls": 3,
+      "mark_calls": 1,
+      "mark_edge_edits": 50,
+      "restore_calls": 0,
+      "restored_edges": 0,
+      "invalid_tool_calls": 0,
+      "failed_submissions": 0,
+      "reasoning_summary_items": 1,
+      "assigned": 50,
+      "correct_assigned": 50,
+      "incorrect_assigned": 0,
+      "submitted_edge_accuracy": 0.6122881355932204,
+      "seconds": 394.844,
+      "notes_tokens": 215,
+      "error": null,
+      "config": {
+        "model": "gpt-6.2-astra",
+        "reasoning": "high",
+        "reasoning_summary": "auto",
+        "output_token_budget": 16384,
+        "input_token_stop_threshold": 200000,
+        "max_calls": 60,
+        "per_call_output_limit": 16384,
+        "seconds": 900,
+        "note_budget": 2048,
+        "encoding": "o200k_base",
+        "puzzle_sha256": "ee5fe24219fbc6e96f7d61eb22aa28fc6392fd4134cb98386279aae1028a16a5"
+      }
+    }
+  ],
+  "solved": 0,
+  "total": 1
+}

@@ -1,0 +1,6 @@
+{
+  "model": "gpt-6.2-astra",
+  "input_sha256": "597086ee30c07d7f3795dd0c50fba7f3b4612b265a47fef625a955e5f861d990",
+  "max_output_tokens": 4096,
+  "note": "All four arms use the same second-call history, instructions and tools. No returned actions are executed."
+}

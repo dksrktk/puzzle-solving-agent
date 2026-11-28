@@ -1,0 +1,28 @@
+{
+  "arm": "json-auto",
+  "status": "completed",
+  "incomplete_details": null,
+  "usage": {
+    "input_tokens": 16209,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 15964
+    },
+    "output_tokens": 764,
+    "output_tokens_details": {
+      "reasoning_tokens": 714
+    },
+    "total_tokens": 16973
+  },
+  "final_summary_count": 0,
+  "stream_summary_count": 0,
+  "final_summary_chars": 0,
+  "stream_summary_chars": 0,
+  "event_counts": {},
+  "error": null,
+  "seconds": 28.625
+}

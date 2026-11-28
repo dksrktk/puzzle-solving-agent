@@ -1,0 +1,10 @@
+모델의 진행 메시지 — API 추론 요약과 별도입니다.
+
+=== 호출 1 · 108.5초 ===
+I’ve assigned each face to the inside or outside of a candidate loop. I’ll mark the edges between the two regions, then check that they form a single loop.
+
+=== 호출 2 · 111.5초 ===
+The marked edges have no local violations. I’ll submit the 56-edge loop for the final check.
+
+=== 호출 3 · 113.9초 ===
+Solved and submitted successfully. The 56 selected edges form one closed loop and satisfy every numbered clue.

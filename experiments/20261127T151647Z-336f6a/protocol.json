@@ -1,0 +1,135 @@
+{
+  "instructions": "Solve the supplied loop puzzle using the available tools, within the stated budget.\nEach numbered face must have exactly that many of its boundary edges selected. Blank faces have no count constraint.\nSelected edges must form exactly one nonempty closed loop with no branching or self-touching. At each vertex the number\nof selected incident edges is zero or two. Edges may be line, cross (unused), or unknown. On submission only line edges\nare selected; unknown edges count as unused. All IDs are zero-based indices. Coordinates and face boundary lists describe\nthe board. Use mark to make any number of simultaneous changes, including erasures. After each batch the environment\nreports locally impossible face counts or vertex degrees; these changes are retained for you to edit. It does not tell\nyou whether a locally valid choice agrees with the hidden solution. You may use the free notes and named board checkpoints.\nRestoring a checkpoint changes only the board, not notes, conversation, prior feedback, or the budget.\nNo calculator, solver, code execution, file access or external information tool is available. Submit your completed loop.\nAfter a successful submission you may update your free notes once, then stop.",
+  "tools": [
+    {
+      "type": "function",
+      "name": "observe",
+      "description": "Read the board or listed faces and their incident edges; null means the whole board.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "face_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "integer"
+            }
+          }
+        },
+        "required": [
+          "face_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "mark",
+      "description": "Apply all changes together, then report visible local rule violations. Changes remain even if invalid.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "updates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "edge": {
+                  "type": "integer"
+                },
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "unknown",
+                    "cross",
+                    "line"
+                  ]
+                }
+              },
+              "required": [
+                "edge",
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "updates"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "write_notes",
+      "description": "Replace your free notes. An oversized note is rejected, not truncated.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "checkpoint",
+      "description": "Save the current board under a new name.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "restore",
+      "description": "Restore only the board. Notes, conversation, feedback and spent budget remain.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "submit",
+      "description": "Check whether the selected lines form a correct complete solution. Failure does not end the puzzle.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "note": "Exported after the batch; prompt and tool schemas are unchanged from the run."
+}

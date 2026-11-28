@@ -1,0 +1,11 @@
+FINAL RESPONSE SUMMARIES
+
+
+
+STREAM SUMMARIES
+
+
+
+ASSISTANT MESSAGES
+
+I’ve used nearly full faces that meet at a vertex to force several stretches of the loop. I’m now tracking which faces lie inside and outside, so those deductions can propagate between stretches.

@@ -1,0 +1,36 @@
+{
+  "arm": "stream-detailed",
+  "status": "completed",
+  "incomplete_details": null,
+  "usage": {
+    "input_tokens": 16209,
+    "input_tokens_details": {
+      "cached_tokens": 15964,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2326,
+    "output_tokens_details": {
+      "reasoning_tokens": 2048
+    },
+    "total_tokens": 18535
+  },
+  "final_summary_count": 0,
+  "stream_summary_count": 0,
+  "final_summary_chars": 0,
+  "stream_summary_chars": 0,
+  "event_counts": {
+    "response.created": 1,
+    "response.in_progress": 1,
+    "response.output_item.added": 5,
+    "response.output_item.done": 5,
+    "response.function_call_arguments.delta": 263,
+    "response.function_call_arguments.done": 1,
+    "response.completed": 1
+  },
+  "error": null,
+  "seconds": 66.032
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.2-astra",
+  "input_sha256": "597086ee30c07d7f3795dd0c50fba7f3b4612b265a47fef625a955e5f861d990",
+  "max_output_tokens": 4096,
+  "followup": true,
+  "note": "Transport arms use identical input. Followup arms separately add a new user turn or a progress-update instruction. No returned actions are executed."
+}

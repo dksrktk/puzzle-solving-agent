@@ -1,0 +1,756 @@
+{
+  "vertices": [
+    [
+      0,
+      0
+    ],
+    [
+      1.05,
+      0.03
+    ],
+    [
+      2.02,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      -0.17,
+      1.04
+    ],
+    [
+      0.87,
+      0.83
+    ],
+    [
+      2.15,
+      1.12
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      2.03
+    ],
+    [
+      1.14,
+      2.18
+    ],
+    [
+      1.88,
+      1.91
+    ],
+    [
+      3,
+      2.05
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2.07,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      15
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      5,
+      9,
+      8,
+      4
+    ],
+    [
+      1,
+      2,
+      6,
+      5
+    ],
+    [
+      2,
+      3,
+      7,
+      6
+    ],
+    [
+      5,
+      6,
+      10,
+      9
+    ],
+    [
+      6,
+      7,
+      11,
+      10
+    ],
+    [
+      8,
+      9,
+      13,
+      12
+    ],
+    [
+      9,
+      10,
+      14,
+      13
+    ],
+    [
+      10,
+      11,
+      15
+    ],
+    [
+      10,
+      15,
+      14
+    ]
+  ],
+  "face_edges": [
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      2,
+      10,
+      14,
+      8,
+      1
+    ],
+    [
+      3,
+      6,
+      9,
+      4
+    ],
+    [
+      5,
+      7,
+      11,
+      6
+    ],
+    [
+      9,
+      12,
+      16,
+      10
+    ],
+    [
+      11,
+      13,
+      18,
+      12
+    ],
+    [
+      14,
+      17,
+      22,
+      15
+    ],
+    [
+      16,
+      19,
+      23,
+      17
+    ],
+    [
+      18,
+      21,
+      20
+    ],
+    [
+      20,
+      24,
+      19
+    ]
+  ],
+  "cycle_space_size": 1024,
+  "simple_cycles": 327,
+  "clues": {
+    "E": 3,
+    "F": 1,
+    "G": 2,
+    "I": 2
+  },
+  "solution_count": 1,
+  "solution_edges": [
+    0,
+    1,
+    3,
+    6,
+    8,
+    9,
+    10,
+    15,
+    16,
+    18,
+    21,
+    22,
+    23,
+    24
+  ],
+  "solution_mask": 31819595,
+  "clue_removal_solution_counts": {
+    "E": 11,
+    "F": 2,
+    "G": 2,
+    "I": 3
+  },
+  "basic_fixed": 0,
+  "pair_fixed": 25,
+  "edge_count": 25,
+  "basic_state": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "pair_state": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "basic_trace": [],
+  "pair_trace": [
+    {
+      "reason": "pair F+I",
+      "assignments": [
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "local_completions": 4
+    },
+    {
+      "reason": "face E",
+      "assignments": [
+        [
+          9,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 5",
+      "assignments": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 6",
+      "assignments": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 9",
+      "assignments": [
+        [
+          14,
+          0
+        ],
+        [
+          17,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "face G",
+      "assignments": [
+        [
+          22,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 8",
+      "assignments": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 13",
+      "assignments": [
+        [
+          23,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 4",
+      "assignments": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 0",
+      "assignments": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 1",
+      "assignments": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 2",
+      "assignments": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 3",
+      "assignments": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 7",
+      "assignments": [
+        [
+          13,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 11",
+      "assignments": [
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    {
+      "reason": "face I",
+      "assignments": [
+        [
+          20,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 10",
+      "assignments": [
+        [
+          19,
+          0
+        ]
+      ]
+    },
+    {
+      "reason": "vertex 14",
+      "assignments": [
+        [
+          24,
+          1
+        ]
+      ]
+    }
+  ],
+  "general_rule_checks": [
+    {
+      "low_sides": 3,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 3,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 3,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 3,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 3,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 3,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 4,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 5,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 6,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 7,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 3,
+      "valid_local_assignments": 2
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 4,
+      "valid_local_assignments": 3
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 5,
+      "valid_local_assignments": 4
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 6,
+      "valid_local_assignments": 5
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 7,
+      "valid_local_assignments": 6
+    },
+    {
+      "low_sides": 8,
+      "high_sides": 8,
+      "valid_local_assignments": 7
+    }
+  ],
+  "general_rule_counterexamples": 0
+}
