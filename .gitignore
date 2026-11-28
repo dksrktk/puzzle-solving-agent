@@ -1,0 +1,8 @@
+.deps/
+.token-cache/
+.electron-session/
+__pycache__/
+runs/
+.venv/
+*.key
+.env*
