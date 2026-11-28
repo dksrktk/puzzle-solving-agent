@@ -42,6 +42,15 @@ python summarize_runs.py runs/<batch-directory>
 
 ## 예비 결과
 
+217면 숫자 모드의 첫 시행을 총 65,536 생성 토큰까지 재개했지만 완성하지 못했다. 이후 새 시행 하나에 최대 8개 변씩 표시·국소 오류 우선 수정·짧은 진행 메시지 조건을 적용하자 41,543토큰에 해결했다. 꼭짓점 오류 4건은 모두 다음 행동에서 수정했고, 첫 제출에서 빠진 선 하나를 추가한 뒤 두 번째 제출에 성공했다. 두 조건은 재개 여부와 진행 메시지 지시도 달라 개별 효과를 분리한 통제 실험은 아니다.
+
+- [예산 확대 기록](experiments/budget-extension-r1/REPORT.md)
+- [소량 표시·오류 우선 수정 결과](experiments/incremental-repair-r1/REPORT.md) · [리플레이](experiments/incremental-repair-r1/replay.html)
+- [전체 개요 + 선택적 세부 관찰](experiments/selective-view-r1/REPORT.md): 동일한 표시·수정 조건에서 진행했으나 API 잔액 소진으로 22,448 생성 토큰에 중단되어 완성 여부는 판정 보류.
+- [Astra 서브에이전트 이어 풀기](experiments/subagent-astra-selective-r1/REPORT.md) · [리플레이](experiments/subagent-astra-selective-r1/replay.html): 선택적 관찰 기록과 표시를 이어받아 추가 45분 실행했지만 미완료. 도구 요청 60회, 변 변경 154회, 국소 오류 2건은 모두 다음 행동에서 해소. 생성 토큰은 미측정.
+- [시야 제한 해제 후 완성](experiments/subagent-astra-full-view-r1/REPORT.md) · [실패 원인 분석](experiments/subagent-astra-selective-r1/FAILURE_ANALYSIS.md): 같은 에이전트와 오답 보드를 유지한 채 전체 정보를 제공하자 추가 15.1분, 표시 20회로 해결했다. 시야 변경과 추가 시간이 함께 있는 연속 실행이다.
+- [Sol 6.2 전체 시야 실행](experiments/subagent-sol-full-view-r1/REPORT.md) · [리플레이](experiments/subagent-sol-full-view-r1/replay.html): Astra와 같은 시작 보드에서 30.4분, 표시 21회·변 변경 135회로 해결했다. 즉각적인 국소 오류는 없었다. Sol은 새 대화에서 시작해 공개 기록 일부를 읽었다.
+
 같은 47면·217면 보드를 각 입력 모드에서 한 번씩 비교했다. 두 모드 모두 진행 메시지를 요청했고 같은 모델·예산을 사용했다.
 
 | 보드 | 숫자-정보 모드 | 이미지 모드 |

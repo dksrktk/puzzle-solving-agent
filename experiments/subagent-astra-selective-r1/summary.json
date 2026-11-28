@@ -1,0 +1,31 @@
+{
+  "status": "time_budget_exhausted",
+  "solved": false,
+  "faces": 217,
+  "edges": 472,
+  "vertices": 256,
+  "seconds": 2700,
+  "model_calls": null,
+  "tool_calls": 60,
+  "mark_edge_edits": 154,
+  "restore_calls": 0,
+  "assigned": 270,
+  "correct_assigned": 212,
+  "incorrect_assigned": 58,
+  "config": {
+    "execution": "codex_subagent",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "input_mode": "selective",
+    "incremental": true,
+    "mark_limit": 8,
+    "repair_first": true,
+    "max_tool_calls": 159,
+    "seconds": 2700,
+    "generation_tokens_measured": false,
+    "prior_api_output_tokens": 22448
+  },
+  "last_action_seconds": 2651.596,
+  "generation_tokens": null,
+  "independent_submit_success": false
+}

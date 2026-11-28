@@ -1,0 +1,495 @@
+{
+  "initial_wrong": 30,
+  "inherited_fixed": 8,
+  "inherited_wrong_untouched": [
+    0,
+    1,
+    2,
+    4,
+    40,
+    42,
+    93,
+    94,
+    96,
+    107,
+    123,
+    137,
+    139,
+    154,
+    155,
+    158,
+    177,
+    185,
+    243,
+    244,
+    246,
+    274
+  ],
+  "final_wrong": 58,
+  "new_wrong_initially_unknown": [
+    38,
+    68,
+    69,
+    130,
+    133,
+    134,
+    162,
+    265,
+    294,
+    295,
+    321,
+    323,
+    324,
+    327,
+    344,
+    347,
+    350,
+    376,
+    380,
+    383,
+    384,
+    387,
+    404,
+    410,
+    417,
+    438,
+    440,
+    449
+  ],
+  "new_wrong_initially_correct": [
+    41,
+    64,
+    67,
+    97,
+    106,
+    131,
+    132,
+    163
+  ],
+  "observations": [
+    {
+      "request": 1,
+      "focus": [
+        132
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 2,
+      "focus": [
+        125
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 5,
+      "focus": [
+        151
+      ],
+      "new_faces": [
+        144
+      ],
+      "new_clues": [
+        144
+      ]
+    },
+    {
+      "request": 8,
+      "focus": [
+        104
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 9,
+      "focus": [
+        193
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 10,
+      "focus": [
+        106
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 11,
+      "focus": [
+        94
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 12,
+      "focus": [
+        93
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 13,
+      "focus": [
+        75
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 14,
+      "focus": [
+        186
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 15,
+      "focus": [
+        200
+      ],
+      "new_faces": [
+        178,
+        201
+      ],
+      "new_clues": []
+    },
+    {
+      "request": 16,
+      "focus": [
+        133
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 17,
+      "focus": [
+        99
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 18,
+      "focus": [
+        67
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 21,
+      "focus": [
+        73
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 22,
+      "focus": [
+        129
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 24,
+      "focus": [
+        127
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 25,
+      "focus": [
+        111
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 27,
+      "focus": [
+        121
+      ],
+      "new_faces": [
+        121
+      ],
+      "new_clues": [
+        121
+      ]
+    },
+    {
+      "request": 29,
+      "focus": [
+        91
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 30,
+      "focus": [
+        59
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 31,
+      "focus": [
+        95
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 32,
+      "focus": [
+        48
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 33,
+      "focus": [
+        165
+      ],
+      "new_faces": [
+        149,
+        165,
+        166,
+        172,
+        175
+      ],
+      "new_clues": [
+        149,
+        165
+      ]
+    },
+    {
+      "request": 35,
+      "focus": [
+        182
+      ],
+      "new_faces": [
+        159,
+        184
+      ],
+      "new_clues": [
+        184
+      ]
+    },
+    {
+      "request": 36,
+      "focus": [
+        191
+      ],
+      "new_faces": [
+        191
+      ],
+      "new_clues": []
+    },
+    {
+      "request": 37,
+      "focus": [
+        215
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 38,
+      "focus": [
+        211
+      ],
+      "new_faces": [
+        204,
+        216
+      ],
+      "new_clues": [
+        216
+      ]
+    },
+    {
+      "request": 40,
+      "focus": [
+        167
+      ],
+      "new_faces": [
+        167,
+        173
+      ],
+      "new_clues": [
+        167,
+        173
+      ]
+    },
+    {
+      "request": 44,
+      "focus": [
+        143
+      ],
+      "new_faces": [],
+      "new_clues": []
+    },
+    {
+      "request": 46,
+      "focus": [
+        185
+      ],
+      "new_faces": [
+        168,
+        174,
+        179,
+        185,
+        198,
+        203
+      ],
+      "new_clues": [
+        168,
+        198
+      ]
+    },
+    {
+      "request": 47,
+      "focus": [
+        158
+      ],
+      "new_faces": [
+        158
+      ],
+      "new_clues": [
+        158
+      ]
+    },
+    {
+      "request": 49,
+      "focus": [
+        199
+      ],
+      "new_faces": [
+        181,
+        190,
+        199,
+        209,
+        214
+      ],
+      "new_clues": [
+        199
+      ]
+    },
+    {
+      "request": 50,
+      "focus": [
+        189
+      ],
+      "new_faces": [
+        170,
+        189,
+        196,
+        202
+      ],
+      "new_clues": [
+        189,
+        196
+      ]
+    },
+    {
+      "request": 51,
+      "focus": [
+        188
+      ],
+      "new_faces": [
+        188
+      ],
+      "new_clues": [
+        188
+      ]
+    },
+    {
+      "request": 56,
+      "focus": [
+        58
+      ],
+      "new_faces": [],
+      "new_clues": []
+    }
+  ],
+  "no_new_faces_observations": 23,
+  "no_new_clues_observations": 25,
+  "unmet_clues_first_observed": [
+    {
+      "face": 3,
+      "clue": 3,
+      "lines": 2,
+      "first_observed_request": 0,
+      "prior_api": true
+    },
+    {
+      "face": 22,
+      "clue": 2,
+      "lines": 1,
+      "first_observed_request": 0,
+      "prior_api": true
+    },
+    {
+      "face": 43,
+      "clue": 1,
+      "lines": 0,
+      "first_observed_request": 0,
+      "prior_api": true
+    },
+    {
+      "face": 135,
+      "clue": 3,
+      "lines": 1,
+      "first_observed_request": null,
+      "prior_api": false
+    },
+    {
+      "face": 162,
+      "clue": 2,
+      "lines": 1,
+      "first_observed_request": null,
+      "prior_api": false
+    },
+    {
+      "face": 180,
+      "clue": 3,
+      "lines": 2,
+      "first_observed_request": null,
+      "prior_api": false
+    }
+  ],
+  "unseen_clues": [
+    135,
+    146,
+    162,
+    180,
+    183
+  ],
+  "checkpoint_scores": {
+    "forced": {
+      "assigned": 52,
+      "wrong": 0
+    }
+  },
+  "no_mark_interval_requests": [
+    7,
+    19
+  ],
+  "no_mark_interval_seconds": 685.0039381980896
+}

@@ -1,0 +1,115 @@
+{
+  "source_run": "20261128T042602Z-467c45/expanded-results-numeric-r1",
+  "first_mark_output_tokens": 224,
+  "first_mark_seconds": 9.125,
+  "maximum_mark_batch": 8,
+  "repair_events": [
+    {
+      "tool": 10,
+      "violations": [
+        {
+          "kind": "vertex_branch",
+          "vertex": 177,
+          "lines": 4
+        }
+      ],
+      "next_tool": "mark",
+      "cleared_on_next_tool": true,
+      "seconds": 31.734,
+      "changes": [
+        {
+          "edge": 307,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 336,
+          "before": 1,
+          "after": -1
+        }
+      ]
+    },
+    {
+      "tool": 14,
+      "violations": [
+        {
+          "kind": "vertex_branch",
+          "vertex": 181,
+          "lines": 4
+        }
+      ],
+      "next_tool": "mark",
+      "cleared_on_next_tool": true,
+      "seconds": 8.282,
+      "changes": [
+        {
+          "edge": 342,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 343,
+          "before": 1,
+          "after": -1
+        }
+      ]
+    },
+    {
+      "tool": 28,
+      "violations": [
+        {
+          "kind": "vertex_branch",
+          "vertex": 130,
+          "lines": 4
+        }
+      ],
+      "next_tool": "mark",
+      "cleared_on_next_tool": true,
+      "seconds": 4.953,
+      "changes": [
+        {
+          "edge": 218,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 245,
+          "before": 1,
+          "after": -1
+        }
+      ]
+    },
+    {
+      "tool": 35,
+      "violations": [
+        {
+          "kind": "vertex_branch",
+          "vertex": 121,
+          "lines": 3
+        }
+      ],
+      "next_tool": "mark",
+      "cleared_on_next_tool": true,
+      "seconds": 6.563,
+      "changes": [
+        {
+          "edge": 201,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 228,
+          "before": 1,
+          "after": -1
+        }
+      ]
+    }
+  ],
+  "successful_submit_output_tokens": 41508,
+  "successful_submit_seconds": 986.453,
+  "exact_reference_match": true,
+  "solution_lines": 220,
+  "crosses": 12,
+  "progress_messages": 51,
+  "note": "Research scores were never returned to the model. Export omits encrypted reasoning and API identifiers."
+}

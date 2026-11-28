@@ -4,11 +4,323 @@ from pathlib import Path
 import tempfile
 import unittest
 from harness import Puzzle,Environment,TOOLS,INSTRUCTIONS,PROGRESS_INSTRUCTION
-from run_harness import run_episode,read_stream
+from run_harness import run_episode,read_stream,latest_overview
 
 ROOT=Path(__file__).resolve().parent
 
 class HarnessTests(unittest.TestCase):
+    def test_subagent_bridge_filters_memory_and_enforces_session_actions(self):
+        from subagent_session import initialize,action
+        def fake(*args,**kwargs):
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':20},'output':[
+                {'type':'function_call','call_id':'one','name':'observe','arguments':'{"face_ids":[0]}'}]}
+        with tempfile.TemporaryDirectory() as folder:
+            old,out=Path(folder)/'old',Path(folder)/'bridge'
+            run_episode(ROOT/'results.json',old,'gpt-6.2-astra','',len,'o200k_base',budget=20,
+                        transport=fake,input_mode='selective',incremental=True)
+            initialize(old,out,ROOT/'results.json')
+            packet=(out/'solver-memory.json').read_text(encoding='utf-8')
+            for hidden in ('solution_edges','research_score','encrypted_content','correct_assigned'):
+                self.assertNotIn(hidden,packet)
+            result=action(out,{'id':1,'tool':'observe','arguments':{'face_ids':[3]},'progress':'Inspect another patch.'})
+            self.assertTrue(result['public']['ok'])
+            self.assertNotIn('research_only',result['public'])
+            self.assertNotIn('correct_assigned',result['public'])
+            reply=Path(result['reply_path']).read_text(encoding='utf-8')
+            self.assertNotIn('research_only',reply)
+            self.assertNotIn('correct_assigned',reply)
+            self.assertEqual(result['remaining_calls'],158)
+            with self.assertRaisesRegex(ValueError,'sequential'):
+                action(out,{'id':1,'tool':'submit','arguments':{},'progress':'Duplicate request.'})
+            known=json.loads((out/'session.json').read_text(encoding='utf-8'))['revealed_edges']
+            before=json.loads((out/'session.json').read_text(encoding='utf-8'))['state']
+            result=action(out,{'id':2,'tool':'mark','arguments':{'updates':[
+                {'edge':e,'state':'line'} for e in known[:9]]},'progress':'Oversized batch test.'})
+            self.assertFalse(result['public']['ok'])
+            self.assertEqual(json.loads((out/'session.json').read_text(encoding='utf-8'))['state'],before)
+            from replay import build_replay
+            build_replay(out)
+            progress=(out/'progress.txt').read_text(encoding='utf-8')
+            self.assertEqual(progress.count('Inspect another patch.'),1)
+            self.assertIn('Oversized batch test.',progress)
+            from subagent_session import unrestrict
+            full=Path(folder)/'full'
+            unrestrict(out,full,model='gpt-6.2-sol')
+            self.assertEqual(json.loads((full/'session.json').read_text(encoding='utf-8'))['config']['model'],'gpt-6.2-sol')
+            snapshot=json.loads((full/'full-view.json').read_text(encoding='utf-8'))
+            self.assertEqual(len(snapshot['faces']),len(self.p.faces))
+            self.assertEqual(len(snapshot['edges']),len(self.p.edges))
+            self.assertNotIn('solution_edges',json.dumps(snapshot))
+            self.assertEqual(json.loads((full/'session.json').read_text(encoding='utf-8'))['state'],before)
+            result=action(full,{'id':1,'tool':'observe','arguments':{'face_ids':None},'progress':'Full view.'})
+            self.assertEqual(len(result['public']['faces']),len(self.p.faces))
+            result=action(full,{'id':2,'tool':'mark','arguments':{'updates':[
+                {'edge':e,'state':'line'} for e in range(9)]},'progress':'Batch limit still applies.'})
+            self.assertFalse(result['public']['ok'])
+            self.assertEqual(json.loads((full/'session.json').read_text(encoding='utf-8'))['state'],before)
+
+    def test_latest_overview_keeps_all_text_and_does_not_mutate_history(self):
+        old={'type':'input_image','image_url':'old'};new={'type':'input_image','image_url':'new'}
+        history=[{'role':'user','content':[{'type':'input_text','text':'initial'},old]},
+                 {'type':'reasoning','encrypted_content':'opaque'},
+                 {'type':'function_call_output','call_id':'a','output':[
+                     {'type':'input_text','text':'local details'},old]},
+                 {'type':'function_call_output','call_id':'b','output':[
+                     {'type':'input_text','text':'action feedback'},new]}]
+        before=json.dumps(history)
+        result=latest_overview(history)
+        self.assertEqual(json.dumps(history),before)
+        self.assertEqual(result[0]['content'],[{'type':'input_text','text':'initial'}])
+        self.assertEqual(result[1],history[1])
+        self.assertEqual(result[2]['output'],[{'type':'input_text','text':'local details'}])
+        self.assertEqual(result[3],history[3])
+
+    def test_selective_resume_restores_observations_marks_and_images(self):
+        edge=self.p.face_edges[0][0]
+        actions=[('observe',{'face_ids':[0]}),('checkpoint',{'name':'clean'}),
+                 ('mark',{'updates':[{'edge':edge,'state':'line'}]})]
+        calls=[]
+        def initial(*args,**kwargs):
+            n=len(calls);calls.append(1)
+            output=[{'type':'reasoning','encrypted_content':'opaque','summary':[]}]
+            if n<len(actions):
+                name,arguments=actions[n]
+                output.append({'type':'function_call','call_id':str(n),'name':name,'arguments':json.dumps(arguments)})
+            return {'status':'completed' if n<len(actions) else 'incomplete',
+                'incomplete_details':{'reason':'max_output_tokens'},
+                'usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        resumed=[]
+        def continuation(key,path,payload,timeout):
+            resumed.append(1)
+            images=[p for x in payload['input'] for k in ('content','output') if isinstance(x.get(k),list)
+                    for p in x[k] if p.get('type')=='input_image']
+            self.assertEqual(len(images),1)
+            self.assertIn('local_details',json.dumps(payload))
+            self.assertNotIn('research_score',json.dumps(payload))
+            output=[] if len(resumed)>1 else [{'type':'function_call','call_id':'restore',
+                'name':'restore','arguments':'{"name":"clean"}'}]
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        with tempfile.TemporaryDirectory() as folder:
+            old,new=Path(folder)/'old',Path(folder)/'new'
+            run_episode(ROOT/'results.json',old,'fake','',len,'test',budget=80,transport=initial,
+                        input_mode='selective',incremental=True)
+            summary,_=run_episode(ROOT/'results.json',new,'fake','',len,'test',budget=200,resume=old,
+                        transport=continuation,input_mode='selective',incremental=True)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['assigned'],0)
+            self.assertEqual(summary['restore_calls'],1)
+            self.assertEqual(summary['output_tokens'],120)
+
+    def test_selective_observation_is_local_and_remembers_seen_edges(self):
+        from selective_view import SelectiveEnvironment
+        env=SelectiveEnvironment(Puzzle.read(ROOT/'expanded-results.json'),len,incremental=True)
+        env.execute('checkpoint',{'name':'empty'})
+        self.assertFalse({'faces','edges','vertices','clues'} & env.observe(None).keys())
+        self.assertFalse(env.execute('observe',{'face_ids':[0,216]})['ok'])
+        self.assertFalse(env.execute('observe',{'face_ids':[]})['ok'])
+        self.assertFalse(env.execute('mark',{'updates':[{'edge':0,'state':'line'}]})['ok'])
+        self.assertEqual(env.revealed_edges,set())
+        patch=env.observe([0])
+        expected={f for f,es in enumerate(env.puzzle.face_edges) if set(es)&set(env.puzzle.face_edges[0])}
+        self.assertEqual({f['id'] for f in patch['faces']},expected)
+        self.assertLess(len(patch['faces']),len(env.puzzle.faces))
+        seen=env.revealed_edges.copy()
+        unseen=next(e for e in range(len(env.state)) if e not in seen)
+        self.assertFalse(env.execute('mark',{'updates':[{'edge':unseen,'state':'line'}]})['ok'])
+        edge=next(iter(seen))
+        self.assertTrue(env.execute('mark',{'updates':[{'edge':edge,'state':'line'}]})['ok'])
+        env.execute('restore',{'name':'empty'})
+        self.assertEqual(env.revealed_edges,seen)
+        env.observe([216])
+        self.assertTrue(env.execute('mark',{'updates':[{'edge':edge,'state':'cross'}]})['ok'])
+
+    def test_overview_pixels_do_not_depend_on_clues(self):
+        from image_board import render_board
+        with tempfile.TemporaryDirectory() as folder:
+            a,b=Path(folder)/'a.png',Path(folder)/'b.png'
+            render_board(self.p,self.env.state,a,overview=True)
+            original=self.p.clues.copy()
+            self.p.clues={f:0 for f in range(len(self.p.faces))}
+            render_board(self.p,self.env.state,b,overview=True)
+            self.assertEqual(a.read_bytes(),b.read_bytes())
+            self.p.clues=original
+
+    def test_selective_runner_never_sends_full_details(self):
+        actions=[('observe',{'face_ids':None}),('observe',{'face_ids':[0]})]
+        calls=[]
+        def fake(key,path,payload,timeout):
+            calls.append(1)
+            first=payload['input'][0]['content']
+            if len(calls)==1:
+                self.assertEqual(first[1]['type'],'input_image')
+            self.assertNotIn('puzzle',json.loads(first[0]['text']))
+            self.assertIn('Only one center face',payload['instructions'])
+            outputs=[x['output'] for x in payload['input'] if x.get('type')=='function_call_output']
+            if outputs:
+                result=json.loads(outputs[0][0]['text'])
+                self.assertFalse({'faces','edges','vertices','clues'} & result.keys())
+            if len(outputs)>1:
+                detail=json.loads(outputs[1][0]['text'])
+                self.assertEqual(detail['focus_face'],0)
+                self.assertLess(len(detail['faces']),217)
+                self.assertEqual(outputs[1][1]['type'],'input_image')
+            if len(calls)>len(actions): output=[]
+            else:
+                name,args=actions[len(calls)-1]
+                output=[{'type':'function_call','call_id':str(len(calls)),'name':name,'arguments':json.dumps(args)}]
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        with tempfile.TemporaryDirectory() as folder:
+            summary,_=run_episode(ROOT/'expanded-results.json',Path(folder)/'run','fake','',len,'test',
+                input_mode='selective',incremental=True,transport=fake)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['model_calls'],3)
+
+    def test_incremental_limit_and_repair_gate(self):
+        env=Environment(self.p,len,incremental=True)
+        env.execute('checkpoint',{'name':'clean'})
+        original=env.state.copy()
+        result=env.execute('mark',{'updates':[{'edge':e,'state':'line'} for e in range(9)]})
+        self.assertFalse(result['ok'])
+        self.assertEqual(env.state,original)
+        bad_edges=self.p.incident[5][:3]
+        result=env.execute('mark',{'updates':[{'edge':e,'state':'line'} for e in bad_edges]})
+        self.assertTrue(result['ok'])
+        self.assertTrue(result['repair_required'])
+        bad_state=env.state.copy()
+        unrelated=next(e for e in range(len(env.state)) if e not in result['repair_edges'])
+        result=env.execute('mark',{'updates':[{'edge':bad_edges[0],'state':'unknown'},
+                                            {'edge':unrelated,'state':'line'}]})
+        self.assertFalse(result['ok'])
+        self.assertEqual(env.state,bad_state)
+        self.assertFalse(env.execute('submit',{})['ok'])
+        self.assertFalse(env.execute('checkpoint',{'name':'bad'})['ok'])
+        self.assertNotIn('bad',env.checkpoints)
+        self.assertTrue(env.execute('observe',{'face_ids':[0]})['repair_required'])
+        self.assertTrue(env.execute('write_notes',{'text':'repair next'})['ok'])
+        repaired=env.execute('mark',{'updates':[{'edge':e,'state':'unknown'} for e in bad_edges]})
+        self.assertTrue(repaired['ok'])
+        self.assertFalse(repaired['repair_required'])
+        env.execute('mark',{'updates':[{'edge':e,'state':'line'} for e in bad_edges]})
+        self.assertFalse(env.execute('restore',{'name':'clean'})['repair_required'])
+        self.assertEqual(env.state,original)
+
+    def test_incremental_runner_records_and_delivers_feedback(self):
+        actions=[('mark',{'updates':[{'edge':e,'state':'line'} for e in self.p.incident[5][:3]]}),
+                 ('submit',{}),('mark',{'updates':[{'edge':e,'state':'unknown'} for e in self.p.incident[5][:3]]})]
+        calls=[]
+        def fake(key,path,payload,timeout):
+            calls.append(1)
+            self.assertIn('repair_edges',payload['instructions'])
+            self.assertNotIn('any number of simultaneous changes',payload['instructions'])
+            schema=next(t for t in payload['tools'] if t['name']=='mark')
+            self.assertEqual(schema['parameters']['properties']['updates']['maxItems'],8)
+            if len(calls)==2:
+                result=json.loads(payload['input'][-1]['output'])
+                self.assertTrue(result['repair_required'])
+                self.assertNotIn('research_score',result)
+            if len(calls)>len(actions): output=[]
+            else:
+                name,args=actions[len(calls)-1]
+                output=[{'type':'function_call','call_id':str(len(calls)),'name':name,'arguments':json.dumps(args)}]
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        with tempfile.TemporaryDirectory() as folder:
+            summary,_=run_episode(ROOT/'results.json',Path(folder)/'run','fake','',len,'test',incremental=True,transport=fake)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['invalid_tool_calls'],1)
+            self.assertEqual(summary['assigned'],0)
+            self.assertEqual(summary['config']['mark_limit'],8)
+        self.assertNotIn('maxItems',TOOLS[1]['parameters']['properties']['updates'])
+
+    def test_resume_chain_keeps_usage_but_does_not_execute_truncated_calls(self):
+        calls=[]
+        def partial(*args,**kwargs):
+            calls.append(1)
+            return {'status':'incomplete','incomplete_details':{'reason':'max_output_tokens'},
+                    'usage':{'input_tokens':10,'output_tokens':20},'output':[
+                        {'type':'reasoning','encrypted_content':'opaque-'+str(len(calls)),'summary':[]},
+                        {'type':'function_call','call_id':str(len(calls)),'name':'write_notes',
+                         'status':'incomplete','arguments':'{"text":"unterminated'}]}
+        def finish(key,path,payload,timeout):
+            self.assertNotIn('unterminated',json.dumps(payload))
+            self.assertEqual(sum(x.get('type')=='reasoning' for x in payload['input']),2)
+            self.assertEqual(sum('budget_extension' in x.get('content','') for x in payload['input'] if x.get('role')=='user'),2)
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':5},'output':[]}
+        with tempfile.TemporaryDirectory() as folder:
+            a,b,c=[Path(folder)/x for x in ('a','b','c')]
+            run_episode(ROOT/'results.json',a,'fake','',len,'test',budget=20,transport=partial)
+            run_episode(ROOT/'results.json',b,'fake','',len,'test',budget=80,per_call=20,resume=a,transport=partial)
+            summary,notes=run_episode(ROOT/'results.json',c,'fake','',len,'test',budget=80,resume=b,transport=finish)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['output_tokens'],45)
+            self.assertEqual(summary['tool_calls'],0)
+            self.assertEqual(notes,'')
+
+    def test_resumed_reasoning_can_cross_a_per_call_limit(self):
+        def incomplete(*args,**kwargs):
+            return {'status':'incomplete','incomplete_details':{'reason':'max_output_tokens'},
+                    'usage':{'input_tokens':10,'output_tokens':20},
+                    'output':[{'type':'reasoning','encrypted_content':'opaque','summary':[]}]}
+        calls=[]
+        def continued(key,path,payload,timeout):
+            calls.append(1)
+            if len(calls)==1:
+                return incomplete()
+            self.assertEqual(sum(x.get('type')=='reasoning' for x in payload['input']),2)
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':2},'output':[]}
+        with tempfile.TemporaryDirectory() as folder:
+            old=Path(folder)/'old'; new=Path(folder)/'new'
+            run_episode(ROOT/'results.json',old,'fake','',len,'test',budget=20,transport=incomplete)
+            summary,_=run_episode(ROOT/'results.json',new,'fake','',len,'test',budget=80,per_call=20,
+                                  resume=old,transport=continued)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['output_tokens'],42)
+            self.assertEqual(summary['additional_usage']['output_tokens'],22)
+            self.assertEqual(len(calls),2)
+
+    def test_resume_preserves_encrypted_history_board_notes_and_budgets(self):
+        actions=[('checkpoint',{'name':'before'}),('mark',{'updates':[{'edge':0,'state':'line'}]}),
+                 ('write_notes',{'text':'saved note'})]
+        calls=[]
+        def initial(*args,**kwargs):
+            n=len(calls); calls.append(1)
+            output=[{'type':'reasoning','encrypted_content':'opaque-'+str(n),'summary':[]}]
+            if n<len(actions):
+                name,arguments=actions[n]
+                output.append({'type':'function_call','call_id':str(n),'name':name,'arguments':json.dumps(arguments)})
+            return {'status':'completed' if n<len(actions) else 'incomplete',
+                    'incomplete_details':{'reason':'max_output_tokens'},
+                    'usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        resumed=[]
+        def continuation(key,path,payload,timeout):
+            resumed.append(1)
+            self.assertEqual(payload['max_output_tokens'],120 if len(resumed)==1 else 100)
+            self.assertEqual([x['encrypted_content'] for x in payload['input'] if x.get('type')=='reasoning'],
+                             ['opaque-0','opaque-1','opaque-2','opaque-3'])
+            self.assertNotIn('research_score',json.dumps(payload))
+            self.assertNotIn('solution_edges',json.dumps(payload))
+            self.assertTrue(payload['stream'])
+            output=[] if len(resumed)>1 else [{'type':'function_call','call_id':'restore',
+                    'name':'restore','arguments':'{"name":"before"}'}]
+            return {'status':'completed','usage':{'input_tokens':10,'output_tokens':20},'output':output}
+        with tempfile.TemporaryDirectory() as folder:
+            old=Path(folder)/'old'; new=Path(folder)/'new'
+            run_episode(ROOT/'results.json',old,'fake','',len,'test',budget=80,transport=initial)
+            summary,notes=run_episode(ROOT/'results.json',new,'fake','',len,'test',budget=200,
+                                     resume=old,transport=continuation)
+            self.assertIsNone(summary['error'])
+            self.assertEqual(summary['assigned'],0)
+            self.assertEqual(notes,'saved note')
+            self.assertEqual(summary['previous_usage']['output_tokens'],80)
+            self.assertEqual(summary['additional_usage']['output_tokens'],40)
+            self.assertEqual(summary['output_tokens'],120)
+            rows=[json.loads(x) for x in (new/'events.jsonl').read_text().splitlines()]
+            self.assertEqual(rows[0]['state'][0],1)
+            # Reject stripped public exports before any request.
+            text=(old/'events.jsonl').read_text(encoding='utf-8').replace('"encrypted_content":','"removed":')
+            (old/'events.jsonl').write_text(text,encoding='utf-8')
+            with self.assertRaisesRegex(ValueError,'encrypted reasoning'):
+                run_episode(ROOT/'results.json',Path(folder)/'bad','fake','',len,'test',resume=old,transport=continuation)
+
     def test_image_mode_never_returns_topology_and_refreshes_board(self):
         actions=[('observe',{'face_ids':[0]}),('checkpoint',{'name':'start'}),
                  ('mark',{'updates':[{'edge':0,'state':'line'}]}),('restore',{'name':'start'})]
@@ -81,6 +393,8 @@ class HarnessTests(unittest.TestCase):
         self.assertEqual(result,events[-1]['response'])
         with self.assertRaisesRegex(RuntimeError,'terminal response'):
             read_stream(io.BytesIO(b'data: {"type":"response.created"}\n\n'))
+        with self.assertRaisesRegex(RuntimeError,'rate limit'):
+            read_stream(io.BytesIO(b'data: {"type":"error","error":{"message":"rate limit"}}\n\n'))
     def setUp(self):
         self.raw=json.loads((ROOT/'results.json').read_text(encoding='utf-8'))
         self.p=Puzzle(self.raw)

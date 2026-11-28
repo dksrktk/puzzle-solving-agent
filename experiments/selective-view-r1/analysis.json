@@ -1,0 +1,56 @@
+{
+  "source_runs": [
+    "20261128T065608Z-f8d90f/expanded-results-selective-r1",
+    "20261128T070729Z-d4ffa3/expanded-results-selective-r1",
+    "20261128T071243Z-264937/expanded-results-selective-r1"
+  ],
+  "outcome": "inconclusive: API credits exhausted",
+  "tool_counts": {
+    "observe": 51,
+    "mark": 29,
+    "checkpoint": 1
+  },
+  "observed_faces": 178,
+  "observed_clues": 81,
+  "observed_edges": 446,
+  "unique_focus_faces": 51,
+  "repeat_focus_queries": 0,
+  "first_focus_faces": [
+    17,
+    24,
+    3,
+    19,
+    13,
+    41,
+    37,
+    16,
+    23,
+    9,
+    0,
+    30
+  ],
+  "max_faces_in_patch": 7,
+  "max_mark_batch": 8,
+  "local_error_events": [
+    {
+      "tool": 41,
+      "violations": [
+        {
+          "kind": "vertex_branch",
+          "vertex": 37,
+          "lines": 3
+        }
+      ],
+      "next_action": "mark",
+      "cleared_next": true
+    }
+  ],
+  "first_overview": "overview-b55d45ed01916794.png",
+  "last_overview": "overview-f1d8c1b8bb9d3ba4.png",
+  "progress_messages": 81,
+  "notes": [
+    "First segment retained all overview images and stopped at cumulative input threshold.",
+    "Continuation retained every numeric observation/action but transmitted only the newest overview; cumulative input cap was raised to 16 million.",
+    "Two API stream errors occurred. The second explicitly reported exhausted credits. No paid requests were made after that message."
+  ]
+}

@@ -4,6 +4,12 @@ import json
 from pathlib import Path
 
 STATES = {'unknown': -1, 'cross': 0, 'line': 1}
+INCREMENTAL_MARK_LIMIT = 8
+
+INCREMENTAL_INSTRUCTION='''Work incrementally: decide a small set of edge changes, mark it, then inspect the feedback before deciding the next set. Do not plan an entire finished board before your first mark.
+Each mark call may contain at most 8 edge updates, including erasures and crosses. Larger batches are rejected without changes.
+If local violations are reported, repair them before extending the solution elsewhere. Until they are cleared, mark may only edit the returned repair_edges (boundaries or incident edges of currently violated constraints); checkpoint and submit are blocked. You may still observe, write notes, or restore a previously saved board.
+Invalid puzzle markings remain on the board for you to repair. A locally valid marking is not guaranteed to be correct.'''
 
 PROGRESS_INSTRUCTION='Before each tool call, give a brief progress update in ordinary prose describing your current approach, any obstacle, or a change of direction. Keep it high-level; no formal proof format or exhaustive reasoning is requested. Then continue solving with the tools.'
 
@@ -59,7 +65,7 @@ class Puzzle:
                 'face_edges':self.face_edges,'clues':self.clues}
 
 class Environment:
-    def __init__(self,puzzle,token_count,note_budget=2048,notes=''):
+    def __init__(self,puzzle,token_count,note_budget=2048,notes='',incremental=False):
         self.puzzle=puzzle
         self.token_count=token_count
         self.note_budget=note_budget
@@ -67,7 +73,16 @@ class Environment:
         self.state=[-1]*len(puzzle.edges)
         self.checkpoints={}
         self.solved=False
+        self.incremental=incremental
         self.write_notes(notes)
+
+    def repair_context(self):
+        violations=self.violations()
+        edges=set()
+        for violation in violations:
+            edges.update(self.puzzle.face_edges[violation['face']] if 'face' in violation
+                         else self.puzzle.incident[violation['vertex']])
+        return {'repair_required':bool(violations),'repair_edges':sorted(edges),'violations':violations}
 
     def violations(self):
         result=[]
@@ -104,6 +119,8 @@ class Environment:
     def mark(self,updates):
         if not isinstance(updates,list):
             raise ValueError('updates must be a list')
+        if self.incremental and len(updates)>INCREMENTAL_MARK_LIMIT:
+            raise ValueError('At most 8 updates per mark. No changes applied; choose a small batch and inspect feedback.')
         seen=set()
         for item in updates:
             if not isinstance(item,dict) or set(item)!={'edge','state'}:
@@ -112,6 +129,10 @@ class Environment:
             if not integer(e) or not 0<=e<len(self.state) or e in seen or item['state'] not in STATES:
                 raise ValueError('Invalid or duplicate edge, or invalid state')
             seen.add(e)
+        if self.incremental:
+            repair=self.repair_context()
+            if repair['repair_required'] and not seen<=set(repair['repair_edges']):
+                raise ValueError('Repair existing violations first. Only repair_edges may be changed; no changes applied.')
         for item in updates:
             self.state[item['edge']]=STATES[item['state']]
         return {'applied':len(updates),'violations':self.violations()}
@@ -126,6 +147,8 @@ class Environment:
         return {'tokens':count,'limit':self.note_budget}
 
     def checkpoint(self,name):
+        if self.incremental and self.violations():
+            raise ValueError('Repair existing violations before saving a checkpoint.')
         if not isinstance(name,str) or not 1<=len(name)<=80:
             raise ValueError('Checkpoint name must be 1..80 characters')
         if name in self.checkpoints:
@@ -140,6 +163,8 @@ class Environment:
         return {'restored':name,'state':self.state.copy(),'violations':self.violations()}
 
     def submit(self):
+        if self.incremental and self.violations():
+            raise ValueError('Repair existing violations before submitting.')
         # Unmarked and crossed edges are both unused in a submitted loop.
         chosen={e for e,x in enumerate(self.state) if x==1}
         good=bool(chosen) and all(sum(e in chosen for e in self.puzzle.face_edges[f])==n for f,n in self.puzzle.clues.items())
@@ -167,9 +192,12 @@ class Environment:
         try:
             if name not in fields or not isinstance(args,dict) or set(args)!=fields[name]:
                 raise ValueError('Unknown tool or invalid argument fields')
-            return {'ok':True,**getattr(self,name)(**args)}
+            result={'ok':True,**getattr(self,name)(**args)}
         except (ValueError,TypeError) as e:
-            return {'ok':False,'error':str(e)}
+            result={'ok':False,'error':str(e)}
+        if self.incremental:
+            result.update(self.repair_context())
+        return result
 
 def schema(name,description,properties):
     return {'type':'function','name':name,'description':description,'strict':True,

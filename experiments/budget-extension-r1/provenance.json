@@ -1,0 +1,8 @@
+{
+  "source_runs": [
+    "20261127T151647Z-336f6a/expanded-results-r1",
+    "20261128T020406Z-62f304/expanded-results-numeric-r1",
+    "20261128T021054Z-9ae3df/expanded-results-numeric-r1"
+  ],
+  "notes": "One original episode, resumed twice. First continuation reached the per-response limit; a truncated write_notes call was omitted and not executed. All spent tokens are counted. Encrypted reasoning and API identifiers are removed from this export."
+}

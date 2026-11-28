@@ -1,0 +1,25 @@
+{
+  "tool_counts": {
+    "mark": 20,
+    "submit": 1
+  },
+  "local_error_actions": 5,
+  "rejected_actions": 0,
+  "initial_full_view_faces": 217,
+  "faces_in_observe_responses": 0,
+  "cumulative_observed_faces": 217,
+  "cumulative_observed_clues": 101,
+  "cumulative_revealed_edges": 472,
+  "selected_lines": 220,
+  "crosses": 86,
+  "unknown": 166,
+  "correct_lines": 220,
+  "incorrect_lines": 0,
+  "missing_lines": 0,
+  "clue_mismatches": [],
+  "open_vertices": [],
+  "selected_components": 1,
+  "independent_submit_success": true,
+  "initial_assigned": 270,
+  "initial_correct": 212
+}

@@ -1,0 +1,61 @@
+{
+  "tool_counts": {
+    "observe": 36,
+    "mark": 23,
+    "submit": 1
+  },
+  "local_error_actions": 2,
+  "rejected_actions": 0,
+  "native_observed_faces": 134,
+  "cumulative_observed_faces": 211,
+  "cumulative_observed_clues": 96,
+  "cumulative_revealed_edges": 472,
+  "selected_lines": 220,
+  "crosses": 50,
+  "unknown": 202,
+  "correct_lines": 174,
+  "incorrect_lines": 46,
+  "missing_lines": 46,
+  "clue_mismatches": [
+    {
+      "face": 3,
+      "clue": 3,
+      "lines": 2
+    },
+    {
+      "face": 22,
+      "clue": 2,
+      "lines": 1
+    },
+    {
+      "face": 43,
+      "clue": 1,
+      "lines": 0
+    },
+    {
+      "face": 135,
+      "clue": 3,
+      "lines": 1
+    },
+    {
+      "face": 162,
+      "clue": 2,
+      "lines": 1
+    },
+    {
+      "face": 180,
+      "clue": 3,
+      "lines": 2
+    }
+  ],
+  "open_vertices": [
+    4,
+    5,
+    19,
+    107
+  ],
+  "selected_components": 3,
+  "independent_submit_success": false,
+  "initial_assigned": 154,
+  "initial_correct": 124
+}

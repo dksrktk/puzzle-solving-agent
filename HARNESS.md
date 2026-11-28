@@ -19,6 +19,34 @@
 
 ## 실험 조건
 
+### 소량 표시와 오류 우선 수정 조건
+
+`--incremental`은 한 `mark`를 최대 8개 변 갱신으로 제한한다. 선·×·삭제를 모두 세며, 9개 이상이면 아무 변경도 적용하지 않는다. 기본 모드의 무제한 묶음 동작은 유지한다.
+
+국소 위반이 발생하면 오류 표시는 그대로 남는다. 해결 전에는 위반된 면의 경계 또는 꼭짓점의 인접 변인 `repair_edges`만 수정할 수 있고, 다른 곳의 변경을 함께 요청해도 전체 요청을 거부한다. 오류 중에는 제출과 새 체크포인트 저장도 막는다. 조회·노트 작성·이전 체크포인트 복원은 허용한다. 복원은 8개 제한의 대상이 아니다. 매 도구 응답은 `repair_required`, `repair_edges`, `violations`를 반환한다. 정답 채점은 전달하지 않는다.
+
+프롬프트에는 작은 묶음을 결정해 표시하고 피드백을 확인한 뒤 다음 묶음을 결정하라는 지시를 추가한다. 첫 표시 전에 전체 완성안을 준비하지 말라는 지시도 포함한다. 이는 도구 호출 전 내부 계산 시간까지 강제로 제한하는 장치는 아니다.
+
+```text
+python run_harness.py --puzzles expanded-results.json --repeats 1 --workers 1 --incremental --progress-updates --output-budget 65536 --input-budget 8000000 --max-calls 240 --per-call 65536 --seconds 3600
+```
+
+첫 시행은 새 세션에서 실행한다. 앞선 자유 표시 조건은 중단 후 재개한 시행이고 진행 메시지 지시도 없었으므로, 단일 변수의 통제 실험으로 해석하지 않는다. 이번 비교는 작은 묶음·오류 우선 수정·진행 메시지를 포함하는 절차 전체의 예비 비교다. 생성 예산은 동일하고 누적 입력·호출 한도는 잦은 피드백 때문에 먼저 종료되지 않도록 늘렸다.
+
+### 전체 개요와 선택적 세부 관찰
+
+`--input-modes selective --incremental --progress-updates`는 앞의 작은 묶음·오류 우선 수정 조건을 유지하고 정보 접근을 바꾼다. 초기 입력에는 전체 그래프 JSON 대신 전체 개요 PNG만 보낸다. 개요에는 기하, 현재 선·×, 탐색용 F 면 번호만 있고 숫자 단서와 E/V 번호는 없다.
+
+`observe(null)`은 개요만 갱신한다. `observe([f])`는 중심 면 하나와 변을 공유하는 바로 이웃 면들의 숫자·경계·꼭짓점·인접 변·현재 표시를 숫자 정보로 제공한다. 217면 판에서 한 패치는 3~7개 면이다. 여러 중심 면이나 전체 세부 조회는 거부한다. 경계 꼭짓점의 모든 인접 변은 기존 observe와 같이 포함해 연결 정보가 잘려 보이지 않게 한다. 숫자를 이미지에서 읽는 문제를 추가하지 않도록 세부는 기존 숫자 형식을 유지했다.
+
+이전에 조회한 숫자 정보와 모든 행동·피드백은 대화에 유지한다. 개요 이미지는 현재 전체 기하와 표시를 담은 최신 한 장만 전송한다. 과거 개요 PNG는 연구자 로그에 남기며 숫자 관찰·행동 기록을 삭제하지 않는다. 한 번 확인한 변은 다른 곳을 보는 중에도 수정할 수 있으며, 아직 조회하지 않은 변은 표시할 수 없다. restore는 관찰 기억을 지우지 않고 전체 상태 배열을 모델에 반환하지 않는다. mark·restore와 observe 후에는 개요 그림을 갱신한다. 기존 국소 오류 피드백은 유지하므로 행동으로 발생한 오류는 인접한 아직 미조회 면의 번호·요구 숫자 등을 알릴 수 있다. 이는 전체 단서표를 제공하는 것과 구분한다.
+
+첫 비교는 동일 217면·모델·high·65,536 생성 토큰·8백만 누적 입력 토큰·240호출·3,600초 한도로 새 시행 하나다. 비교 기준은 앞서 성공한 작은 묶음 숫자 모드다. 이 조건은 선택적 정보 취득과 전체 시각 개요를 함께 도입한 것이며 인간의 기억이나 시야를 그대로 재현했다고 주장하지 않는다.
+
+```text
+python run_harness.py --puzzles expanded-results.json --repeats 1 --workers 1 --input-modes selective --incremental --progress-updates --output-budget 65536 --input-budget 8000000 --max-calls 240 --per-call 65536 --seconds 3600
+```
+
 첫 실행은 `gpt-6.2-astra`, reasoning `high`, 47면과 217면 보드 각각 3회다. 모든 시행은 대화·노트·보드·체크포인트가 비어 있는 독립적인 새 세션이다. 두 시행씩 실행해도 서로의 기억은 공유하지 않는다.
 
 - 회당 생성 예산: 16,384토큰. API가 보고한 추론 토큰을 포함한다.
@@ -56,6 +84,18 @@ python run_harness.py --puzzles expanded-results.json --repeats 3
 새 퍼즐들 사이에 노트만 이어가는 실행도 지원한다. `--carry-notes --repeats 1`을 사용하면 각 퍼즐의 대화는 초기화되고 마지막 자유 노트만 다음 퍼즐로 넘어간다. `--note-budget 8192`로 다른 기억 한도를 지정할 수 있다. 이 기능을 구현한 것과 실제 기억 효과를 검증한 것은 다르다.
 
 ## 결과와 리플레이
+
+### 중단된 숫자 모드 시행 재개
+
+`--resume <원본 시행 디렉터리> --puzzles expanded-results.json --repeats 1`로 보드·노트·체크포인트·대화와 암호화 추론 항목을 복원한다. 원본 파일은 변경하지 않고 별도 시행 디렉터리에 재개 결과를 저장한다. 공개 저장소의 정제 로그에는 암호화 추론이 없으므로 재개용으로 사용할 수 없다.
+
+```text
+python run_harness.py --puzzles expanded-results.json --repeats 1 --resume runs/ORIGINAL/expanded-results-r1 --output-budget 65536 --input-budget 2000000 --max-calls 120 --per-call 65536 --seconds 3600
+```
+
+생성·누적 입력·호출 한도는 이전 사용량을 포함한다. `--seconds`는 재개 후의 추가 시간 한도다. `summary.json`의 기본 사용량과 시간은 누적값이며, `previous_usage`, `additional_usage`, `additional_seconds`에 이전과 추가 비용을 구분한다. 기존 풀이 지시를 유지하고 자원 한도가 늘었다는 사용자 메시지만 추가한다. 최초 실행부터 큰 예산을 준 조건과는 구분해야 한다.
+
+현재 재개는 숫자 모드와 선택적 관찰 모드의 비정제 로그를 지원한다. 선택적 관찰에서는 조회한 변 집합과 숫자 관찰을 복원하고 저장된 개요 PNG 해시도 검증한다. 재개된 시행을 다시 재개할 때는 원본까지의 로그 체인이 모두 필요하다. 정제 로그이거나, 퍼즐·모델·추론 강도·노트 한도·입력 모드가 다르면 요청 전에 거부한다. 토큰 제한으로 종료된 암호화 추론 항목은 그대로 전달한다. 잘린 도구 호출은 실행하지 않고 대화에서 제외하며, 실행되지 않았다는 안내를 모델에 준다. 이 처리는 `discarded_partial_calls`에 기록한다. 미완성 일반 메시지는 지원하지 않는다. 재개 도중 암호화 추론만 반환된 한도 종료는 전체 예산 내에서 자동으로 다음 요청으로 이어간다.
 
 `runs/<UTC시각>-<고유ID>/<문제>-rN/`에 다음을 저장한다.
 
@@ -106,3 +146,13 @@ python -m unittest discover -s . -p test_harness.py -v
 API 연동은 [OpenAI 함수 호출 문서](https://developers.openai.com/api/docs/guides/function-calling)와 [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create)를 따른다.
 
 공개된 experiments/ 로그에서는 암호화된 API 상태, API 식별자, 로컬 경로를 제거했다. 따라서 공개 로그는 행동 분석·리플레이용이며 진단 API 요청 재개에는 로컬 원본 로그가 필요하다.
+
+### Codex 서브에이전트 실행
+
+`subagent_session.py`는 부모 에이전트가 조작하는 연결 도구다. `init --source <선택적 관찰 원본> --puzzle expanded-results.json --out <새 폴더>`로 표시·관찰 기억을 복원하고 공개 인계 기록을 만든다. `act --out <폴더> --request <JSON>`으로 순차 요청을 처리한다. 요청은 `id`, `tool`, `arguments`, 짧은 `progress`로 구성된다. 8개 표시 제한, 오류 우선 수정, 미관찰 변 수정 거부를 기존 환경에서 그대로 적용한다. `finish --out <폴더>`는 리플레이를 만든다.
+
+모델에는 `solver-memory.json`, 개요 PNG, 각 `reply-NNNN.json`만 허용한다. `session.json`, 연구자 `events.jsonl`, `summary.json`, 퍼즐 원본 및 명령 출력의 `research_only`는 전달하지 않는다. 네이티브 실행의 생성 토큰·모델 호출 수는 미측정으로 남기며 API 사용량과 합산하지 않는다. 실제 시행은 [서브에이전트 결과](experiments/subagent-astra-selective-r1/REPORT.md)에 기록했다.
+
+`unrestrict --source <선택적 관찰 네이티브 세션> --out <새 폴더>`는 보드·노트·체크포인트를 복사하고 전체 공개 숫자 정보를 `full-view.json`으로 만든다. 같은 에이전트에 이 파일과 단서가 보이는 전체 PNG를 전달한다. 요청 번호와 시간 한도는 새 단계로 시작하며 `observe(null)`은 전체 정보를 반환한다. 표시 개수와 오류 우선 수정 제한은 유지한다. [전체 시야로 이어 푼 결과](experiments/subagent-astra-full-view-r1/REPORT.md)는 기존 기록을 변경하지 않고 별도로 저장했다.
+
+`unrestrict --model gpt-6.2-sol`로 다른 네이티브 모델의 실행 메타데이터를 지정할 수 있다. 실제 서브에이전트 생성 시에도 같은 모델을 지정해야 한다. 모델별 폴더를 따로 만들며 시작 보드의 공개 데이터가 동일한지 검증한다. [Sol 실행](experiments/subagent-sol-full-view-r1/REPORT.md)에서는 새 대화에 전체 현재 보드와 선택적인 이전 공개 기록만 제공하고, Astra의 성공한 후속 풀이는 제공하지 않았다.
