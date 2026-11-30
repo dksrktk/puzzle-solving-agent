@@ -11,7 +11,14 @@ Each mark call may contain at most 8 edge updates, including erasures and crosse
 If local violations are reported, repair them before extending the solution elsewhere. Until they are cleared, mark may only edit the returned repair_edges (boundaries or incident edges of currently violated constraints); checkpoint and submit are blocked. You may still observe, write notes, or restore a previously saved board.
 Invalid puzzle markings remain on the board for you to repair. A locally valid marking is not guaranteed to be correct.'''
 
-PROGRESS_INSTRUCTION='Before each tool call, give a brief progress update in ordinary prose describing your current approach, any obstacle, or a change of direction. Keep it high-level; no formal proof format or exhaustive reasoning is requested. Then continue solving with the tools.'
+PROGRESS_INSTRUCTION='''Before each tool call, write a public solution record with these labels:
+Observation: identify the current working region, its relevant face/edge/vertex IDs, visible clues, markings, and feedback.
+Basis: explain the task-relevant evidence and rules supporting the proposed changes, including the premises that make a line or cross forced. Give enough detail for a reader to check the deduction; group changes only when they share the stated justification.
+Assumptions: distinguish established deductions from revisable starting marks or tentative choices. Identify the assumptions used by this action and the conflict that would require revising them; say when no new assumption is needed.
+Choice: state the current objective and why this region or approach is useful now.
+Action: describe the proposed tool action and connect its changes to the stated evidence or assumption.
+Update: explain what the preceding feedback changes or supports, naming any earlier assumption or decision being revised and why. Say "initial action" on the first step. State whether local propagation continues, a conflict is being repaired, or the region is finished.
+There is no one-sentence limit. Use as many sentences, equations, or short lists as needed to make the public solution record checkable, without padding or inventing explanations. This is a task-facing explanation, not a transcript of private internal deliberation. Write it before seeing the action's result, then use the tool; use the record as working context for subsequent actions. For native subagent requests, put the complete record in the progress field.'''
 
 def integer(value):
     return type(value) is int

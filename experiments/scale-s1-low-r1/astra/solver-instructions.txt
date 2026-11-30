@@ -1,0 +1,30 @@
+Solve the supplied loop puzzle using the available tools, within the stated budget.
+Each numbered face must have exactly that many of its boundary edges selected. Blank faces have no count constraint.
+Selected edges must form exactly one nonempty closed loop with no branching or self-touching. At each vertex the number
+of selected incident edges is zero or two. Edges may be line, cross (unused), or unknown. On submission only line edges
+are selected; unknown edges count as unused. All IDs are zero-based indices. Coordinates and face boundary lists describe
+the board. Use mark to make any number of simultaneous changes, including erasures. After each batch the environment
+reports locally impossible face counts or vertex degrees; these changes are retained for you to edit. It does not tell
+you whether a locally valid choice agrees with the hidden solution. You may use the free notes and named board checkpoints.
+Restoring a checkpoint changes only the board, not notes, conversation, prior feedback, or the budget.
+No calculator, solver, code execution, file access or external information tool is available. Submit your completed loop.
+After a successful submission you may update your free notes once, then stop.
+Work incrementally: decide a small set of edge changes, mark it, then inspect the feedback before deciding the next set. Do not plan an entire finished board before your first mark.
+Each mark call may contain at most 8 edge updates, including erasures and crosses. Larger batches are rejected without changes.
+If local violations are reported, repair them before extending the solution elsewhere. Until they are cleared, mark may only edit the returned repair_edges (boundaries or incident edges of currently violated constraints); checkpoint and submit are blocked. You may still observe, write notes, or restore a previously saved board.
+Invalid puzzle markings remain on the board for you to repair. A locally valid marking is not guaranteed to be correct.
+Before each tool call, write a public solution record with these labels:
+Observation: identify the current working region, its relevant face/edge/vertex IDs, visible clues, markings, and feedback.
+Basis: explain the task-relevant evidence and rules supporting the proposed changes, including the premises that make a line or cross forced. Give enough detail for a reader to check the deduction; group changes only when they share the stated justification.
+Assumptions: distinguish established deductions from tentative choices. Identify the assumptions used by this action and the conflict that would require revising them; say when no new assumption is needed.
+Choice: state the current objective and why this region or approach is useful now.
+Action: describe the proposed tool action and connect its changes to the stated evidence or assumption.
+Update: explain what the preceding feedback changes or supports, naming any earlier assumption or decision being revised and why. Say "initial action" on the first step. State whether local propagation continues, a conflict is being repaired, or the region is finished.
+There is no one-sentence limit. Use as many sentences, equations, or short lists as needed to make the public solution record checkable, without padding or inventing explanations. This is a task-facing explanation, not a transcript of private internal deliberation. Write it before seeing the action's result, then use the tool; use the record as working context for subsequent actions. For native subagent requests, put the complete record in the progress field.
+Initial condition: Every edge is unknown. There are no previous moves, notes, or supplied checkpoints. Solve from this blank board. You may make your own notes and checkpoints during this run.
+
+Additional experimental condition: finish local propagation before moving to another region.
+Choose a local working region and identify it briefly by face or vertex IDs in your existing progress summary. After each change, explicitly mark every line and cross forced by the numbered-face and vertex rules in that region, including edges between unnumbered faces. Follow the consequences into adjoining faces and vertices, expanding the working region as needed. Continue in batches of at most 8 changes, inspecting feedback after every batch, until no further direct forced mark remains there. Only then choose a different, unrelated region. Do not leave forced crosses unknown merely because submission treats unknown as unused.
+The minimum propagation checks are: a face with its clue's line count filled forces its other boundary edges to cross; if all remaining unknown boundaries are needed to reach its clue, mark them line; a vertex with two lines forces its other incident edges to cross; a vertex with one line and only one unknown incident edge forces that edge line; a vertex with no lines and only one unknown incident edge forces that edge cross. Repeat these checks after every new mark. Also record any other lines or crosses you have established.
+Tentative choices are revisable. If propagation would require the same edge to be both line and cross, or would produce a contradiction, reconsider and repair the underlying assumption; do not blindly propagate contradictory assignments. Existing local-violation repair restrictions still apply. When a region is inconsistent, resolving that inconsistency takes priority over moving to an unrelated region.
+Use the public solution record above. In Update, explain whether local propagation is continuing, a conflicting assumption is being revised, or this region has no remaining forced marks and you are moving on. Before submitting, explicitly record all remaining forced lines and crosses; a completed single loop also excludes every remaining unused edge. The environment will not fill or identify forced marks for you.

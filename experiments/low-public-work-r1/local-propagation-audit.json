@@ -1,0 +1,2855 @@
+{
+  "propagation_high": {
+    "astra": {
+      "new_verified_local_pending_marks": 2,
+      "next_mark_at_least_three_edges_away": 0,
+      "stable_unmarked_at_end": 0,
+      "cases": [
+        {
+          "request": 2,
+          "edge": 35,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              3,
+              33,
+              34,
+              35
+            ],
+            "premises": [
+              {
+                "edge": 33,
+                "state": 1
+              },
+              {
+                "edge": 34,
+                "state": 1
+              }
+            ],
+            "vertex": 18
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 3,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 15,
+          "edge": 75,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              47,
+              49,
+              75
+            ],
+            "premises": [
+              {
+                "edge": 47,
+                "state": 0
+              },
+              {
+                "edge": 49,
+                "state": 0
+              }
+            ],
+            "vertex": 41
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 16,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        }
+      ]
+    },
+    "sol": {
+      "new_verified_local_pending_marks": 71,
+      "next_mark_at_least_three_edges_away": 4,
+      "stable_unmarked_at_end": 0,
+      "cases": [
+        {
+          "request": 5,
+          "edge": 13,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              13,
+              15,
+              16
+            ],
+            "premises": [
+              {
+                "edge": 15,
+                "state": 0
+              },
+              {
+                "edge": 16,
+                "state": 0
+              }
+            ],
+            "vertex": 8
+          },
+          "later_mark_requests": 16,
+          "first_next_mark_distance": 4,
+          "resolved": {
+            "request": 22,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 9,
+          "edge": 75,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              75,
+              108,
+              109
+            ],
+            "premises": [
+              {
+                "edge": 108,
+                "state": 0
+              },
+              {
+                "edge": 109,
+                "state": 0
+              }
+            ],
+            "vertex": 57
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 10,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 9,
+          "edge": 142,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              111,
+              138,
+              141,
+              142,
+              143
+            ],
+            "premises": [
+              {
+                "edge": 111,
+                "state": 1
+              },
+              {
+                "edge": 141,
+                "state": 1
+              }
+            ],
+            "vertex": 74
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 10,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 14,
+          "edge": 257,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              227,
+              256,
+              257
+            ],
+            "premises": [
+              {
+                "edge": 227,
+                "state": 0
+              },
+              {
+                "edge": 256,
+                "state": 0
+              }
+            ],
+            "vertex": 135
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 15,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 14,
+          "edge": 262,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              258,
+              261,
+              262
+            ],
+            "premises": [
+              {
+                "edge": 258,
+                "state": 1
+              },
+              {
+                "edge": 261,
+                "state": 1
+              }
+            ],
+            "vertex": 137
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 2,
+          "resolved": {
+            "request": 17,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 14,
+          "edge": 263,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              231,
+              233,
+              261,
+              263,
+              264
+            ],
+            "premises": [
+              {
+                "edge": 231,
+                "state": 1
+              },
+              {
+                "edge": 261,
+                "state": 1
+              }
+            ],
+            "vertex": 138
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 3,
+          "resolved": {
+            "request": 17,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 14,
+          "edge": 264,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              231,
+              233,
+              261,
+              263,
+              264
+            ],
+            "premises": [
+              {
+                "edge": 231,
+                "state": 1
+              },
+              {
+                "edge": 261,
+                "state": 1
+              }
+            ],
+            "vertex": 138
+          },
+          "later_mark_requests": 23,
+          "first_next_mark_distance": 3,
+          "resolved": {
+            "request": 38,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 15,
+          "edge": 135,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              135,
+              168,
+              171,
+              172
+            ],
+            "premises": [
+              {
+                "edge": 168,
+                "state": 1
+              },
+              {
+                "edge": 172,
+                "state": 1
+              }
+            ],
+            "vertex": 87
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 17,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 15,
+          "edge": 171,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              135,
+              168,
+              171,
+              172
+            ],
+            "premises": [
+              {
+                "edge": 168,
+                "state": 1
+              },
+              {
+                "edge": 172,
+                "state": 1
+              }
+            ],
+            "vertex": 87
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 17,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 18,
+          "edge": 99,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              99,
+              101,
+              128,
+              129,
+              130,
+              131
+            ],
+            "premises": [
+              {
+                "edge": 129,
+                "state": 1
+              },
+              {
+                "edge": 131,
+                "state": 1
+              }
+            ],
+            "vertex": 69
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 21,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 18,
+          "edge": 128,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              99,
+              101,
+              128,
+              129,
+              130,
+              131
+            ],
+            "premises": [
+              {
+                "edge": 129,
+                "state": 1
+              },
+              {
+                "edge": 131,
+                "state": 1
+              }
+            ],
+            "vertex": 69
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 21,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 18,
+          "edge": 103,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              102,
+              103,
+              129,
+              132,
+              133
+            ],
+            "premises": [
+              {
+                "edge": 129,
+                "state": 1
+              },
+              {
+                "edge": 132,
+                "state": 1
+              }
+            ],
+            "vertex": 70
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 19,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 19,
+          "edge": 43,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              16,
+              43,
+              45,
+              46,
+              47
+            ],
+            "premises": [
+              {
+                "edge": 45,
+                "state": 1
+              },
+              {
+                "edge": 46,
+                "state": 1
+              }
+            ],
+            "vertex": 24
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 20,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 29,
+          "edge": 218,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              189,
+              215,
+              217,
+              218
+            ],
+            "premises": [
+              {
+                "edge": 215,
+                "state": 1
+              },
+              {
+                "edge": 217,
+                "state": 1
+              }
+            ],
+            "vertex": 114
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 30,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 29,
+          "edge": 189,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              189,
+              215,
+              217,
+              218
+            ],
+            "premises": [
+              {
+                "edge": 215,
+                "state": 1
+              },
+              {
+                "edge": 217,
+                "state": 1
+              }
+            ],
+            "vertex": 114
+          },
+          "later_mark_requests": 28,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 58,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 225,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              225,
+              253,
+              255
+            ],
+            "premises": [
+              {
+                "edge": 253,
+                "state": 1
+              },
+              {
+                "edge": 255,
+                "state": 1
+              }
+            ],
+            "vertex": 134
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 32,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 285,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              255,
+              285,
+              286,
+              287
+            ],
+            "premises": [
+              {
+                "edge": 255,
+                "state": 1
+              },
+              {
+                "edge": 286,
+                "state": 1
+              }
+            ],
+            "vertex": 150
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 287,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              255,
+              285,
+              286,
+              287
+            ],
+            "premises": [
+              {
+                "edge": 255,
+                "state": 1
+              },
+              {
+                "edge": 286,
+                "state": 1
+              }
+            ],
+            "vertex": 150
+          },
+          "later_mark_requests": 4,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 35,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 317,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              286,
+              315,
+              317,
+              318,
+              319
+            ],
+            "premises": [
+              {
+                "edge": 286,
+                "state": 1
+              },
+              {
+                "edge": 315,
+                "state": 1
+              }
+            ],
+            "vertex": 166
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 318,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              286,
+              315,
+              317,
+              318,
+              319
+            ],
+            "premises": [
+              {
+                "edge": 286,
+                "state": 1
+              },
+              {
+                "edge": 315,
+                "state": 1
+              }
+            ],
+            "vertex": 166
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 31,
+          "edge": 319,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              286,
+              315,
+              317,
+              318,
+              319
+            ],
+            "premises": [
+              {
+                "edge": 286,
+                "state": 1
+              },
+              {
+                "edge": 315,
+                "state": 1
+              }
+            ],
+            "vertex": 166
+          },
+          "later_mark_requests": 3,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 32,
+          "edge": 251,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              221,
+              249,
+              251,
+              252
+            ],
+            "premises": [
+              {
+                "edge": 221,
+                "state": 1
+              },
+              {
+                "edge": 249,
+                "state": 1
+              }
+            ],
+            "vertex": 132
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 33,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 32,
+          "edge": 252,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              221,
+              249,
+              251,
+              252
+            ],
+            "premises": [
+              {
+                "edge": 221,
+                "state": 1
+              },
+              {
+                "edge": 249,
+                "state": 1
+              }
+            ],
+            "vertex": 132
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 33,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 32,
+          "edge": 339,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              314,
+              339,
+              340,
+              341
+            ],
+            "premises": [
+              {
+                "edge": 314,
+                "state": 1
+              },
+              {
+                "edge": 340,
+                "state": 1
+              }
+            ],
+            "vertex": 180
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 32,
+          "edge": 341,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              314,
+              339,
+              340,
+              341
+            ],
+            "premises": [
+              {
+                "edge": 314,
+                "state": 1
+              },
+              {
+                "edge": 340,
+                "state": 1
+              }
+            ],
+            "vertex": 180
+          },
+          "later_mark_requests": 8,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 40,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 33,
+          "edge": 313,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              312,
+              313,
+              314
+            ],
+            "premises": [
+              {
+                "edge": 312,
+                "state": 1
+              },
+              {
+                "edge": 314,
+                "state": 1
+              }
+            ],
+            "vertex": 164
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 33,
+          "edge": 309,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              281,
+              309,
+              312
+            ],
+            "premises": [
+              {
+                "edge": 281,
+                "state": 0
+              },
+              {
+                "edge": 312,
+                "state": 1
+              }
+            ],
+            "vertex": 163
+          },
+          "later_mark_requests": 5,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 38,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 33,
+          "edge": 342,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              316,
+              340,
+              342,
+              343
+            ],
+            "premises": [
+              {
+                "edge": 316,
+                "state": 1
+              },
+              {
+                "edge": 340,
+                "state": 1
+              }
+            ],
+            "vertex": 181
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 33,
+          "edge": 343,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              316,
+              340,
+              342,
+              343
+            ],
+            "premises": [
+              {
+                "edge": 316,
+                "state": 1
+              },
+              {
+                "edge": 340,
+                "state": 1
+              }
+            ],
+            "vertex": 181
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 34,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 35,
+          "edge": 347,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              319,
+              344,
+              347,
+              348
+            ],
+            "premises": [
+              {
+                "edge": 319,
+                "state": 0
+              },
+              {
+                "edge": 344,
+                "state": 0
+              },
+              {
+                "edge": 348,
+                "state": 0
+              }
+            ],
+            "vertex": 183
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 36,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 36,
+          "edge": 260,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              229,
+              256,
+              258,
+              259,
+              260
+            ],
+            "premises": [
+              {
+                "edge": 229,
+                "state": 0
+              },
+              {
+                "edge": 256,
+                "state": 0
+              },
+              {
+                "edge": 258,
+                "state": 1
+              },
+              {
+                "edge": 259,
+                "state": 0
+              }
+            ],
+            "vertex": 136
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 37,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 39,
+          "edge": 305,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              275,
+              304,
+              305
+            ],
+            "premises": [
+              {
+                "edge": 275,
+                "state": 1
+              },
+              {
+                "edge": 304,
+                "state": 0
+              }
+            ],
+            "vertex": 160
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 2,
+          "resolved": {
+            "request": 41,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 40,
+          "edge": 431,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              397,
+              428,
+              430,
+              431
+            ],
+            "premises": [
+              {
+                "edge": 397,
+                "state": 1
+              },
+              {
+                "edge": 428,
+                "state": 1
+              }
+            ],
+            "vertex": 225
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 42,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 40,
+          "edge": 429,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              396,
+              428,
+              429
+            ],
+            "premises": [
+              {
+                "edge": 396,
+                "state": 1
+              },
+              {
+                "edge": 428,
+                "state": 1
+              }
+            ],
+            "vertex": 224
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 41,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 40,
+          "edge": 371,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              368,
+              370,
+              371
+            ],
+            "premises": [
+              {
+                "edge": 368,
+                "state": 0
+              },
+              {
+                "edge": 370,
+                "state": 0
+              }
+            ],
+            "vertex": 195
+          },
+          "later_mark_requests": 4,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 44,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 40,
+          "edge": 367,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              365,
+              367,
+              397
+            ],
+            "premises": [
+              {
+                "edge": 365,
+                "state": 0
+              },
+              {
+                "edge": 397,
+                "state": 1
+              }
+            ],
+            "vertex": 209
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 41,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 40,
+          "edge": 430,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              397,
+              428,
+              430,
+              431
+            ],
+            "premises": [
+              {
+                "edge": 397,
+                "state": 1
+              },
+              {
+                "edge": 428,
+                "state": 1
+              }
+            ],
+            "vertex": 225
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 41,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 42,
+          "edge": 373,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              373,
+              400,
+              402,
+              403
+            ],
+            "premises": [
+              {
+                "edge": 400,
+                "state": 1
+              },
+              {
+                "edge": 403,
+                "state": 1
+              }
+            ],
+            "vertex": 212
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 43,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 43,
+          "edge": 372,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              341,
+              370,
+              372,
+              373
+            ],
+            "premises": [
+              {
+                "edge": 341,
+                "state": 0
+              },
+              {
+                "edge": 370,
+                "state": 0
+              },
+              {
+                "edge": 373,
+                "state": 0
+              }
+            ],
+            "vertex": 196
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 44,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 43,
+          "edge": 398,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              371,
+              398,
+              400,
+              401
+            ],
+            "premises": [
+              {
+                "edge": 400,
+                "state": 1
+              },
+              {
+                "edge": 401,
+                "state": 1
+              }
+            ],
+            "vertex": 211
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 44,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 43,
+          "edge": 435,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              435,
+              459,
+              460
+            ],
+            "premises": [
+              {
+                "edge": 459,
+                "state": 1
+              },
+              {
+                "edge": 460,
+                "state": 0
+              }
+            ],
+            "vertex": 243
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 44,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 43,
+          "edge": 462,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              437,
+              461,
+              462
+            ],
+            "premises": [
+              {
+                "edge": 437,
+                "state": 1
+              },
+              {
+                "edge": 461,
+                "state": 1
+              }
+            ],
+            "vertex": 245
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 2,
+          "resolved": {
+            "request": 45,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 47,
+          "edge": 107,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              107,
+              109,
+              136,
+              138,
+              139,
+              140
+            ],
+            "premises": [
+              {
+                "edge": 136,
+                "state": 1
+              },
+              {
+                "edge": 140,
+                "state": 1
+              }
+            ],
+            "vertex": 73
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 48,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 49,
+          "edge": 93,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              61,
+              90,
+              92,
+              93
+            ],
+            "premises": [
+              {
+                "edge": 61,
+                "state": 1
+              },
+              {
+                "edge": 92,
+                "state": 1
+              }
+            ],
+            "vertex": 49
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 50,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 50,
+          "edge": 220,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              195,
+              220,
+              222,
+              223
+            ],
+            "premises": [
+              {
+                "edge": 195,
+                "state": 1
+              },
+              {
+                "edge": 222,
+                "state": 0
+              },
+              {
+                "edge": 223,
+                "state": 0
+              }
+            ],
+            "vertex": 117
+          },
+          "later_mark_requests": 8,
+          "first_next_mark_distance": 7,
+          "resolved": {
+            "request": 58,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 51,
+          "edge": 42,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              14,
+              42,
+              43,
+              44
+            ],
+            "premises": [
+              {
+                "edge": 14,
+                "state": 1
+              },
+              {
+                "edge": 44,
+                "state": 1
+              }
+            ],
+            "vertex": 23
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 52,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 52,
+          "edge": 4,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              4,
+              5,
+              6
+            ],
+            "premises": [
+              {
+                "edge": 5,
+                "state": 1
+              },
+              {
+                "edge": 6,
+                "state": 1
+              }
+            ],
+            "vertex": 3
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 53,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 55,
+          "edge": 92,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              61,
+              90,
+              92,
+              93
+            ],
+            "premises": [
+              {
+                "edge": 61,
+                "state": 1
+              },
+              {
+                "edge": 90,
+                "state": 0
+              },
+              {
+                "edge": 93,
+                "state": 0
+              }
+            ],
+            "vertex": 49
+          },
+          "later_mark_requests": 0,
+          "first_next_mark_distance": null,
+          "resolved": null,
+          "premises_invalidated_at": 56,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 58,
+          "edge": 219,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              193,
+              219,
+              220,
+              221
+            ],
+            "premises": [
+              {
+                "edge": 220,
+                "state": 1
+              },
+              {
+                "edge": 221,
+                "state": 1
+              }
+            ],
+            "vertex": 116
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 59,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 58,
+          "edge": 193,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              193,
+              219,
+              220,
+              221
+            ],
+            "premises": [
+              {
+                "edge": 220,
+                "state": 1
+              },
+              {
+                "edge": 221,
+                "state": 1
+              }
+            ],
+            "vertex": 116
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 59,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 60,
+          "edge": 206,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              178,
+              203,
+              205,
+              206
+            ],
+            "premises": [
+              {
+                "edge": 178,
+                "state": 0
+              },
+              {
+                "edge": 203,
+                "state": 1
+              },
+              {
+                "edge": 205,
+                "state": 0
+              }
+            ],
+            "vertex": 107
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 61,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 60,
+          "edge": 271,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              240,
+              269,
+              271,
+              272
+            ],
+            "premises": [
+              {
+                "edge": 240,
+                "state": 1
+              },
+              {
+                "edge": 269,
+                "state": 1
+              }
+            ],
+            "vertex": 142
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 61,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 60,
+          "edge": 272,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              240,
+              269,
+              271,
+              272
+            ],
+            "premises": [
+              {
+                "edge": 240,
+                "state": 1
+              },
+              {
+                "edge": 269,
+                "state": 1
+              }
+            ],
+            "vertex": 142
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 61,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 62,
+          "edge": 328,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              301,
+              328,
+              329,
+              330
+            ],
+            "premises": [
+              {
+                "edge": 301,
+                "state": 1
+              },
+              {
+                "edge": 329,
+                "state": 1
+              }
+            ],
+            "vertex": 173
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 63,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 62,
+          "edge": 330,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              301,
+              328,
+              329,
+              330
+            ],
+            "premises": [
+              {
+                "edge": 301,
+                "state": 1
+              },
+              {
+                "edge": 329,
+                "state": 1
+              }
+            ],
+            "vertex": 173
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 64,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 67,
+          "edge": 324,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              295,
+              324,
+              325
+            ],
+            "premises": [
+              {
+                "edge": 295,
+                "state": 0
+              },
+              {
+                "edge": 325,
+                "state": 0
+              }
+            ],
+            "vertex": 170
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 68,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 68,
+          "edge": 351,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              324,
+              351,
+              353,
+              354
+            ],
+            "premises": [
+              {
+                "edge": 324,
+                "state": 0
+              },
+              {
+                "edge": 353,
+                "state": 1
+              },
+              {
+                "edge": 354,
+                "state": 0
+              }
+            ],
+            "vertex": 186
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 69,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 70,
+          "edge": 421,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              421,
+              423
+            ],
+            "premises": [
+              {
+                "edge": 423,
+                "state": 0
+              }
+            ],
+            "vertex": 221
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 1,
+          "resolved": {
+            "request": 72,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 70,
+          "edge": 426,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              393,
+              423,
+              424,
+              425,
+              426
+            ],
+            "premises": [
+              {
+                "edge": 393,
+                "state": 1
+              },
+              {
+                "edge": 424,
+                "state": 1
+              }
+            ],
+            "vertex": 222
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 71,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 71,
+          "edge": 390,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              357,
+              386,
+              389,
+              390
+            ],
+            "premises": [
+              {
+                "edge": 357,
+                "state": 1
+              },
+              {
+                "edge": 389,
+                "state": 1
+              }
+            ],
+            "vertex": 204
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 72,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 73,
+          "edge": 448,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              448,
+              450,
+              451,
+              452
+            ],
+            "premises": [
+              {
+                "edge": 450,
+                "state": 0
+              },
+              {
+                "edge": 451,
+                "state": 1
+              },
+              {
+                "edge": 452,
+                "state": 0
+              }
+            ],
+            "vertex": 237
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 74,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 73,
+          "edge": 469,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              451,
+              469,
+              470
+            ],
+            "premises": [
+              {
+                "edge": 451,
+                "state": 1
+              },
+              {
+                "edge": 470,
+                "state": 1
+              }
+            ],
+            "vertex": 253
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 74,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 74,
+          "edge": 409,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              407,
+              409,
+              438,
+              440
+            ],
+            "premises": [
+              {
+                "edge": 407,
+                "state": 1
+              },
+              {
+                "edge": 438,
+                "state": 0
+              },
+              {
+                "edge": 440,
+                "state": 0
+              }
+            ],
+            "vertex": 231
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 75,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 74,
+          "edge": 464,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              440,
+              463,
+              464
+            ],
+            "premises": [
+              {
+                "edge": 440,
+                "state": 0
+              },
+              {
+                "edge": 463,
+                "state": 1
+              }
+            ],
+            "vertex": 247
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 75,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 75,
+          "edge": 416,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              416,
+              418,
+              442,
+              444
+            ],
+            "premises": [
+              {
+                "edge": 418,
+                "state": 1
+              },
+              {
+                "edge": 444,
+                "state": 1
+              }
+            ],
+            "vertex": 234
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 76,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 75,
+          "edge": 442,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              416,
+              418,
+              442,
+              444
+            ],
+            "premises": [
+              {
+                "edge": 418,
+                "state": 1
+              },
+              {
+                "edge": 444,
+                "state": 1
+              }
+            ],
+            "vertex": 234
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 76,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 80,
+          "edge": 39,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              8,
+              36,
+              38,
+              39
+            ],
+            "premises": [
+              {
+                "edge": 8,
+                "state": 1
+              },
+              {
+                "edge": 36,
+                "state": 0
+              },
+              {
+                "edge": 38,
+                "state": 0
+              }
+            ],
+            "vertex": 20
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 81,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 81,
+          "edge": 93,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              61,
+              90,
+              92,
+              93
+            ],
+            "premises": [
+              {
+                "edge": 61,
+                "state": 1
+              },
+              {
+                "edge": 92,
+                "state": 1
+              }
+            ],
+            "vertex": 49
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 82,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 81,
+          "edge": 95,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              92,
+              94,
+              95
+            ],
+            "premises": [
+              {
+                "edge": 92,
+                "state": 1
+              },
+              {
+                "edge": 94,
+                "state": 0
+              }
+            ],
+            "vertex": 50
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 82,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 82,
+          "edge": 161,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              127,
+              159,
+              161,
+              162
+            ],
+            "premises": [
+              {
+                "edge": 127,
+                "state": 1
+              },
+              {
+                "edge": 159,
+                "state": 1
+              }
+            ],
+            "vertex": 83
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 83,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 82,
+          "edge": 123,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              93,
+              122,
+              123
+            ],
+            "premises": [
+              {
+                "edge": 93,
+                "state": 0
+              },
+              {
+                "edge": 122,
+                "state": 0
+              }
+            ],
+            "vertex": 65
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 83,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        }
+      ]
+    }
+  },
+  "public_low": {
+    "astra": {
+      "new_verified_local_pending_marks": 2,
+      "next_mark_at_least_three_edges_away": 1,
+      "stable_unmarked_at_end": 0,
+      "cases": [
+        {
+          "request": 33,
+          "edge": 353,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              325,
+              327,
+              353,
+              355
+            ],
+            "premises": [
+              {
+                "edge": 325,
+                "state": 0
+              },
+              {
+                "edge": 327,
+                "state": 0
+              },
+              {
+                "edge": 355,
+                "state": 1
+              }
+            ],
+            "vertex": 187
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 34,
+            "state": 1
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 36,
+          "edge": 421,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              388,
+              390,
+              419,
+              421,
+              422
+            ],
+            "premises": [
+              {
+                "edge": 419,
+                "state": 1
+              },
+              {
+                "edge": 422,
+                "state": 1
+              }
+            ],
+            "vertex": 220
+          },
+          "later_mark_requests": 24,
+          "first_next_mark_distance": 4,
+          "resolved": {
+            "request": 63,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        }
+      ]
+    },
+    "sol": {
+      "new_verified_local_pending_marks": 7,
+      "next_mark_at_least_three_edges_away": 1,
+      "stable_unmarked_at_end": 0,
+      "cases": [
+        {
+          "request": 2,
+          "edge": 421,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              421,
+              423
+            ],
+            "premises": [
+              {
+                "edge": 423,
+                "state": 0
+              }
+            ],
+            "vertex": 221
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 3,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 5,
+          "edge": 414,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              382,
+              411,
+              414,
+              415,
+              416
+            ],
+            "premises": [
+              {
+                "edge": 382,
+                "state": 1
+              },
+              {
+                "edge": 415,
+                "state": 1
+              }
+            ],
+            "vertex": 217
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 6,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 7,
+          "edge": 386,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              357,
+              386,
+              389,
+              390
+            ],
+            "premises": [
+              {
+                "edge": 357,
+                "state": 1
+              },
+              {
+                "edge": 389,
+                "state": 1
+              }
+            ],
+            "vertex": 204
+          },
+          "later_mark_requests": 1,
+          "first_next_mark_distance": 0,
+          "resolved": {
+            "request": 8,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 19,
+          "edge": 75,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              75,
+              108,
+              109
+            ],
+            "premises": [
+              {
+                "edge": 108,
+                "state": 0
+              },
+              {
+                "edge": 109,
+                "state": 0
+              }
+            ],
+            "vertex": 57
+          },
+          "later_mark_requests": 28,
+          "first_next_mark_distance": 2,
+          "resolved": null,
+          "premises_invalidated_at": 48,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 23,
+          "edge": 284,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              254,
+              282,
+              284
+            ],
+            "premises": [
+              {
+                "edge": 254,
+                "state": 1
+              },
+              {
+                "edge": 282,
+                "state": 1
+              }
+            ],
+            "vertex": 149
+          },
+          "later_mark_requests": 0,
+          "first_next_mark_distance": null,
+          "resolved": null,
+          "premises_invalidated_at": 24,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 46,
+          "edge": 111,
+          "value": 1,
+          "proof": {
+            "value": 1,
+            "kind": "vertex_last_unknown",
+            "scope": [
+              111,
+              138,
+              141,
+              142,
+              143
+            ],
+            "premises": [
+              {
+                "edge": 138,
+                "state": 0
+              },
+              {
+                "edge": 141,
+                "state": 1
+              },
+              {
+                "edge": 142,
+                "state": 0
+              },
+              {
+                "edge": 143,
+                "state": 0
+              }
+            ],
+            "vertex": 74
+          },
+          "later_mark_requests": 2,
+          "first_next_mark_distance": 3,
+          "resolved": {
+            "request": 48,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        },
+        {
+          "request": 74,
+          "edge": 98,
+          "value": 0,
+          "proof": {
+            "value": 0,
+            "kind": "vertex_two_lines",
+            "scope": [
+              65,
+              96,
+              97,
+              98,
+              99
+            ],
+            "premises": [
+              {
+                "edge": 65,
+                "state": 1
+              },
+              {
+                "edge": 97,
+                "state": 1
+              }
+            ],
+            "vertex": 52
+          },
+          "later_mark_requests": 10,
+          "first_next_mark_distance": 2,
+          "resolved": {
+            "request": 86,
+            "state": 0
+          },
+          "premises_invalidated_at": null,
+          "left_unmarked_with_stable_premises": false
+        }
+      ]
+    }
+  }
+}

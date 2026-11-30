@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "experiment": "Size ladder, stage 3: new 703-face puzzle",
+  "size_ladder_faces": [
+    313,
+    466,
+    703
+  ],
+  "advancement": "Continue to the next stage only if both models solve within the allocated budgets; stop at first stage where either fails",
+  "budget_policy": "Ceil(2700 * edges / 472) seconds and ceil(159 * edges / 472) requests, max8 edge changes per mark. User selected proportional budgets.",
+  "models": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "reasoning_effort": "low",
+  "initialization": "New Environment: all edges unknown; notes empty; no supplied checkpoints, prior moves or conversation history",
+  "execution": "Fresh subagents with fork_turns=none and explicit model/effort overrides",
+  "feedback": "Unchanged incremental local feedback and repair-first restrictions",
+  "records": "Six-part public solution record before every action, no sentence or character limit",
+  "local_propagation": "Forced lines and crosses before unrelated region switch, instruction-only",
+  "access": "Own public files, read-only compact formatting and fixed adapter; no computational solving or prior records",
+  "generation_tokens_measured": false,
+  "interventions": [],
+  "puzzle_profile": {
+    "seed": 202611303,
+    "target_seed": 202611303,
+    "basic_fixed": 0,
+    "pair_fixed": 706,
+    "solution_count": 1,
+    "proof_search_nodes": 907,
+    "count_search_nodes": 907,
+    "reverse_order_search_nodes": 907,
+    "target_downhill_acceptance": 0.35,
+    "target_search_steps": 60000,
+    "clues": 390
+  },
+  "timing_metadata": "Both initial participant prompts included the original exact UTC deadline and explicitly allowed read-only wall-clock checks for pacing. No extra budget or puzzle feedback.",
+  "deadlines_utc": {
+    "astra": "2026-11-30 05:03:28 UTC",
+    "sol": "2026-11-30 05:03:31 UTC"
+  },
+  "runtime_incidents": [
+    {
+      "model": "sol",
+      "request": 215,
+      "reported_issue": "Participant reported transient Windows access-denied replacing summary.tmp; no public reply215 was published. Participant chose a new sequential observe to verify retained board state.",
+      "budget_change": false,
+      "parent_puzzle_hint": false,
+      "recovery": "Event215 retained the mark and subsequent event216 observe confirmed the board. Request217 and later actions resumed. Original budgets unchanged; no parent intervention."
+    }
+  ]
+}

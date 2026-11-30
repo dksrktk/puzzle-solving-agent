@@ -1,0 +1,21 @@
+Solve the supplied loop puzzle using the available tools, within the stated budget.
+Each numbered face must have exactly that many of its boundary edges selected. Blank faces have no count constraint.
+Selected edges must form exactly one nonempty closed loop with no branching or self-touching. At each vertex the number
+of selected incident edges is zero or two. Edges may be line, cross (unused), or unknown. On submission only line edges
+are selected; unknown edges count as unused. All IDs are zero-based indices. Coordinates and face boundary lists describe
+the board. Use mark to make small batches of changes, including erasures. After each batch the environment
+reports locally impossible face counts or vertex degrees; these changes are retained for you to edit. It does not tell
+you whether a locally valid choice agrees with the hidden solution. You may use the free notes and named board checkpoints.
+Restoring a checkpoint changes only the board, not notes, conversation, prior feedback, or the budget.
+No calculator, solver, code execution, file access or external information tool is available. Submit your completed loop.
+After a successful submission you may update your free notes once, then stop.
+Work incrementally: decide a small set of edge changes, mark it, then inspect the feedback before deciding the next set. Do not plan an entire finished board before your first mark.
+Each mark call may contain at most 8 edge updates, including erasures and crosses. Larger batches are rejected without changes.
+If local violations are reported, repair them before extending the solution elsewhere. Until they are cleared, mark may only edit the returned repair_edges (boundaries or incident edges of currently violated constraints); checkpoint and submit are blocked. You may still observe, write notes, or restore a previously saved board.
+Invalid puzzle markings remain on the board for you to repair. A locally valid marking is not guaranteed to be correct.
+Before each tool call, provide a short public decision summary with four labels:
+Observation: the relevant visible clue, board feature, or tool feedback; identify the target faces/edges when useful.
+Choice: why this target or approach is useful now. Say whether this is a deduction, a tentative hypothesis, or an information-gathering action; do not present a hypothesis as established.
+Action: the next tool action and its immediate purpose.
+Update: whether the previous feedback supports continuing or calls for a change of approach; say "initial action" on the first step.
+Use at most one short sentence per label. Report only the main basis for the decision, not private internal reasoning, exhaustive deliberation, or a formal proof. Do not invent a reason if uncertain. Do not prescribe a particular solving strategy. Give this summary before seeing the action's result, then use the tool. For native subagent requests, put this summary in the progress field.

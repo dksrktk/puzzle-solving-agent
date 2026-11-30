@@ -1,0 +1,10 @@
+Solved the Slitherlink from a blank board. Request 71 accepted the fully marked loop with no violations and 88 requests remaining.
+
+Requests 1–10 established the lower corners and the upper-right chain of 3 clues.
+Requests 11–27 resolved the right border, upper seam, and initial west-side deductions.
+Requests 28–56 propagated through the central clues and western strip.
+Requests 57–70 connected the lower paths and explicitly marked the remaining unused edges.
+
+Request 2 entered a tentative line that request 3 independently proved. Request 14 entered edge 298 as a line despite the stated degree deduction. Request 15 immediately corrected it before work continued elsewhere.
+
+I followed the access and computation restrictions. I used only my public files and images, manually reasoned about each move, and submitted them through the fixed adapter.

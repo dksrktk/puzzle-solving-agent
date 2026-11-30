@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "experiment": "Size ladder, stage 2: new 466-face puzzle",
+  "size_ladder_faces": [
+    313,
+    466,
+    703
+  ],
+  "advancement": "Continue to the next stage only if both models solve within the allocated budgets; stop at first stage where either fails",
+  "budget_policy": "Ceil(2700 * edges / 472) seconds and ceil(159 * edges / 472) requests, max8 edge changes per mark. User selected proportional budgets.",
+  "models": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "reasoning_effort": "low",
+  "initialization": "New Environment: all edges unknown; notes empty; no supplied checkpoints, prior moves or conversation history",
+  "execution": "Fresh subagents with fork_turns=none and explicit model/effort overrides",
+  "feedback": "Unchanged incremental local feedback and repair-first restrictions",
+  "records": "Six-part public solution record before every action, no sentence or character limit",
+  "local_propagation": "Forced lines and crosses before unrelated region switch, instruction-only",
+  "access": "Own public files, read-only compact formatting and fixed adapter; no computational solving or prior records",
+  "generation_tokens_measured": false,
+  "interventions": [
+    {
+      "model": "sol",
+      "seconds": 1608.112,
+      "type": "requested_deadline_timestamp",
+      "message": "Requested timing information only: your original wall-clock deadline is 2026-11-30 02:31:48 UTC. Approximately 67 minutes 58 seconds remain. The original 335-request and 5687-second limits are unchanged. No puzzle feedback or additional budget is being provided."
+    }
+  ],
+  "puzzle_profile": {
+    "seed": 202611302,
+    "target_seed": 202611303,
+    "basic_fixed": 0,
+    "pair_fixed": 261,
+    "solution_count": 1,
+    "proof_search_nodes": 1385,
+    "count_search_nodes": 1385,
+    "reverse_order_search_nodes": 1385,
+    "clues": 248
+  }
+}

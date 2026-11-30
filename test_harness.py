@@ -22,7 +22,11 @@ class HarnessTests(unittest.TestCase):
             packet=(out/'solver-memory.json').read_text(encoding='utf-8')
             for hidden in ('solution_edges','research_score','encrypted_content','correct_assigned'):
                 self.assertNotIn(hidden,packet)
-            result=action(out,{'id':1,'tool':'observe','arguments':{'face_ids':[3]},'progress':'Inspect another patch.'})
+            long_record='Inspect another patch.\n'+'Basis: inspect the visible incident edges before marking.\n'*50
+            self.assertGreater(len(long_record),2000)
+            with self.assertRaisesRegex(ValueError,'nonempty'):
+                action(out,{'id':1,'tool':'observe','arguments':{'face_ids':[3]},'progress':'   '})
+            result=action(out,{'id':1,'tool':'observe','arguments':{'face_ids':[3]},'progress':long_record})
             self.assertTrue(result['public']['ok'])
             self.assertNotIn('research_only',result['public'])
             self.assertNotIn('correct_assigned',result['public'])
@@ -42,10 +46,15 @@ class HarnessTests(unittest.TestCase):
             build_replay(out)
             progress=(out/'progress.txt').read_text(encoding='utf-8')
             self.assertEqual(progress.count('Inspect another patch.'),1)
+            self.assertIn(long_record.strip(),progress)
             self.assertIn('Oversized batch test.',progress)
             from subagent_session import unrestrict
             full=Path(folder)/'full'
-            unrestrict(out,full,model='gpt-6.2-sol')
+            handoff=unrestrict(out,full,model='gpt-6.2-sol')
+            instructions=Path(handoff['instructions']).read_text(encoding='utf-8')
+            self.assertIn(PROGRESS_INSTRUCTION,instructions)
+            self.assertIn('repair_edges',instructions)
+            self.assertNotIn('any number of simultaneous changes',instructions)
             self.assertEqual(json.loads((full/'session.json').read_text(encoding='utf-8'))['config']['model'],'gpt-6.2-sol')
             snapshot=json.loads((full/'full-view.json').read_text(encoding='utf-8'))
             self.assertEqual(len(snapshot['faces']),len(self.p.faces))
@@ -58,6 +67,13 @@ class HarnessTests(unittest.TestCase):
                 {'edge':e,'state':'line'} for e in range(9)]},'progress':'Batch limit still applies.'})
             self.assertFalse(result['public']['ok'])
             self.assertEqual(json.loads((full/'session.json').read_text(encoding='utf-8'))['state'],before)
+            action(full,{'id':3,'tool':'checkpoint','arguments':{'name':'base'},'progress':'Save the board.'})
+            action(full,{'id':4,'tool':'mark','arguments':{'updates':[{'edge':0,'state':'line'}]},'progress':'Try one edge.'})
+            action(full,{'id':5,'tool':'restore','arguments':{'name':'base'},'progress':'Restore the board.'})
+            summary=json.loads((full/'summary.json').read_text(encoding='utf-8'))
+            self.assertEqual(summary['mark_edge_edits'],1)
+            self.assertEqual(summary['restored_edges'],1)
+            self.assertEqual(summary['restore_calls'],1)
 
     def test_latest_overview_keeps_all_text_and_does_not_mutate_history(self):
         old={'type':'input_image','image_url':'old'};new={'type':'input_image','image_url':'new'}

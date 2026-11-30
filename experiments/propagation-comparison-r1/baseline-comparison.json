@@ -1,0 +1,756 @@
+{
+  "baseline": {
+    "astra": {
+      "model": "gpt-6.2-astra",
+      "status": "solved",
+      "solved": true,
+      "seconds": 1168.188,
+      "tool_calls": 34,
+      "mark_calls": 27,
+      "mark_edits": 116,
+      "assigned_edge_revisions": 77,
+      "unknown_to_cross": 2,
+      "incorrect_unknown_to_cross": 0,
+      "incorrect_new_assignments": 3,
+      "restore_calls": 2,
+      "restored_edges": 438,
+      "local_error_responses": 8,
+      "rejected_requests": 0,
+      "first_valid_loop": {
+        "request": 33,
+        "seconds": 1159.987
+      },
+      "first_all_clues": {
+        "request": 24,
+        "seconds": 755.284
+      },
+      "first_fully_marked": null,
+      "final_unknown": 163,
+      "final_wrong": 0,
+      "final_direct_forced_unknowns": 162,
+      "fully_labeled_progress": 32,
+      "examples": {
+        "421": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 9,
+              "edge_state": -1
+            },
+            {
+              "request": 10,
+              "edge_state": -1
+            },
+            {
+              "request": 11,
+              "edge_state": -1
+            },
+            {
+              "request": 12,
+              "edge_state": -1
+            },
+            {
+              "request": 13,
+              "edge_state": -1
+            },
+            {
+              "request": 14,
+              "edge_state": -1
+            },
+            {
+              "request": 15,
+              "edge_state": -1
+            },
+            {
+              "request": 16,
+              "edge_state": -1
+            },
+            {
+              "request": 17,
+              "edge_state": -1
+            },
+            {
+              "request": 18,
+              "edge_state": -1
+            },
+            {
+              "request": 19,
+              "edge_state": -1
+            },
+            {
+              "request": 20,
+              "edge_state": -1
+            },
+            {
+              "request": 21,
+              "edge_state": -1
+            },
+            {
+              "request": 22,
+              "edge_state": -1
+            },
+            {
+              "request": 23,
+              "edge_state": -1
+            },
+            {
+              "request": 24,
+              "edge_state": -1
+            },
+            {
+              "request": 25,
+              "edge_state": -1
+            },
+            {
+              "request": 26,
+              "edge_state": -1
+            },
+            {
+              "request": 27,
+              "edge_state": -1
+            },
+            {
+              "request": 28,
+              "edge_state": -1
+            },
+            {
+              "request": 29,
+              "edge_state": -1
+            },
+            {
+              "request": 30,
+              "edge_state": -1
+            },
+            {
+              "request": 31,
+              "edge_state": -1
+            },
+            {
+              "request": 32,
+              "edge_state": -1
+            },
+            {
+              "request": 33,
+              "edge_state": -1
+            },
+            {
+              "request": 34,
+              "edge_state": -1
+            }
+          ],
+          "final_state": -1
+        },
+        "372": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 12,
+              "edge_state": -1
+            },
+            {
+              "request": 13,
+              "edge_state": -1
+            },
+            {
+              "request": 14,
+              "edge_state": -1
+            },
+            {
+              "request": 15,
+              "edge_state": -1
+            },
+            {
+              "request": 16,
+              "edge_state": -1
+            },
+            {
+              "request": 17,
+              "edge_state": -1
+            },
+            {
+              "request": 18,
+              "edge_state": -1
+            },
+            {
+              "request": 19,
+              "edge_state": -1
+            },
+            {
+              "request": 20,
+              "edge_state": -1
+            },
+            {
+              "request": 21,
+              "edge_state": -1
+            },
+            {
+              "request": 22,
+              "edge_state": -1
+            },
+            {
+              "request": 23,
+              "edge_state": -1
+            },
+            {
+              "request": 24,
+              "edge_state": -1
+            },
+            {
+              "request": 25,
+              "edge_state": -1
+            },
+            {
+              "request": 26,
+              "edge_state": -1
+            },
+            {
+              "request": 27,
+              "edge_state": -1
+            },
+            {
+              "request": 28,
+              "edge_state": -1
+            },
+            {
+              "request": 29,
+              "edge_state": -1
+            },
+            {
+              "request": 30,
+              "edge_state": -1
+            },
+            {
+              "request": 31,
+              "edge_state": -1
+            },
+            {
+              "request": 32,
+              "edge_state": -1
+            },
+            {
+              "request": 33,
+              "edge_state": -1
+            },
+            {
+              "request": 34,
+              "edge_state": -1
+            }
+          ],
+          "final_state": -1
+        }
+      }
+    },
+    "sol": {
+      "model": "gpt-6.2-sol",
+      "status": "solved",
+      "solved": true,
+      "seconds": 1766.394,
+      "tool_calls": 33,
+      "mark_calls": 29,
+      "mark_edits": 185,
+      "assigned_edge_revisions": 134,
+      "unknown_to_cross": 4,
+      "incorrect_unknown_to_cross": 2,
+      "incorrect_new_assignments": 14,
+      "restore_calls": 0,
+      "restored_edges": 0,
+      "local_error_responses": 2,
+      "rejected_requests": 0,
+      "first_valid_loop": {
+        "request": 32,
+        "seconds": 1760.777
+      },
+      "first_all_clues": {
+        "request": 14,
+        "seconds": 789.32
+      },
+      "first_fully_marked": null,
+      "final_unknown": 162,
+      "final_wrong": 0,
+      "final_direct_forced_unknowns": 161,
+      "fully_labeled_progress": 33,
+      "examples": {
+        "421": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 14,
+              "edge_state": -1
+            },
+            {
+              "request": 15,
+              "edge_state": -1
+            },
+            {
+              "request": 16,
+              "edge_state": -1
+            },
+            {
+              "request": 17,
+              "edge_state": -1
+            },
+            {
+              "request": 18,
+              "edge_state": -1
+            },
+            {
+              "request": 19,
+              "edge_state": -1
+            },
+            {
+              "request": 20,
+              "edge_state": -1
+            },
+            {
+              "request": 21,
+              "edge_state": -1
+            },
+            {
+              "request": 22,
+              "edge_state": -1
+            },
+            {
+              "request": 23,
+              "edge_state": -1
+            },
+            {
+              "request": 24,
+              "edge_state": -1
+            },
+            {
+              "request": 25,
+              "edge_state": -1
+            },
+            {
+              "request": 26,
+              "edge_state": -1
+            },
+            {
+              "request": 27,
+              "edge_state": -1
+            },
+            {
+              "request": 28,
+              "edge_state": -1
+            },
+            {
+              "request": 29,
+              "edge_state": -1
+            },
+            {
+              "request": 30,
+              "edge_state": -1
+            },
+            {
+              "request": 31,
+              "edge_state": -1
+            },
+            {
+              "request": 32,
+              "edge_state": -1
+            },
+            {
+              "request": 33,
+              "edge_state": -1
+            }
+          ],
+          "final_state": -1
+        },
+        "372": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 11,
+              "edge_state": -1
+            },
+            {
+              "request": 12,
+              "edge_state": -1
+            },
+            {
+              "request": 13,
+              "edge_state": -1
+            },
+            {
+              "request": 14,
+              "edge_state": -1
+            },
+            {
+              "request": 15,
+              "edge_state": -1
+            },
+            {
+              "request": 16,
+              "edge_state": -1
+            },
+            {
+              "request": 17,
+              "edge_state": -1
+            },
+            {
+              "request": 18,
+              "edge_state": -1
+            },
+            {
+              "request": 19,
+              "edge_state": -1
+            },
+            {
+              "request": 20,
+              "edge_state": -1
+            },
+            {
+              "request": 21,
+              "edge_state": -1
+            },
+            {
+              "request": 22,
+              "edge_state": -1
+            },
+            {
+              "request": 23,
+              "edge_state": -1
+            },
+            {
+              "request": 24,
+              "edge_state": -1
+            },
+            {
+              "request": 25,
+              "edge_state": -1
+            },
+            {
+              "request": 26,
+              "edge_state": -1
+            },
+            {
+              "request": 27,
+              "edge_state": -1
+            },
+            {
+              "request": 28,
+              "edge_state": -1
+            },
+            {
+              "request": 29,
+              "edge_state": -1
+            },
+            {
+              "request": 30,
+              "edge_state": -1
+            },
+            {
+              "request": 31,
+              "edge_state": -1
+            },
+            {
+              "request": 32,
+              "edge_state": -1
+            },
+            {
+              "request": 33,
+              "edge_state": -1
+            }
+          ],
+          "final_state": -1
+        }
+      }
+    }
+  },
+  "propagation": {
+    "astra": {
+      "model": "gpt-6.2-astra",
+      "status": "time_budget",
+      "solved": false,
+      "seconds": 2700,
+      "tool_calls": 106,
+      "mark_calls": 102,
+      "mark_edits": 370,
+      "assigned_edge_revisions": 219,
+      "unknown_to_cross": 106,
+      "incorrect_unknown_to_cross": 7,
+      "incorrect_new_assignments": 21,
+      "restore_calls": 3,
+      "restored_edges": 90,
+      "local_error_responses": 79,
+      "rejected_requests": 1,
+      "first_valid_loop": null,
+      "first_all_clues": {
+        "request": 95,
+        "seconds": 2355.516
+      },
+      "first_fully_marked": null,
+      "final_unknown": 73,
+      "final_wrong": 79,
+      "final_direct_forced_unknowns": 70,
+      "fully_labeled_progress": 106,
+      "examples": {
+        "421": {
+          "when_two_supporting_lines_present": [],
+          "final_state": -1
+        },
+        "372": {
+          "when_two_supporting_lines_present": [],
+          "final_state": -1
+        }
+      }
+    },
+    "sol": {
+      "model": "gpt-6.2-sol",
+      "status": "solved",
+      "solved": true,
+      "seconds": 1380.585,
+      "tool_calls": 84,
+      "mark_calls": 78,
+      "mark_edits": 542,
+      "assigned_edge_revisions": 97,
+      "unknown_to_cross": 256,
+      "incorrect_unknown_to_cross": 29,
+      "incorrect_new_assignments": 59,
+      "restore_calls": 1,
+      "restored_edges": 225,
+      "local_error_responses": 4,
+      "rejected_requests": 1,
+      "first_valid_loop": {
+        "request": 83,
+        "seconds": 1351.756
+      },
+      "first_all_clues": {
+        "request": 77,
+        "seconds": 1257.206
+      },
+      "first_fully_marked": {
+        "request": 77,
+        "seconds": 1257.206
+      },
+      "final_unknown": 0,
+      "final_wrong": 0,
+      "final_direct_forced_unknowns": 0,
+      "fully_labeled_progress": 84,
+      "examples": {
+        "421": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 72,
+              "edge_state": 0
+            },
+            {
+              "request": 73,
+              "edge_state": 0
+            },
+            {
+              "request": 74,
+              "edge_state": 0
+            },
+            {
+              "request": 75,
+              "edge_state": 0
+            },
+            {
+              "request": 76,
+              "edge_state": 0
+            },
+            {
+              "request": 77,
+              "edge_state": 0
+            },
+            {
+              "request": 78,
+              "edge_state": 0
+            },
+            {
+              "request": 79,
+              "edge_state": 0
+            },
+            {
+              "request": 80,
+              "edge_state": 0
+            },
+            {
+              "request": 81,
+              "edge_state": 0
+            },
+            {
+              "request": 82,
+              "edge_state": 0
+            },
+            {
+              "request": 83,
+              "edge_state": 0
+            },
+            {
+              "request": 84,
+              "edge_state": 0
+            }
+          ],
+          "final_state": 0
+        },
+        "372": {
+          "when_two_supporting_lines_present": [
+            {
+              "request": 44,
+              "edge_state": 0
+            },
+            {
+              "request": 45,
+              "edge_state": 0
+            },
+            {
+              "request": 46,
+              "edge_state": 0
+            },
+            {
+              "request": 47,
+              "edge_state": 0
+            },
+            {
+              "request": 48,
+              "edge_state": 0
+            },
+            {
+              "request": 49,
+              "edge_state": 0
+            },
+            {
+              "request": 50,
+              "edge_state": 0
+            },
+            {
+              "request": 51,
+              "edge_state": 0
+            },
+            {
+              "request": 52,
+              "edge_state": 0
+            },
+            {
+              "request": 53,
+              "edge_state": 0
+            },
+            {
+              "request": 54,
+              "edge_state": 0
+            },
+            {
+              "request": 55,
+              "edge_state": 0
+            },
+            {
+              "request": 56,
+              "edge_state": 0
+            },
+            {
+              "request": 57,
+              "edge_state": 0
+            },
+            {
+              "request": 58,
+              "edge_state": 0
+            },
+            {
+              "request": 59,
+              "edge_state": 0
+            },
+            {
+              "request": 60,
+              "edge_state": 0
+            },
+            {
+              "request": 61,
+              "edge_state": 0
+            },
+            {
+              "request": 62,
+              "edge_state": 0
+            },
+            {
+              "request": 63,
+              "edge_state": 0
+            },
+            {
+              "request": 64,
+              "edge_state": 0
+            },
+            {
+              "request": 65,
+              "edge_state": 0
+            },
+            {
+              "request": 66,
+              "edge_state": 0
+            },
+            {
+              "request": 67,
+              "edge_state": 0
+            },
+            {
+              "request": 68,
+              "edge_state": 0
+            },
+            {
+              "request": 69,
+              "edge_state": 0
+            },
+            {
+              "request": 70,
+              "edge_state": 0
+            },
+            {
+              "request": 71,
+              "edge_state": 0
+            },
+            {
+              "request": 72,
+              "edge_state": 0
+            },
+            {
+              "request": 73,
+              "edge_state": 0
+            },
+            {
+              "request": 74,
+              "edge_state": 0
+            },
+            {
+              "request": 75,
+              "edge_state": 0
+            },
+            {
+              "request": 76,
+              "edge_state": 0
+            },
+            {
+              "request": 77,
+              "edge_state": 0
+            },
+            {
+              "request": 78,
+              "edge_state": 0
+            },
+            {
+              "request": 79,
+              "edge_state": 0
+            },
+            {
+              "request": 80,
+              "edge_state": 0
+            },
+            {
+              "request": 81,
+              "edge_state": 0
+            },
+            {
+              "request": 82,
+              "edge_state": 0
+            },
+            {
+              "request": 83,
+              "edge_state": 0
+            },
+            {
+              "request": 84,
+              "edge_state": 0
+            }
+          ],
+          "final_state": 0
+        }
+      }
+    }
+  }
+}

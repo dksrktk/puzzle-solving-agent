@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "stages": [
+    {
+      "stage": 1,
+      "width": 18,
+      "seed": 202611301,
+      "faces": 313,
+      "edges": 673,
+      "puzzle": "puzzles/scale-stage1/puzzle.json",
+      "run": "scale-s1-low-r1"
+    },
+    {
+      "stage": 2,
+      "width": 22,
+      "seed": 202611302,
+      "faces": 466,
+      "edges": 994,
+      "puzzle": "puzzles/scale-stage2/puzzle.json",
+      "run": "scale-s2-low-r1"
+    },
+    {
+      "stage": 3,
+      "width": 27,
+      "seed": 202611303,
+      "faces": 703,
+      "edges": 1486,
+      "puzzle": "puzzles/scale-stage3/puzzle.json",
+      "run": "scale-s3-low-r1"
+    }
+  ],
+  "advancement": "Execute the next stage only after both participants solve the current one. Stop at the first stage where either fails, or after stage3.",
+  "models": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "effort": "low",
+  "budget": "ceil(2700 * edge_count / 472) seconds and ceil(159 * edge_count / 472) environment requests per participant; max8 updates per mark",
+  "user_selected_budget_policy": "Scale budgets with edge count",
+  "initialization": "Fresh agents every stage, all edges unknown, empty notes, no supplied checkpoints, no previous stage history",
+  "records": "Six-part public action rationale, assumptions and revisions before every action; no sentence/character cap",
+  "generation": "New random graph and target at every stage, matching split/merge ratios and target loop fraction; clue density target101/217, retain clues whenever uniqueness is unproved",
+  "verification": "Validated existing exact solver, completed uniqueness exclusion, exhaustive solution count, reversed-order exclusion; timeouts are not proofs",
+  "interpretation": "One puzzle and one run per model per size. Not a proof that difficulty or model capability depends on size alone.",
+  "generation_notes": [
+    {
+      "stage": 2,
+      "note": "Initial target-length search failed before any solver run; no puzzle accepted. Generator now skips unsuccessful target searches and uses its existing eight-seed candidate loop, preserving graph seed, target length and all uniqueness checks."
+    },
+    {
+      "stage": 3,
+      "graph_seed": 202611303,
+      "failed_target_seeds": [
+        202611303,
+        202611304,
+        202611305,
+        202611306,
+        202611307,
+        202611308,
+        202611309,
+        202611310
+      ],
+      "best_lengths": [
+        670,
+        678,
+        678,
+        678,
+        682,
+        680,
+        683,
+        682
+      ],
+      "required_length": 693,
+      "original_downhill_acceptance": 0.52,
+      "new_downhill_acceptance": 0.35,
+      "note": "All eight initial target searches stopped at 60000 proposals before reaching the required loop length; none was accepted or shown to participants. Preserve graph, target length, clue target and uniqueness checks; bias subsequent target search toward longer loops. Stage1/2 remain reproducible using the default 0.52. No participant clock started."
+    }
+  ]
+}

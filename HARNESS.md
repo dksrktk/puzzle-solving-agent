@@ -104,7 +104,7 @@ python run_harness.py --puzzles expanded-results.json --repeats 1 --resume runs/
 - `events.jsonl`: 요청 시점, 모델 출력·사용량, 도구 인수와 응답, 각 변의 변경 전후, 보드 상태, 노트, 연구자 전용 채점 결과.
 - `summary.json`: 성공 여부, 종료 이유, 토큰·시간·호출 수, 변 수정·복원 횟수, 최종 상태 채점.
 - `notes.txt`: 최종 자유 노트.
-- `progress.txt`: 모델의 일반 텍스트 메시지. `--progress-updates`를 켜면 도구 호출 전 현재 접근·막힌 점·방향 전환을 짧게 설명하도록 요청한다. 특정 풀이법이나 증명 형식은 지정하지 않는다.
+- `progress.txt`: 모델의 일반 텍스트 메시지. `--progress-updates`를 켜면 도구 호출 전 Observation(공개 단서), Basis(근거와 적용 규칙), Assumptions(사용한 가정과 철회 조건), Choice(목표와 선택 이유), Action(다음 행동), Update(피드백에 따른 판단 변화)를 공개 풀이 기록으로 요청한다. 문장 수 제한 없이 검증 가능한 근거를 작성하며 특정 풀이법은 지정하지 않는다. 서브에이전트는 같은 내용을 매 요청의 progress에 넣고 별도 2,000자 제한을 적용하지 않는다. 기록과 리플레이는 실제 호출·피드백과 함께 보존한다. 항목별 내용 준수는 프롬프트로 요청하며 자동 의미 검증은 하지 않는다. 이전 시행의 네 항목·한 문장 지시와 당시 기록은 변경하지 않는다.
 - `reasoning-summary.txt`: API가 제공한 추론 요약을 호출 순서대로 저장한다. 응답을 받을 때마다 추가되며, 한도 초과로 중단된 응답도 반환된 요약은 보존한다.
 - `replay.html`: 인터넷 연결 없이 여는 보드 타임라인. 이전/다음/재생/슬라이더로 이동하며 노트와 피드백을 확인한다.
 
@@ -149,7 +149,7 @@ API 연동은 [OpenAI 함수 호출 문서](https://developers.openai.com/api/do
 
 ### Codex 서브에이전트 실행
 
-`subagent_session.py`는 부모 에이전트가 조작하는 연결 도구다. `init --source <선택적 관찰 원본> --puzzle expanded-results.json --out <새 폴더>`로 표시·관찰 기억을 복원하고 공개 인계 기록을 만든다. `act --out <폴더> --request <JSON>`으로 순차 요청을 처리한다. 요청은 `id`, `tool`, `arguments`, 짧은 `progress`로 구성된다. 8개 표시 제한, 오류 우선 수정, 미관찰 변 수정 거부를 기존 환경에서 그대로 적용한다. `finish --out <폴더>`는 리플레이를 만든다.
+`subagent_session.py`는 부모 에이전트가 조작하는 연결 도구다. `init --source <선택적 관찰 원본> --puzzle expanded-results.json --out <새 폴더>`로 표시·관찰 기억을 복원하고 공개 인계 기록을 만든다. `act --out <폴더> --request <JSON>`으로 순차 요청을 처리한다. 요청은 `id`, `tool`, `arguments`, 비어 있지 않은 공개 풀이 기록 `progress`로 구성된다. 8개 표시 제한, 오류 우선 수정, 미관찰 변 수정 거부를 기존 환경에서 그대로 적용한다. `finish --out <폴더>`는 리플레이를 만든다.
 
 모델에는 `solver-memory.json`, 개요 PNG, 각 `reply-NNNN.json`만 허용한다. `session.json`, 연구자 `events.jsonl`, `summary.json`, 퍼즐 원본 및 명령 출력의 `research_only`는 전달하지 않는다. 네이티브 실행의 생성 토큰·모델 호출 수는 미측정으로 남기며 API 사용량과 합산하지 않는다. 실제 시행은 [서브에이전트 결과](experiments/subagent-astra-selective-r1/REPORT.md)에 기록했다.
 

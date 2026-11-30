@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "experiment": "Fresh blank-board comparison, not repair of previous errors",
+  "models": ["gpt-6.2-astra", "gpt-6.2-sol"],
+  "reasoning_effort": "low",
+  "execution": "New subagents with fork_turns=none and explicit model/effort selection",
+  "initialization": "New Environment built from puzzle geometry and clues; no prior session restored or loaded",
+  "initial_state": {"unknown": 472, "lines": 0, "crosses": 0, "notes": "", "checkpoints": {}, "prior_moves": 0},
+  "budget_per_participant": {"seconds": 2700, "environment_requests": 159, "max_edges_per_mark": 8},
+  "feedback": "Existing local constraint feedback and repair-first; global single-loop check unchanged",
+  "records": "Observation, Basis, Assumptions, Choice, Action, Update before every environment action; no sentence or character cap",
+  "local_propagation": "Keep instruction to finish forced lines and crosses before unrelated region switch; not machine gated",
+  "access": "Own public files and fixed environment adapter only; read-only compact formatting allowed, computational solving forbidden",
+  "prior_history_provided": false,
+  "generation_tokens_measured": false,
+  "comparison_scope": "Compare Astra and Sol from the same blank board. Earlier partial-board runs are repair experiments, not blank-board baselines.",
+  "interventions": []
+}

@@ -1,0 +1,33 @@
+{
+  "status": "solved",
+  "solved": true,
+  "faces": 217,
+  "edges": 472,
+  "vertices": 256,
+  "seconds": 1168.188,
+  "model_calls": null,
+  "tool_calls": 34,
+  "mark_edge_edits": 116,
+  "restore_calls": 2,
+  "assigned": 309,
+  "correct_assigned": 309,
+  "incorrect_assigned": 0,
+  "config": {
+    "execution": "codex_subagent",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "input_mode": "numeric",
+    "incremental": true,
+    "mark_limit": 8,
+    "repair_first": true,
+    "max_tool_calls": 159,
+    "seconds": 2700,
+    "generation_tokens_measured": false,
+    "prior_api_output_tokens": 22448,
+    "prior_native_tool_calls": 60,
+    "fresh_agent": true,
+    "prior_history_provided": false,
+    "decision_summary": "observation-choice-action-update-v1"
+  },
+  "restored_edges": 438
+}

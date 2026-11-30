@@ -1,0 +1,30 @@
+{
+  "astra": {
+    "unknown": 994,
+    "lines": 0,
+    "crosses": 0,
+    "notes": "",
+    "checkpoints": {},
+    "actions": 0,
+    "history_provided": false,
+    "reasoning": "low",
+    "seconds": 5687,
+    "max_tool_calls": 335,
+    "input_sha256": "d3f2ab93ecd0e03e20375a47188829ddcf20c5dbdcd7000c9e51a09d729fb786",
+    "instructions_sha256": "0e6a4e130d82ac5de2a6e8d25d2ec82110b13d901e9d774f7067f2d8f0c81a2e"
+  },
+  "sol": {
+    "unknown": 994,
+    "lines": 0,
+    "crosses": 0,
+    "notes": "",
+    "checkpoints": {},
+    "actions": 0,
+    "history_provided": false,
+    "reasoning": "low",
+    "seconds": 5687,
+    "max_tool_calls": 335,
+    "input_sha256": "d3f2ab93ecd0e03e20375a47188829ddcf20c5dbdcd7000c9e51a09d729fb786",
+    "instructions_sha256": "0e6a4e130d82ac5de2a6e8d25d2ec82110b13d901e9d774f7067f2d8f0c81a2e"
+  }
+}

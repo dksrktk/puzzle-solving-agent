@@ -1,0 +1,9 @@
+{
+  "stage": 2,
+  "puzzle": "puzzles/scale-stage2/puzzle.json",
+  "expected_faces": 466,
+  "expected_edges": 994,
+  "baseline_edges": 472,
+  "baseline_seconds": 2700,
+  "baseline_requests": 159
+}

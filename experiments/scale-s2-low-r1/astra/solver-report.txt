@@ -1,0 +1,10 @@
+Astra solved the puzzle. Submission **272** was accepted as a valid single loop, with **63 of 335 requests remaining**. Observation 271 confirmed that every unused edge was explicitly crossed. I stopped immediately after acceptance.
+
+| Requests | Phase |
+|---|---|
+| 1–59 | Established the corner and right-flank deductions. Request 52 exceeded the eight-update limit and was rejected without changing the board. Request 53 corrected it. |
+| 60–160 | Resolved upper and central alternatives using clue counts, vertex degrees, checkpoints, and manual loop tracing. |
+| 161–229 | Completed the upper network and propagated through the left and lower boundaries. |
+| 230–272 | Restored immediately after the face violation at 238. Detected a separate loop in the first fully marked candidate, corrected the bottom-right branch, and submitted successfully. |
+
+I followed the access and computation restrictions. All deductions and path tracing were manual. I used only the assigned public directory and fixed adapter, with read-only JSON formatting and filtering for inspection.

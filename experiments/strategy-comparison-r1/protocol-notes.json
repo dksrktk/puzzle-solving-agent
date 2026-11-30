@@ -1,0 +1,25 @@
+{
+  "comparison": "Two fresh native subagents; one run per model; same partially marked full-view puzzle",
+  "models": ["gpt-6.2-astra", "gpt-6.2-sol"],
+  "reasoning_effort": "high",
+  "budget_per_participant": {"seconds": 2700, "environment_requests": 159, "max_edges_per_mark": 8},
+  "prior_conversation_or_action_history": false,
+  "initial_notes_and_checkpoints": "Preserved identically from the common starting session",
+  "solver_code_and_external_information": "Forbidden; file access limited by instruction to each participant's public directory and the fixed environment command",
+  "generation_tokens_measured": false,
+  "identical_input_hashes": {
+    "full_view_sha256": "1903d97d5517b5c948172e907ebf885b4c520042584a41ed754ecd9d6b44bbea",
+    "instructions_sha256": "b278bde6741cc72190b72eda9552ec81379ccb57c5f4bb76af00407321f22820",
+    "initial_image_sha256": "4d5be09f6fd77a66a88210d1f6339d4700d7a7969b132be7b805d660e8293668"
+  },
+  "measurement_correction": "Native mark_edge_edits originally included restore changes. During analysis, the summary code was corrected to separate mark_edge_edits and restored_edges; derived summaries were recomputed from unchanged events. No puzzle rules, state transitions, or public feedback changed.",
+  "interventions": [
+    {
+      "observed_after_requests": {"astra": 26, "sol": 13},
+      "cause": "Astra request 26 included only Observation in its pre-action progress field",
+      "recipients": ["astra", "sol"],
+      "identical_message": "Protocol-only reminder, sent identically to both participants: every future request's progress must include all four short labels Observation:, Choice:, Action:, Update:, including observe/submit/checkpoint/restore. Keep it a brief public decision summary. Do not edit or retrospectively fill previous request logs. Continue independently under the same rules and budget; no strategy hint is being supplied.",
+      "past_record_handling": "Preserved unchanged; missing fields are not reconstructed"
+    }
+  ]
+}

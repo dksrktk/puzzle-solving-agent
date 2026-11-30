@@ -1,0 +1,7 @@
+The puzzle remained unsolved after 88 of 159 requests. Every edge was explicitly marked and the board had no local violations, but submission 88 failed. Manual tracing found four separate loops.
+
+Requests 1–42 repaired and propagated the lower and central chains.
+Requests 43–83 resolved conflicts and completed the upper and left markings.
+Requests 84–88 checked the edge inventory, marked the final crosses, and submitted.
+
+I followed the public-file and tool restrictions. All deductions were manual, and every adapter request carried the six-part public solution record.

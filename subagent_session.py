@@ -91,9 +91,14 @@ def unrestrict(source,out,model=None):
     save(out/'session.json',session)
     save(out/'puzzle.json',env.puzzle.public())
     save(out/'full-view.json',env.observe(None))
+    instructions=INSTRUCTIONS.replace('Use mark to make any number of simultaneous changes, including erasures.',
+                                      'Use mark to make small batches of changes, including erasures.')
+    instructions+='\n'+INCREMENTAL_INSTRUCTION+'\n'+PROGRESS_INSTRUCTION
+    (out/'solver-instructions.txt').write_text(instructions,encoding='utf-8')
     image=render_board(env.puzzle,env.state,out/'overview-0000.png',overview=False)
     append(out,'start',seq=1,elapsed=0,config=config,state=env.state,initial_notes=env.notes)
-    return {'full_view':str((out/'full-view.json').resolve()),'overview':str(image.resolve()),'config':config}
+    return {'full_view':str((out/'full-view.json').resolve()),
+            'instructions':str((out/'solver-instructions.txt').resolve()),'overview':str(image.resolve()),'config':config}
 
 
 def action(out,request):
@@ -103,8 +108,8 @@ def action(out,request):
         raise ValueError('Session solved or action/time budget exhausted')
     if set(request)!={'id','tool','arguments','progress'} or request['id']!=session['actions']+1:
         raise ValueError('Expected the next sequential request ID and tool, arguments, progress fields')
-    if not isinstance(request['progress'],str) or not request['progress'] or len(request['progress'])>2000:
-        raise ValueError('A brief progress message is required')
+    if not isinstance(request['progress'],str) or not request['progress'].strip():
+        raise ValueError('A nonempty public solution record is required')
     raw=read(session['puzzle_path']);_,count=tokenizer(session['config']['model'],'o200k_base')
     selective=session['config']['input_mode']=='selective'
     env=(SelectiveEnvironment if selective else Environment)(Puzzle(raw),count,incremental=True)
@@ -126,13 +131,13 @@ def action(out,request):
     image=None
     if result['ok'] and request['tool'] in ('observe','mark','restore'):
         image=str(render_board(env.puzzle,env.state,out/f'overview-{session["actions"]:04d}.png',overview=selective).resolve())
+    rows=[json.loads(line) for line in (out/'events.jsonl').read_text(encoding='utf-8').splitlines()]
     save(out/'summary.json',{'status':'solved' if env.solved else 'running','solved':env.solved,
         'faces':len(env.puzzle.faces),'edges':len(env.state),'vertices':len(env.puzzle.vertices),
         'seconds':round(elapsed,3),'model_calls':None,'tool_calls':session['actions'],
-        'mark_edge_edits':sum(len(read_row.get('changes',[])) for read_row in
-            (json.loads(line) for line in (out/'events.jsonl').read_text(encoding='utf-8').splitlines())),
-        'restore_calls':sum(json.loads(line).get('name')=='restore' for line in
-            (out/'events.jsonl').read_text(encoding='utf-8').splitlines()),**score,'config':session['config']})
+        'mark_edge_edits':sum(len(row.get('changes',[])) for row in rows if row.get('name')=='mark'),
+        'restored_edges':sum(len(row.get('changes',[])) for row in rows if row.get('name')=='restore'),
+        'restore_calls':sum(row.get('name')=='restore' for row in rows),**score,'config':session['config']})
     response={'id':request['id'],'public':result,'overview':image,'remaining_calls':session['config']['max_tool_calls']-session['actions']}
     reply=out/f'reply-{request["id"]:04d}.json'
     save(reply,response)

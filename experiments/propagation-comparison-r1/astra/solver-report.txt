@@ -1,0 +1,8 @@
+The 45-minute budget expired without a successful submission. Request 106 was the last applied action. It left a dead end at vertex 45. The environment rejected request 107 after time expired.
+
+Requests 1–22: propagated upper-left and central clues, repaired conflicts, and saved a locally consistent checkpoint.
+Requests 23–60: tested middle-right and lower-right routes and restored the checkpoint when propagation exposed contradictions.
+Requests 61–98: tested another route through faces 135 and 149, repaired the adjoining upper-left path, and propagated into the lower clues.
+Requests 99–106: revised the lower-right branch and followed its consequences back toward face 12.
+
+The solver reported following file-access and computation restrictions. Request 91 contained nine updates and was rejected without changing the board; request 92 used eight updates.

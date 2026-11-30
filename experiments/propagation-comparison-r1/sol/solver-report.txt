@@ -1,0 +1,11 @@
+Request 84 returned submit success:true, violations:[], with 75 calls left. Every edge was explicitly marked line or cross.
+
+Requests 1–4: initial conflict and supplied checkpoint restore.
+Requests 5–46: local face/vertex propagation and branch tests.
+Requests 47–59: central conflict and branch repair.
+Requests 60–78: eastern and bottom propagation; all edges explicitly assigned.
+Request 79: rejected solution submission.
+Requests 80–83: merged a separate west-side loop.
+Request 84: accepted submission.
+
+The solver reported no prohibited file access or computational solving. Request 16 exceeded eight updates and was rejected without changing the board; request 17 continued with eight.

@@ -1,0 +1,11 @@
+Solved from the blank board. Submission 99 succeeded with 60 requests remaining. Observation 98 confirmed that every edge was explicitly marked and there were no local violations.
+
+Requests 1–23: Established boundary and central deductions. Rejected the first F210 trial.
+Requests 24–39: Propagated the right boundary and upper clue chains.
+Requests 40–48: Rejected the F0 trial by tracing a closed subloop. Corrected an edge-entry error under the repair restriction.
+Requests 49–64: Connected central deductions through F79, F112, F128 and F64.
+Requests 65–85: Rejected the edge-7 trial by a subloop and completed the upper-left and west-central regions.
+Requests 86–97: Resolved the southeast, erased two premature marks, and completed the loop.
+Requests 98–99: Verified explicit coverage and submitted successfully.
+
+I followed the access and computation restrictions. All deductions and path traces were manual.

@@ -1,0 +1,44 @@
+{
+  "comparison": "New fresh Astra and Sol runs with explicit local propagation, compared with strategy-comparison-r1",
+  "models": ["gpt-6.2-astra", "gpt-6.2-sol"],
+  "reasoning_effort": "high",
+  "budget_per_participant": {"seconds": 2700, "environment_requests": 159, "max_edges_per_mark": 8},
+  "prior_conversation_or_action_history": false,
+  "initial_notes_and_checkpoints": "Same empty notes and forced checkpoint as the baseline",
+  "condition": "Exhaust direct face/vertex deductions into explicit lines and crosses before switching regions; repeat as consequences spread; revisit conflicting assumptions; explicitly mark forced unused edges before submission",
+  "enforcement": "Instruction only, with retrospective compliance audit. The environment does not provide deductions or automatically mark edges, and its feedback and solution validator are unchanged.",
+  "solver_code_and_external_information": "Forbidden; public files and fixed environment command only",
+  "generation_tokens_measured": false,
+  "baseline": "strategy-comparison-r1",
+  "baseline_input_sha256": "1903d97d5517b5c948172e907ebf885b4c520042584a41ed754ecd9d6b44bbea",
+  "treatment_instructions_sha256": "e20f36b474148d6041b3c0f1ddb13da2bd986a76f8fe21dec508c6ae84f7b2b8",
+  "interventions": [
+    {
+      "cause": "Retrospective audit found Sol delayed forced crosses E13 from request 5 to 22 and E264 from request 14 to 38 while the supporting lines remained unchanged; this is incomplete adherence to the requested regional order.",
+      "recipients": ["astra", "sol"],
+      "snapshot_after_sending": {"astra_requests": 36, "sol_requests": 59, "elapsed_seconds_approx": 1050},
+      "identical_message": "Protocol-only reminder, sent identically to both participants: before switching to an unrelated region, explicitly finish all forced lines AND crosses in the current region and repeat the consequences into its adjoining faces/vertices. Check for leftovers before moving; do not postpone forced crosses to an end-of-board cleanup. Revisit conflicting assumptions rather than propagating contradictions. Keep all four short progress labels on every request. Continue under the same original budget. No deduction locations or solving hints are being supplied.",
+      "past_record_handling": "Preserved unchanged; no missing marks or explanations were filled in by the researcher"
+    },
+    {
+      "cause": "Astra asked for remaining wall-clock budget",
+      "recipients": ["astra"],
+      "message": "Timing only: the latest clock check was 1,671.9 seconds elapsed of your original 2,700-second limit, leaving about 1,028 seconds (17 minutes 8 seconds) at that check. You had used 59 of 159 requests. The original limits and puzzle conditions remain unchanged. Continue independently; no additional puzzle information is supplied."
+    },
+    {
+      "cause": "Astra requested the remaining time again",
+      "recipients": ["astra"],
+      "message": "Timing only: at the latest check, 2,173.6 seconds had elapsed, leaving about 526 seconds (8 minutes 46 seconds) of the original 45-minute budget. You had used 88 of 159 requests, so 71 remained. Continue independently within those unchanged limits."
+    },
+    {
+      "cause": "Original time limit approaching",
+      "recipients": ["astra"],
+      "message": "Timing only: the latest check was 2,414.8 seconds elapsed, leaving about 285 seconds (4 minutes 45 seconds) of the original limit. You had used 98 of 159 requests. Stop puzzle actions when the original limit is reached and report the outcome; the budget is not extended."
+    },
+    {
+      "cause": "Original 2700-second limit reached",
+      "recipients": ["astra"],
+      "message": "The original 2,700-second wall-clock limit has now been reached. Stop puzzle actions and further solving. Report only the current outcome and brief phases of actions already recorded, plus whether the access/computation restrictions were followed. Do not attempt additional marks or submissions, and do not reconstruct missing explanations."
+    }
+  ]
+}

@@ -1,0 +1,7618 @@
+{
+  "astra": {
+    "first_all_clues_request": 24,
+    "blank_region_edges": 130,
+    "blank_edits_before_first_all_clues": 21,
+    "blank_edits_total": 32,
+    "final_unknown": 163,
+    "final_directly_deducible_unknowns": 162,
+    "final_blank_directly_deducible_unknowns": 53,
+    "new_verified_nearby_deductions_left": 11,
+    "per_step": [
+      {
+        "request": 1,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 2,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 3,
+        "tool": "checkpoint",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 4,
+        "tool": "restore",
+        "blank_changes": [],
+        "immediate_deductions_left": 27,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 5,
+        "tool": "observe",
+        "blank_changes": [],
+        "immediate_deductions_left": 27,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 6,
+        "tool": "restore",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 7,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 385,
+            "before": -1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 195,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 8,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 194,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ]
+        }
+      },
+      {
+        "request": 9,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 422,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 447,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 449,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 192,
+        "new_verified_nearby_deductions_left": [
+          421
+        ],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ]
+        }
+      },
+      {
+        "request": 10,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 295,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 189,
+        "new_verified_nearby_deductions_left": [
+          266,
+          268
+        ],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "266": [
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                235,
+                263,
+                265,
+                266
+              ],
+              "premises": [
+                {
+                  "edge": 235,
+                  "state": 1
+                },
+                {
+                  "edge": 265,
+                  "state": 1
+                }
+              ],
+              "vertex": 139
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                266,
+                294,
+                296,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 294,
+                  "state": 0
+                },
+                {
+                  "edge": 296,
+                  "state": 0
+                },
+                {
+                  "edge": 297,
+                  "state": 1
+                }
+              ],
+              "vertex": 155
+            }
+          ],
+          "268": [
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                237,
+                265,
+                267,
+                268
+              ],
+              "premises": [
+                {
+                  "edge": 237,
+                  "state": 1
+                },
+                {
+                  "edge": 265,
+                  "state": 1
+                }
+              ],
+              "vertex": 140
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                268,
+                296,
+                298,
+                299
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                },
+                {
+                  "edge": 298,
+                  "state": 0
+                },
+                {
+                  "edge": 299,
+                  "state": 1
+                }
+              ],
+              "vertex": 156
+            }
+          ]
+        }
+      },
+      {
+        "request": 11,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 265,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 268,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 187,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 12,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 375,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 404,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 185,
+        "new_verified_nearby_deductions_left": [
+          372
+        ],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 13,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 379,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 409,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 439,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 440,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 463,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 181,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 14,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 350,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 378,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 178,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 15,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 107,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 173,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 16,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 174,
+        "new_verified_nearby_deductions_left": [
+          178
+        ],
+        "unreported_conflicts": {
+          "5": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                5,
+                8,
+                36,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 36,
+                  "state": 0
+                }
+              ],
+              "face": 3
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 4,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                5,
+                7,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "vertex": 4
+            }
+          ],
+          "10": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 8,
+                  "state": 1
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "vertex": 21
+            }
+          ]
+        }
+      },
+      {
+        "request": 17,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 11,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 171,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 18,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 172,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 19,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 171,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 20,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 172,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 21,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 172,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 22,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 171,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "103": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                69,
+                72,
+                105,
+                132,
+                103,
+                70
+              ],
+              "premises": [
+                {
+                  "edge": 69,
+                  "state": 0
+                },
+                {
+                  "edge": 132,
+                  "state": 0
+                }
+              ],
+              "face": 40
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                70,
+                100,
+                103
+              ],
+              "premises": [
+                {
+                  "edge": 70,
+                  "state": 1
+                },
+                {
+                  "edge": 100,
+                  "state": 1
+                }
+              ],
+              "vertex": 54
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                102,
+                103,
+                129,
+                132,
+                133
+              ],
+              "premises": [
+                {
+                  "edge": 129,
+                  "state": 1
+                },
+                {
+                  "edge": 133,
+                  "state": 1
+                }
+              ],
+              "vertex": 70
+            }
+          ]
+        }
+      },
+      {
+        "request": 23,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 93,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 172,
+        "new_verified_nearby_deductions_left": [
+          66,
+          98
+        ],
+        "unreported_conflicts": {
+          "103": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                69,
+                72,
+                105,
+                132,
+                103,
+                70
+              ],
+              "premises": [
+                {
+                  "edge": 69,
+                  "state": 0
+                },
+                {
+                  "edge": 132,
+                  "state": 0
+                }
+              ],
+              "face": 40
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                70,
+                100,
+                103
+              ],
+              "premises": [
+                {
+                  "edge": 70,
+                  "state": 1
+                },
+                {
+                  "edge": 100,
+                  "state": 1
+                }
+              ],
+              "vertex": 54
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                102,
+                103,
+                129,
+                132,
+                133
+              ],
+              "premises": [
+                {
+                  "edge": 129,
+                  "state": 1
+                },
+                {
+                  "edge": 133,
+                  "state": 1
+                }
+              ],
+              "vertex": 70
+            }
+          ],
+          "122": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                122,
+                125,
+                157,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "face": 64
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                93,
+                122,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 93,
+                  "state": 0
+                },
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "vertex": 65
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                95,
+                122,
+                124,
+                125
+              ],
+              "premises": [
+                {
+                  "edge": 95,
+                  "state": 1
+                },
+                {
+                  "edge": 124,
+                  "state": 1
+                }
+              ],
+              "vertex": 66
+            }
+          ]
+        }
+      },
+      {
+        "request": 24,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 106,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 134,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 172,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "122": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                122,
+                125,
+                157,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "face": 64
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                93,
+                122,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 93,
+                  "state": 0
+                },
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "vertex": 65
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                95,
+                122,
+                124,
+                125
+              ],
+              "premises": [
+                {
+                  "edge": 95,
+                  "state": 1
+                },
+                {
+                  "edge": 124,
+                  "state": 1
+                }
+              ],
+              "vertex": 66
+            }
+          ],
+          "167": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                167,
+                194,
+                166
+              ],
+              "premises": [
+                {
+                  "edge": 166,
+                  "state": 1
+                }
+              ],
+              "face": 84
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                130,
+                163,
+                165,
+                166,
+                167
+              ],
+              "premises": [
+                {
+                  "edge": 130,
+                  "state": 0
+                },
+                {
+                  "edge": 163,
+                  "state": 0
+                },
+                {
+                  "edge": 165,
+                  "state": 0
+                },
+                {
+                  "edge": 166,
+                  "state": 1
+                }
+              ],
+              "vertex": 85
+            }
+          ]
+        }
+      },
+      {
+        "request": 25,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 163,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 169,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 26,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 169,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 27,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 378,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 379,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 380,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 168,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 28,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 2,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 4,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 34,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 165,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 29,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 165,
+        "new_verified_nearby_deductions_left": [
+          10,
+          39
+        ],
+        "unreported_conflicts": {
+          "10": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                7,
+                10,
+                38,
+                8
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 38,
+                  "state": 0
+                }
+              ],
+              "face": 4
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 9,
+                  "state": 1
+                },
+                {
+                  "edge": 12,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 0
+                },
+                {
+                  "edge": 9,
+                  "state": 1
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                10,
+                38,
+                40,
+                41
+              ],
+              "premises": [
+                {
+                  "edge": 38,
+                  "state": 0
+                },
+                {
+                  "edge": 40,
+                  "state": 0
+                },
+                {
+                  "edge": 41,
+                  "state": 0
+                }
+              ],
+              "vertex": 21
+            }
+          ],
+          "39": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                8,
+                36,
+                38,
+                39
+              ],
+              "premises": [
+                {
+                  "edge": 8,
+                  "state": 1
+                },
+                {
+                  "edge": 36,
+                  "state": 0
+                },
+                {
+                  "edge": 38,
+                  "state": 0
+                }
+              ],
+              "vertex": 20
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                39,
+                64,
+                65,
+                66
+              ],
+              "premises": [
+                {
+                  "edge": 64,
+                  "state": 1
+                },
+                {
+                  "edge": 65,
+                  "state": 1
+                }
+              ],
+              "vertex": 36
+            }
+          ]
+        }
+      },
+      {
+        "request": 30,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 11,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 41,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 42,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 64,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 163,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 31,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 162,
+        "new_verified_nearby_deductions_left": [
+          44
+        ],
+        "unreported_conflicts": {
+          "44": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                43,
+                46,
+                71,
+                44
+              ],
+              "premises": [
+                {
+                  "edge": 43,
+                  "state": 0
+                },
+                {
+                  "edge": 46,
+                  "state": 0
+                }
+              ],
+              "face": 22
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                14,
+                42,
+                43,
+                44
+              ],
+              "premises": [
+                {
+                  "edge": 14,
+                  "state": 1
+                },
+                {
+                  "edge": 42,
+                  "state": 0
+                },
+                {
+                  "edge": 43,
+                  "state": 0
+                }
+              ],
+              "vertex": 23
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                44,
+                69,
+                71,
+                72,
+                73
+              ],
+              "premises": [
+                {
+                  "edge": 71,
+                  "state": 1
+                },
+                {
+                  "edge": 72,
+                  "state": 1
+                }
+              ],
+              "vertex": 39
+            }
+          ]
+        }
+      },
+      {
+        "request": 32,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 162,
+        "new_verified_nearby_deductions_left": [
+          47
+        ],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 33,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 162,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 34,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 162,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      }
+    ],
+    "examples": [
+      {
+        "request": 9,
+        "edge": 421,
+        "value": 0,
+        "adjacent_faces": [
+          182,
+          195
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            388,
+            390,
+            419,
+            421,
+            422
+          ],
+          "premises": [
+            {
+              "edge": 419,
+              "state": 1
+            },
+            {
+              "edge": 422,
+              "state": 1
+            }
+          ],
+          "vertex": 220
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 3
+      },
+      {
+        "request": 10,
+        "edge": 266,
+        "value": 1,
+        "adjacent_faces": [
+          121,
+          122
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            266,
+            294,
+            296,
+            297
+          ],
+          "premises": [
+            {
+              "edge": 294,
+              "state": 0
+            },
+            {
+              "edge": 296,
+              "state": 0
+            },
+            {
+              "edge": 297,
+              "state": 1
+            }
+          ],
+          "vertex": 155
+        },
+        "first_later_mark": 11,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 10,
+        "edge": 268,
+        "value": 1,
+        "adjacent_faces": [
+          122,
+          127
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            268,
+            296,
+            298,
+            299
+          ],
+          "premises": [
+            {
+              "edge": 296,
+              "state": 0
+            },
+            {
+              "edge": 298,
+              "state": 0
+            },
+            {
+              "edge": 299,
+              "state": 1
+            }
+          ],
+          "vertex": 156
+        },
+        "first_later_mark": 11,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 12,
+        "edge": 372,
+        "value": 0,
+        "adjacent_faces": [
+          161,
+          178
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            343,
+            372,
+            374,
+            375
+          ],
+          "premises": [
+            {
+              "edge": 374,
+              "state": 1
+            },
+            {
+              "edge": 375,
+              "state": 1
+            }
+          ],
+          "vertex": 197
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 2
+      },
+      {
+        "request": 16,
+        "edge": 178,
+        "value": 0,
+        "adjacent_faces": [
+          72,
+          80
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            178,
+            203,
+            205,
+            206
+          ],
+          "premises": [
+            {
+              "edge": 203,
+              "state": 1
+            },
+            {
+              "edge": 206,
+              "state": 1
+            }
+          ],
+          "vertex": 107
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 6
+      },
+      {
+        "request": 23,
+        "edge": 66,
+        "value": 0,
+        "adjacent_faces": [
+          28,
+          39
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            66,
+            68,
+            97,
+            100,
+            101,
+            102
+          ],
+          "premises": [
+            {
+              "edge": 97,
+              "state": 1
+            },
+            {
+              "edge": 100,
+              "state": 1
+            }
+          ],
+          "vertex": 53
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 1
+      },
+      {
+        "request": 23,
+        "edge": 98,
+        "value": 0,
+        "adjacent_faces": [
+          47,
+          54
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            65,
+            96,
+            97,
+            98,
+            99
+          ],
+          "premises": [
+            {
+              "edge": 65,
+              "state": 1
+            },
+            {
+              "edge": 97,
+              "state": 1
+            }
+          ],
+          "vertex": 52
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 1
+      },
+      {
+        "request": 29,
+        "edge": 10,
+        "value": 1,
+        "adjacent_faces": [
+          4,
+          5
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            7,
+            9,
+            10
+          ],
+          "premises": [
+            {
+              "edge": 7,
+              "state": 0
+            },
+            {
+              "edge": 9,
+              "state": 1
+            }
+          ],
+          "vertex": 5
+        },
+        "first_later_mark": 30,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 29,
+        "edge": 39,
+        "value": 1,
+        "adjacent_faces": [
+          18,
+          24
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            8,
+            36,
+            38,
+            39
+          ],
+          "premises": [
+            {
+              "edge": 8,
+              "state": 1
+            },
+            {
+              "edge": 36,
+              "state": 0
+            },
+            {
+              "edge": 38,
+              "state": 0
+            }
+          ],
+          "vertex": 20
+        },
+        "first_later_mark": 30,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 31,
+        "edge": 44,
+        "value": 1,
+        "adjacent_faces": [
+          19,
+          22
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            14,
+            42,
+            43,
+            44
+          ],
+          "premises": [
+            {
+              "edge": 14,
+              "state": 1
+            },
+            {
+              "edge": 42,
+              "state": 0
+            },
+            {
+              "edge": 43,
+              "state": 0
+            }
+          ],
+          "vertex": 23
+        },
+        "first_later_mark": 32,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 32,
+        "edge": 47,
+        "value": 0,
+        "adjacent_faces": [
+          15,
+          33
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            16,
+            43,
+            45,
+            46,
+            47
+          ],
+          "premises": [
+            {
+              "edge": 45,
+              "state": 1
+            },
+            {
+              "edge": 46,
+              "state": 1
+            }
+          ],
+          "vertex": 24
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 11
+      }
+    ]
+  },
+  "sol": {
+    "first_all_clues_request": 14,
+    "blank_region_edges": 130,
+    "blank_edits_before_first_all_clues": 25,
+    "blank_edits_total": 64,
+    "final_unknown": 162,
+    "final_directly_deducible_unknowns": 161,
+    "final_blank_directly_deducible_unknowns": 53,
+    "new_verified_nearby_deductions_left": 14,
+    "per_step": [
+      {
+        "request": 1,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 41,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 64,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 195,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 2,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 195,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 3,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 74,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 106,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 134,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "103": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                69,
+                72,
+                105,
+                132,
+                103,
+                70
+              ],
+              "premises": [
+                {
+                  "edge": 69,
+                  "state": 0
+                },
+                {
+                  "edge": 132,
+                  "state": 0
+                }
+              ],
+              "face": 40
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                70,
+                100,
+                103
+              ],
+              "premises": [
+                {
+                  "edge": 70,
+                  "state": 1
+                },
+                {
+                  "edge": 100,
+                  "state": 1
+                }
+              ],
+              "vertex": 54
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                102,
+                103,
+                129,
+                132,
+                133
+              ],
+              "premises": [
+                {
+                  "edge": 129,
+                  "state": 1
+                },
+                {
+                  "edge": 133,
+                  "state": 1
+                }
+              ],
+              "vertex": 70
+            }
+          ],
+          "135": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                132,
+                135,
+                168,
+                133
+              ],
+              "premises": [
+                {
+                  "edge": 168,
+                  "state": 1
+                },
+                {
+                  "edge": 133,
+                  "state": 1
+                }
+              ],
+              "face": 60
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                105,
+                132,
+                134,
+                135
+              ],
+              "premises": [
+                {
+                  "edge": 105,
+                  "state": 1
+                },
+                {
+                  "edge": 132,
+                  "state": 0
+                },
+                {
+                  "edge": 134,
+                  "state": 0
+                }
+              ],
+              "vertex": 71
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                135,
+                168,
+                171,
+                172
+              ],
+              "premises": [
+                {
+                  "edge": 168,
+                  "state": 1
+                },
+                {
+                  "edge": 172,
+                  "state": 1
+                }
+              ],
+              "vertex": 87
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 4,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "167": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                167,
+                194,
+                166
+              ],
+              "premises": [
+                {
+                  "edge": 166,
+                  "state": 1
+                }
+              ],
+              "face": 84
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                130,
+                163,
+                165,
+                166,
+                167
+              ],
+              "premises": [
+                {
+                  "edge": 130,
+                  "state": 0
+                },
+                {
+                  "edge": 163,
+                  "state": 0
+                },
+                {
+                  "edge": 165,
+                  "state": 0
+                },
+                {
+                  "edge": 166,
+                  "state": 1
+                }
+              ],
+              "vertex": 85
+            }
+          ],
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 5,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 163,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 189,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 193,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 217,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 221,
+            "before": 1,
+            "after": -1
+          }
+        ],
+        "immediate_deductions_left": 197,
+        "new_verified_nearby_deductions_left": [
+          221
+        ],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ],
+          "221": [
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                193,
+                219,
+                220,
+                221
+              ],
+              "premises": [
+                {
+                  "edge": 193,
+                  "state": 1
+                },
+                {
+                  "edge": 220,
+                  "state": 1
+                }
+              ],
+              "vertex": 116
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                221,
+                249,
+                251,
+                252
+              ],
+              "premises": [
+                {
+                  "edge": 249,
+                  "state": 1
+                },
+                {
+                  "edge": 251,
+                  "state": 0
+                },
+                {
+                  "edge": 252,
+                  "state": 0
+                }
+              ],
+              "vertex": 132
+            }
+          ]
+        }
+      },
+      {
+        "request": 6,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 7,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ],
+          "348": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                319,
+                344,
+                347,
+                348
+              ],
+              "premises": [
+                {
+                  "edge": 319,
+                  "state": 1
+                },
+                {
+                  "edge": 344,
+                  "state": 0
+                },
+                {
+                  "edge": 347,
+                  "state": 0
+                }
+              ],
+              "vertex": 183
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                346,
+                348,
+                376,
+                378,
+                379
+              ],
+              "premises": [
+                {
+                  "edge": 376,
+                  "state": 1
+                },
+                {
+                  "edge": 379,
+                  "state": 1
+                }
+              ],
+              "vertex": 199
+            }
+          ]
+        }
+      },
+      {
+        "request": 8,
+        "tool": "observe",
+        "blank_changes": [],
+        "immediate_deductions_left": 196,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ],
+          "348": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                319,
+                344,
+                347,
+                348
+              ],
+              "premises": [
+                {
+                  "edge": 319,
+                  "state": 1
+                },
+                {
+                  "edge": 344,
+                  "state": 0
+                },
+                {
+                  "edge": 347,
+                  "state": 0
+                }
+              ],
+              "vertex": 183
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                346,
+                348,
+                376,
+                378,
+                379
+              ],
+              "premises": [
+                {
+                  "edge": 376,
+                  "state": 1
+                },
+                {
+                  "edge": 379,
+                  "state": 1
+                }
+              ],
+              "vertex": 199
+            }
+          ]
+        }
+      },
+      {
+        "request": 9,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 195,
+        "new_verified_nearby_deductions_left": [
+          252
+        ],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 10,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 350,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 378,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 379,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 192,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 11,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 375,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 404,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 409,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 439,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 440,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 463,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 188,
+        "new_verified_nearby_deductions_left": [
+          372
+        ],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 12,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 265,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 268,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 295,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 186,
+        "new_verified_nearby_deductions_left": [
+          353
+        ],
+        "unreported_conflicts": {
+          "326": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                296,
+                299,
+                326,
+                297
+              ],
+              "premises": [
+                {
+                  "edge": 296,
+                  "state": 0
+                }
+              ],
+              "face": 135
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                326,
+                328,
+                330,
+                356,
+                355,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "face": 149
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                297,
+                326,
+                327
+              ],
+              "premises": [
+                {
+                  "edge": 297,
+                  "state": 1
+                },
+                {
+                  "edge": 327,
+                  "state": 1
+                }
+              ],
+              "vertex": 171
+            }
+          ],
+          "353": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                325,
+                353,
+                324
+              ],
+              "premises": [
+                {
+                  "edge": 325,
+                  "state": 0
+                },
+                {
+                  "edge": 324,
+                  "state": 0
+                }
+              ],
+              "face": 154
+            },
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                353,
+                355,
+                357,
+                386,
+                383,
+                354
+              ],
+              "premises": [
+                {
+                  "edge": 355,
+                  "state": 1
+                },
+                {
+                  "edge": 357,
+                  "state": 1
+                },
+                {
+                  "edge": 383,
+                  "state": 1
+                }
+              ],
+              "face": 165
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                324,
+                351,
+                353,
+                354
+              ],
+              "premises": [
+                {
+                  "edge": 324,
+                  "state": 0
+                },
+                {
+                  "edge": 351,
+                  "state": 1
+                },
+                {
+                  "edge": 354,
+                  "state": 0
+                }
+              ],
+              "vertex": 186
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                325,
+                327,
+                353,
+                355
+              ],
+              "premises": [
+                {
+                  "edge": 327,
+                  "state": 1
+                },
+                {
+                  "edge": 355,
+                  "state": 1
+                }
+              ],
+              "vertex": 187
+            }
+          ],
+          "414": [
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                381,
+                384,
+                414,
+                382
+              ],
+              "premises": [
+                {
+                  "edge": 384,
+                  "state": 0
+                }
+              ],
+              "face": 180
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                382,
+                411,
+                414,
+                415,
+                416
+              ],
+              "premises": [
+                {
+                  "edge": 382,
+                  "state": 1
+                },
+                {
+                  "edge": 415,
+                  "state": 1
+                }
+              ],
+              "vertex": 217
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                384,
+                414,
+                417,
+                418
+              ],
+              "premises": [
+                {
+                  "edge": 417,
+                  "state": 1
+                },
+                {
+                  "edge": 418,
+                  "state": 1
+                }
+              ],
+              "vertex": 218
+            }
+          ]
+        }
+      },
+      {
+        "request": 13,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 180,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 14,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 422,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 447,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 449,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 180,
+        "new_verified_nearby_deductions_left": [
+          388,
+          421
+        ],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 15,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 107,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 176,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 16,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 42,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 74,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 175,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "9": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                9,
+                12,
+                40,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 12,
+                  "state": 1
+                },
+                {
+                  "edge": 40,
+                  "state": 1
+                }
+              ],
+              "face": 5
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                7,
+                9,
+                10
+              ],
+              "premises": [
+                {
+                  "edge": 7,
+                  "state": 1
+                },
+                {
+                  "edge": 10,
+                  "state": 0
+                }
+              ],
+              "vertex": 5
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                9,
+                11,
+                12
+              ],
+              "premises": [
+                {
+                  "edge": 11,
+                  "state": 1
+                },
+                {
+                  "edge": 12,
+                  "state": 1
+                }
+              ],
+              "vertex": 6
+            }
+          ]
+        }
+      },
+      {
+        "request": 17,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 4,
+            "before": 1,
+            "after": -1
+          },
+          {
+            "edge": 41,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 64,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 174,
+        "new_verified_nearby_deductions_left": [
+          4
+        ],
+        "unreported_conflicts": {
+          "4": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                2,
+                4
+              ],
+              "premises": [
+                {
+                  "edge": 2,
+                  "state": 1
+                }
+              ],
+              "vertex": 2
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 5,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            }
+          ]
+        }
+      },
+      {
+        "request": 18,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 95,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 124,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 127,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 174,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "159": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                159,
+                162,
+                191,
+                192,
+                190,
+                160
+              ],
+              "premises": [
+                {
+                  "edge": 191,
+                  "state": 1
+                },
+                {
+                  "edge": 192,
+                  "state": 1
+                },
+                {
+                  "edge": 190,
+                  "state": 1
+                }
+              ],
+              "face": 85
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                127,
+                159,
+                161,
+                162
+              ],
+              "premises": [
+                {
+                  "edge": 127,
+                  "state": 0
+                },
+                {
+                  "edge": 161,
+                  "state": 1
+                },
+                {
+                  "edge": 162,
+                  "state": 0
+                }
+              ],
+              "vertex": 83
+            }
+          ],
+          "4": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                2,
+                4
+              ],
+              "premises": [
+                {
+                  "edge": 2,
+                  "state": 1
+                }
+              ],
+              "vertex": 2
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                4,
+                5,
+                6
+              ],
+              "premises": [
+                {
+                  "edge": 5,
+                  "state": 1
+                },
+                {
+                  "edge": 6,
+                  "state": 1
+                }
+              ],
+              "vertex": 3
+            }
+          ]
+        }
+      },
+      {
+        "request": 19,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 2,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 4,
+            "before": -1,
+            "after": 0
+          },
+          {
+            "edge": 35,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 171,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "159": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                159,
+                162,
+                191,
+                192,
+                190,
+                160
+              ],
+              "premises": [
+                {
+                  "edge": 191,
+                  "state": 1
+                },
+                {
+                  "edge": 192,
+                  "state": 1
+                },
+                {
+                  "edge": 190,
+                  "state": 1
+                }
+              ],
+              "face": 85
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                127,
+                159,
+                161,
+                162
+              ],
+              "premises": [
+                {
+                  "edge": 127,
+                  "state": 0
+                },
+                {
+                  "edge": 161,
+                  "state": 1
+                },
+                {
+                  "edge": 162,
+                  "state": 0
+                }
+              ],
+              "vertex": 83
+            }
+          ]
+        }
+      },
+      {
+        "request": 20,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 189,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 193,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 217,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 221,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 168,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 21,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 168,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 22,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 41,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 64,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 167,
+        "new_verified_nearby_deductions_left": [
+          39
+        ],
+        "unreported_conflicts": {
+          "39": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                36,
+                39,
+                65,
+                96,
+                63,
+                37
+              ],
+              "premises": [
+                {
+                  "edge": 65,
+                  "state": 1
+                },
+                {
+                  "edge": 37,
+                  "state": 1
+                }
+              ],
+              "face": 24
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                8,
+                36,
+                38,
+                39
+              ],
+              "premises": [
+                {
+                  "edge": 8,
+                  "state": 1
+                },
+                {
+                  "edge": 36,
+                  "state": 0
+                },
+                {
+                  "edge": 38,
+                  "state": 0
+                }
+              ],
+              "vertex": 20
+            }
+          ]
+        }
+      },
+      {
+        "request": 23,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 34,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 35,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 93,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 95,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 164,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "122": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                122,
+                125,
+                157,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "face": 64
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                93,
+                122,
+                123
+              ],
+              "premises": [
+                {
+                  "edge": 93,
+                  "state": 0
+                },
+                {
+                  "edge": 123,
+                  "state": 1
+                }
+              ],
+              "vertex": 65
+            }
+          ]
+        }
+      },
+      {
+        "request": 24,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 124,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 127,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 164,
+        "new_verified_nearby_deductions_left": [
+          160,
+          191
+        ],
+        "unreported_conflicts": {
+          "160": [
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                125,
+                157,
+                159,
+                160
+              ],
+              "premises": [
+                {
+                  "edge": 157,
+                  "state": 1
+                },
+                {
+                  "edge": 159,
+                  "state": 1
+                }
+              ],
+              "vertex": 82
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                160,
+                187,
+                189,
+                190
+              ],
+              "premises": [
+                {
+                  "edge": 187,
+                  "state": 0
+                },
+                {
+                  "edge": 189,
+                  "state": 0
+                },
+                {
+                  "edge": 190,
+                  "state": 1
+                }
+              ],
+              "vertex": 98
+            }
+          ],
+          "191": [
+            {
+              "value": 0,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                191,
+                192
+              ],
+              "premises": [
+                {
+                  "edge": 192,
+                  "state": 0
+                }
+              ],
+              "vertex": 99
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                162,
+                164,
+                191,
+                193
+              ],
+              "premises": [
+                {
+                  "edge": 162,
+                  "state": 0
+                },
+                {
+                  "edge": 164,
+                  "state": 1
+                },
+                {
+                  "edge": 193,
+                  "state": 0
+                }
+              ],
+              "vertex": 100
+            }
+          ]
+        }
+      },
+      {
+        "request": 25,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 162,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 26,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 369,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 399,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 430,
+            "before": -1,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 159,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "365": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                363,
+                367,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                }
+              ],
+              "face": 171
+            },
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                364,
+                396,
+                428,
+                397,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "face": 187
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                333,
+                363,
+                364,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 333,
+                  "state": 1
+                },
+                {
+                  "edge": 364,
+                  "state": 1
+                }
+              ],
+              "vertex": 192
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                365,
+                367,
+                397
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                },
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "vertex": 209
+            }
+          ]
+        }
+      },
+      {
+        "request": 27,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 304,
+            "before": -1,
+            "after": 1
+          },
+          {
+            "edge": 305,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 333,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 157,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 28,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 158,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "365": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                363,
+                367,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                }
+              ],
+              "face": 171
+            },
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                364,
+                396,
+                428,
+                397,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "face": 187
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                365,
+                367,
+                397
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                },
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "vertex": 209
+            }
+          ]
+        }
+      },
+      {
+        "request": 29,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 378,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "edge": 379,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 380,
+            "before": 1,
+            "after": 0
+          }
+        ],
+        "immediate_deductions_left": 157,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {
+          "365": [
+            {
+              "value": 0,
+              "kind": "face_saturated",
+              "scope": [
+                363,
+                367,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                }
+              ],
+              "face": 171
+            },
+            {
+              "value": 1,
+              "kind": "face_remaining",
+              "scope": [
+                364,
+                396,
+                428,
+                397,
+                365
+              ],
+              "premises": [
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "face": 187
+            },
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                365,
+                367,
+                397
+              ],
+              "premises": [
+                {
+                  "edge": 367,
+                  "state": 1
+                },
+                {
+                  "edge": 397,
+                  "state": 0
+                }
+              ],
+              "vertex": 209
+            }
+          ]
+        }
+      },
+      {
+        "request": 30,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 304,
+            "before": 1,
+            "after": -1
+          },
+          {
+            "edge": 305,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 333,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 399,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "edge": 430,
+            "before": 1,
+            "after": -1
+          }
+        ],
+        "immediate_deductions_left": 159,
+        "new_verified_nearby_deductions_left": [
+          304,
+          430
+        ],
+        "unreported_conflicts": {
+          "398": [
+            {
+              "value": 1,
+              "kind": "vertex_last_unknown",
+              "scope": [
+                369,
+                398,
+                399
+              ],
+              "premises": [
+                {
+                  "edge": 369,
+                  "state": 0
+                },
+                {
+                  "edge": 399,
+                  "state": 1
+                }
+              ],
+              "vertex": 210
+            },
+            {
+              "value": 0,
+              "kind": "vertex_two_lines",
+              "scope": [
+                371,
+                398,
+                400,
+                401
+              ],
+              "premises": [
+                {
+                  "edge": 400,
+                  "state": 1
+                },
+                {
+                  "edge": 401,
+                  "state": 1
+                }
+              ],
+              "vertex": 211
+            }
+          ]
+        }
+      },
+      {
+        "request": 31,
+        "tool": "mark",
+        "blank_changes": [
+          {
+            "edge": 369,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "immediate_deductions_left": 161,
+        "new_verified_nearby_deductions_left": [
+          310,
+          336
+        ],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 32,
+        "tool": "mark",
+        "blank_changes": [],
+        "immediate_deductions_left": 161,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      },
+      {
+        "request": 33,
+        "tool": "submit",
+        "blank_changes": [],
+        "immediate_deductions_left": 161,
+        "new_verified_nearby_deductions_left": [],
+        "unreported_conflicts": {}
+      }
+    ],
+    "examples": [
+      {
+        "request": 5,
+        "edge": 221,
+        "value": 1,
+        "adjacent_faces": [
+          105,
+          106
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            221,
+            249,
+            251,
+            252
+          ],
+          "premises": [
+            {
+              "edge": 249,
+              "state": 1
+            },
+            {
+              "edge": 251,
+              "state": 0
+            },
+            {
+              "edge": 252,
+              "state": 0
+            }
+          ],
+          "vertex": 132
+        },
+        "first_later_mark": 20,
+        "premises_stable_to_end": false,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 9,
+        "edge": 252,
+        "value": 0,
+        "adjacent_faces": [
+          124,
+          125
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            252,
+            280,
+            282,
+            283
+          ],
+          "premises": [
+            {
+              "edge": 280,
+              "state": 1
+            },
+            {
+              "edge": 282,
+              "state": 1
+            }
+          ],
+          "vertex": 148
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 4
+      },
+      {
+        "request": 11,
+        "edge": 372,
+        "value": 0,
+        "adjacent_faces": [
+          161,
+          178
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            343,
+            372,
+            374,
+            375
+          ],
+          "premises": [
+            {
+              "edge": 374,
+              "state": 1
+            },
+            {
+              "edge": 375,
+              "state": 1
+            }
+          ],
+          "vertex": 197
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 6
+      },
+      {
+        "request": 12,
+        "edge": 353,
+        "value": 1,
+        "adjacent_faces": [
+          154,
+          165
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            324,
+            351,
+            353,
+            354
+          ],
+          "premises": [
+            {
+              "edge": 324,
+              "state": 0
+            },
+            {
+              "edge": 351,
+              "state": 1
+            },
+            {
+              "edge": 354,
+              "state": 0
+            }
+          ],
+          "vertex": 186
+        },
+        "first_later_mark": 13,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 14,
+        "edge": 388,
+        "value": 0,
+        "adjacent_faces": [
+          175,
+          183
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            388,
+            390,
+            419,
+            421,
+            422
+          ],
+          "premises": [
+            {
+              "edge": 419,
+              "state": 1
+            },
+            {
+              "edge": 422,
+              "state": 1
+            }
+          ],
+          "vertex": 220
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 8
+      },
+      {
+        "request": 14,
+        "edge": 421,
+        "value": 0,
+        "adjacent_faces": [
+          182,
+          195
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            388,
+            390,
+            419,
+            421,
+            422
+          ],
+          "premises": [
+            {
+              "edge": 419,
+              "state": 1
+            },
+            {
+              "edge": 422,
+              "state": 1
+            }
+          ],
+          "vertex": 220
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 8
+      },
+      {
+        "request": 17,
+        "edge": 4,
+        "value": 0,
+        "adjacent_faces": [
+          2
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            4,
+            5,
+            6
+          ],
+          "premises": [
+            {
+              "edge": 5,
+              "state": 1
+            },
+            {
+              "edge": 6,
+              "state": 1
+            }
+          ],
+          "vertex": 3
+        },
+        "first_later_mark": 19,
+        "premises_stable_to_end": true,
+        "final_state": 0,
+        "next_mark_vertex_distance": 1
+      },
+      {
+        "request": 22,
+        "edge": 39,
+        "value": 1,
+        "adjacent_faces": [
+          18,
+          24
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            8,
+            36,
+            38,
+            39
+          ],
+          "premises": [
+            {
+              "edge": 8,
+              "state": 1
+            },
+            {
+              "edge": 36,
+              "state": 0
+            },
+            {
+              "edge": 38,
+              "state": 0
+            }
+          ],
+          "vertex": 20
+        },
+        "first_later_mark": 23,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 24,
+        "edge": 160,
+        "value": 0,
+        "adjacent_faces": [
+          76,
+          85
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            125,
+            157,
+            159,
+            160
+          ],
+          "premises": [
+            {
+              "edge": 157,
+              "state": 1
+            },
+            {
+              "edge": 159,
+              "state": 1
+            }
+          ],
+          "vertex": 82
+        },
+        "first_later_mark": 25,
+        "premises_stable_to_end": true,
+        "final_state": 0,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 24,
+        "edge": 191,
+        "value": 1,
+        "adjacent_faces": [
+          85,
+          93
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 1,
+          "kind": "vertex_last_unknown",
+          "scope": [
+            162,
+            164,
+            191,
+            193
+          ],
+          "premises": [
+            {
+              "edge": 162,
+              "state": 0
+            },
+            {
+              "edge": 164,
+              "state": 1
+            },
+            {
+              "edge": 193,
+              "state": 0
+            }
+          ],
+          "vertex": 100
+        },
+        "first_later_mark": 25,
+        "premises_stable_to_end": true,
+        "final_state": 1,
+        "next_mark_vertex_distance": 0
+      },
+      {
+        "request": 30,
+        "edge": 304,
+        "value": 0,
+        "adjacent_faces": [
+          133,
+          156
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            275,
+            304,
+            305
+          ],
+          "premises": [
+            {
+              "edge": 275,
+              "state": 1
+            },
+            {
+              "edge": 305,
+              "state": 1
+            }
+          ],
+          "vertex": 160
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 1
+      },
+      {
+        "request": 30,
+        "edge": 430,
+        "value": 0,
+        "adjacent_faces": [
+          186,
+          207
+        ],
+        "touches_numbered_face": false,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            397,
+            428,
+            430,
+            431
+          ],
+          "premises": [
+            {
+              "edge": 397,
+              "state": 1
+            },
+            {
+              "edge": 428,
+              "state": 1
+            }
+          ],
+          "vertex": 225
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 2
+      },
+      {
+        "request": 31,
+        "edge": 310,
+        "value": 0,
+        "adjacent_faces": [
+          144,
+          155
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            278,
+            306,
+            309,
+            310,
+            311
+          ],
+          "premises": [
+            {
+              "edge": 306,
+              "state": 1
+            },
+            {
+              "edge": 309,
+              "state": 1
+            }
+          ],
+          "vertex": 162
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 1
+      },
+      {
+        "request": 31,
+        "edge": 336,
+        "value": 0,
+        "adjacent_faces": [
+          157,
+          169
+        ],
+        "touches_numbered_face": true,
+        "proof": {
+          "value": 0,
+          "kind": "vertex_two_lines",
+          "scope": [
+            307,
+            334,
+            335,
+            336
+          ],
+          "premises": [
+            {
+              "edge": 334,
+              "state": 1
+            },
+            {
+              "edge": 335,
+              "state": 1
+            }
+          ],
+          "vertex": 177
+        },
+        "first_later_mark": null,
+        "premises_stable_to_end": true,
+        "final_state": -1,
+        "next_mark_vertex_distance": 2
+      }
+    ]
+  }
+}

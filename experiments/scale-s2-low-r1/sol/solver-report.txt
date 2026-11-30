@@ -1,0 +1,8 @@
+Solved from the blank board. Request 171 accepted the single loop, with 164 requests remaining. Request 170 confirmed that every edge was explicitly marked and there were no local violations.
+
+- Requests 1–108 established the forced paths.
+- Requests 109–130 tested edge 294 as a line and restored the checkpoint after manual tracing revealed a separate loop.
+- Requests 131–169 completed the corrected loop.
+- Requests 170–171 verified and submitted the board.
+
+All deductions and path tracing were manual. I used only the permitted public files and the fixed adapter, with code limited to request formatting and reading stored fields. Puzzle actions stopped after acceptance.

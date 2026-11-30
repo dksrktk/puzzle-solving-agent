@@ -1,0 +1,6192 @@
+{
+  "model": "astra",
+  "summary": {
+    "status": "solved",
+    "solved": true,
+    "faces": 217,
+    "edges": 472,
+    "vertices": 256,
+    "seconds": 1168.188,
+    "model_calls": null,
+    "tool_calls": 34,
+    "mark_edge_edits": 116,
+    "restore_calls": 2,
+    "assigned": 309,
+    "correct_assigned": 309,
+    "incorrect_assigned": 0,
+    "config": {
+      "execution": "codex_subagent",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "input_mode": "numeric",
+      "incremental": true,
+      "mark_limit": 8,
+      "repair_first": true,
+      "max_tool_calls": 159,
+      "seconds": 2700,
+      "generation_tokens_measured": false,
+      "prior_api_output_tokens": 22448,
+      "prior_native_tool_calls": 60,
+      "fresh_agent": true,
+      "prior_history_provided": false,
+      "decision_summary": "observation-choice-action-update-v1"
+    },
+    "restored_edges": 438
+  },
+  "initial": {
+    "assigned": 270,
+    "wrong": 58,
+    "lines": 220,
+    "crosses": 50,
+    "unknown": 202,
+    "unmet_clues": [
+      3,
+      22,
+      43,
+      135,
+      162,
+      180
+    ],
+    "open_vertices": [
+      4,
+      5,
+      19,
+      107
+    ],
+    "components": 3,
+    "local_violations": [],
+    "solution_lines_exact": false,
+    "valid_loop": false
+  },
+  "final": {
+    "assigned": 309,
+    "wrong": 0,
+    "lines": 220,
+    "crosses": 89,
+    "unknown": 163,
+    "unmet_clues": [],
+    "open_vertices": [],
+    "components": 1,
+    "local_violations": [],
+    "solution_lines_exact": true,
+    "valid_loop": true
+  },
+  "steps": [
+    {
+      "request": 1,
+      "seconds": 54.162,
+      "tool": "mark",
+      "progress": "Observation: Face 0 already has its one line on edge 17.\nChoice: Deduction from the filled clue excludes its last unknown.\nAction: Cross edge 19.\nUpdate: initial action.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 19,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 19,
+          "before": -1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 271,
+        "wrong": 58,
+        "lines": 220,
+        "crosses": 51,
+        "unknown": 201,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          180
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 2,
+      "seconds": 72.491,
+      "tool": "submit",
+      "progress": "Observation: The starting marks already trace long paths, but face 3 is short of its clue.\nChoice: An information-gathering submission can identify other unfinished regions.\nAction: Check the current selected edges against the full loop requirements.\nUpdate: Crossing edge 19 left the board locally valid.",
+      "arguments": {},
+      "result": {
+        "ok": true,
+        "success": false,
+        "repair_required": false,
+        "repair_edges": [],
+        "violations": []
+      },
+      "changes": [],
+      "metrics": {
+        "assigned": 271,
+        "wrong": 58,
+        "lines": 220,
+        "crosses": 51,
+        "unknown": 201,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          180
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 3,
+      "seconds": 107.459,
+      "tool": "checkpoint",
+      "progress": "Observation: The public board lists a checkpoint named forced, and the current selection failed submission.\nChoice: Saving this position makes comparison with the available checkpoint reversible.\nAction: Save the current board as current.\nUpdate: The submission gave no location for the failure.",
+      "arguments": {
+        "name": "current"
+      },
+      "result": {
+        "ok": true,
+        "saved": "current",
+        "repair_required": false,
+        "repair_edges": [],
+        "violations": []
+      },
+      "changes": [],
+      "metrics": {
+        "assigned": 271,
+        "wrong": 58,
+        "lines": 220,
+        "crosses": 51,
+        "unknown": 201,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          180
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 4,
+      "seconds": 114.247,
+      "tool": "restore",
+      "progress": "Observation: The current board is saved and forced appears in its checkpoint list.\nChoice: Information gathering may reveal a simpler position for deductions.\nAction: Restore forced to inspect its publicly available board.\nUpdate: Saving current succeeded.",
+      "arguments": {
+        "name": "forced"
+      },
+      "result": {
+        "ok": true,
+        "restored": "forced",
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 0,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 1,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 2,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 4,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 6,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 7,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 8,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 9,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 11,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 14,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 19,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 36,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 38,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 40,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 41,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 42,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 46,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 58,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 61,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 64,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 65,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 67,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 68,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 69,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 70,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 71,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 72,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 74,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 93,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 94,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 95,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 96,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 97,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 100,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 105,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 106,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 107,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 111,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 123,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 124,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 127,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 129,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 130,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 131,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 132,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 133,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 134,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 137,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 139,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 141,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 154,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 155,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 158,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 161,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 162,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 163,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 165,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 166,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 168,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 172,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 174,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 175,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 177,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 185,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 189,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 190,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 191,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 192,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 193,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 195,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 197,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 199,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 200,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 202,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 206,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 207,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 208,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 210,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 215,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 216,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 217,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 220,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 221,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 226,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 230,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 231,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 235,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 237,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 238,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 240,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 243,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 244,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 246,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 247,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 248,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 249,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 250,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 251,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 252,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 253,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 254,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 255,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 258,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 260,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 261,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 265,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 269,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 270,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 273,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 274,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 276,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 277,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 279,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 280,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 282,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 284,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 285,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 286,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 287,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 288,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 289,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 290,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 294,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 295,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 296,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 297,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 298,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 300,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 301,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 302,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 303,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 305,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 306,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 309,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 312,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 314,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 315,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 316,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 320,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 321,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 323,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 324,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 325,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 327,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 329,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 331,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 332,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 333,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 334,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 335,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 338,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 340,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 344,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 345,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 347,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 350,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 351,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 352,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 354,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 355,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 356,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 357,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 358,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 359,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 360,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 362,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 364,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 367,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 369,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 376,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 379,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 380,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 381,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 382,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 383,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 384,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 387,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 389,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 392,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 393,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 394,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 396,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 397,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 399,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 400,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 401,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 403,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 404,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 405,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 406,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 410,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 413,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 415,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 417,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 418,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 424,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 426,
+          "before": 0,
+          "after": -1
+        },
+        {
+          "edge": 427,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 428,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 433,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 435,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 436,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 437,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 438,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 440,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 441,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 444,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 448,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 449,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 451,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 454,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 455,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 456,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 459,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 461,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 464,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 467,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 468,
+          "before": 1,
+          "after": -1
+        },
+        {
+          "edge": 470,
+          "before": 1,
+          "after": -1
+        }
+      ],
+      "metrics": {
+        "assigned": 52,
+        "wrong": 0,
+        "lines": 39,
+        "crosses": 13,
+        "unknown": 420,
+        "unmet_clues": [
+          3,
+          4,
+          5,
+          6,
+          10,
+          22,
+          24,
+          31,
+          32,
+          34,
+          40,
+          43,
+          49,
+          55,
+          57,
+          58,
+          60,
+          62,
+          64,
+          70,
+          71,
+          73,
+          75,
+          77,
+          79,
+          80,
+          83,
+          84,
+          85,
+          88,
+          96,
+          97,
+          101,
+          104,
+          107,
+          108,
+          110,
+          111,
+          112,
+          118,
+          121,
+          123,
+          125,
+          126,
+          128,
+          129,
+          131,
+          132,
+          135,
+          137,
+          140,
+          144,
+          145,
+          146,
+          147,
+          149,
+          153,
+          154,
+          157,
+          158,
+          160,
+          162,
+          164,
+          165,
+          167,
+          168,
+          171,
+          173,
+          180,
+          183,
+          184,
+          187,
+          188,
+          189,
+          192,
+          196,
+          198,
+          199,
+          200,
+          205,
+          206,
+          210,
+          212,
+          215,
+          216
+        ],
+        "open_vertices": [
+          16,
+          24,
+          32,
+          58,
+          75,
+          80,
+          96,
+          97,
+          128,
+          143,
+          144,
+          160
+        ],
+        "components": 6,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -58,
+      "summary_labels_present": true
+    },
+    {
+      "request": 5,
+      "seconds": 140.338,
+      "tool": "observe",
+      "progress": "Observation: The forced checkpoint contains far fewer marks, including marks beside some short clues.\nChoice: Information gathering can distinguish checkpoint marks from later additions in those regions.\nAction: Inspect the boundary states of seven selected clues.\nUpdate: The checkpoint can serve as a reference while repairing the fuller board.",
+      "arguments": {
+        "face_ids": [
+          3,
+          4,
+          22,
+          43,
+          135,
+          162,
+          180
+        ]
+      },
+      "result": {
+        "ok": true,
+        "faces": [
+          {
+            "id": 3,
+            "vertices": [
+              3,
+              4,
+              20,
+              19
+            ],
+            "edges": [
+              5,
+              8,
+              36,
+              6
+            ],
+            "clue": 3
+          },
+          {
+            "id": 4,
+            "vertices": [
+              4,
+              5,
+              21,
+              20
+            ],
+            "edges": [
+              7,
+              10,
+              38,
+              8
+            ],
+            "clue": 2
+          },
+          {
+            "id": 22,
+            "vertices": [
+              23,
+              24,
+              40,
+              39
+            ],
+            "edges": [
+              43,
+              46,
+              71,
+              44
+            ],
+            "clue": 2
+          },
+          {
+            "id": 43,
+            "vertices": [
+              52,
+              53,
+              69
+            ],
+            "edges": [
+              97,
+              101,
+              99
+            ],
+            "clue": 1
+          },
+          {
+            "id": 135,
+            "vertices": [
+              155,
+              156,
+              172,
+              171
+            ],
+            "edges": [
+              296,
+              299,
+              326,
+              297
+            ],
+            "clue": 3
+          },
+          {
+            "id": 162,
+            "vertices": [
+              181,
+              182,
+              198,
+              197
+            ],
+            "edges": [
+              342,
+              345,
+              374,
+              343
+            ],
+            "clue": 2
+          },
+          {
+            "id": 180,
+            "vertices": [
+              201,
+              202,
+              218,
+              217
+            ],
+            "edges": [
+              381,
+              384,
+              414,
+              382
+            ],
+            "clue": 3
+          }
+        ],
+        "vertices": [
+          {
+            "id": 3,
+            "position": [
+              3.1055986479735855,
+              -0.09781420320112388
+            ],
+            "edges": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "id": 4,
+            "position": [
+              3.8485156776391145,
+              -0.005584232460767613
+            ],
+            "edges": [
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "id": 5,
+            "position": [
+              4.8570015936832975,
+              -0.03901262395428336
+            ],
+            "edges": [
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "id": 19,
+            "position": [
+              2.8519936871331764,
+              1.1436077976791315
+            ],
+            "edges": [
+              6,
+              34,
+              36,
+              37
+            ]
+          },
+          {
+            "id": 20,
+            "position": [
+              4.13266034319283,
+              1.0015751595663236
+            ],
+            "edges": [
+              8,
+              36,
+              38,
+              39
+            ]
+          },
+          {
+            "id": 21,
+            "position": [
+              4.890811960115855,
+              0.9780633552912464
+            ],
+            "edges": [
+              10,
+              38,
+              40,
+              41
+            ]
+          },
+          {
+            "id": 23,
+            "position": [
+              7.075824697959873,
+              1.0739480573629079
+            ],
+            "edges": [
+              14,
+              42,
+              43,
+              44
+            ]
+          },
+          {
+            "id": 24,
+            "position": [
+              7.929757221404668,
+              1.072823169260439
+            ],
+            "edges": [
+              16,
+              43,
+              45,
+              46,
+              47
+            ]
+          },
+          {
+            "id": 39,
+            "position": [
+              6.848124125878981,
+              1.9958361351921678
+            ],
+            "edges": [
+              44,
+              69,
+              71,
+              72,
+              73
+            ]
+          },
+          {
+            "id": 40,
+            "position": [
+              7.967620494260286,
+              2.157954903842865
+            ],
+            "edges": [
+              46,
+              71,
+              74
+            ]
+          },
+          {
+            "id": 52,
+            "position": [
+              3.989465428803546,
+              3.0928672470757785
+            ],
+            "edges": [
+              65,
+              96,
+              97,
+              98,
+              99
+            ]
+          },
+          {
+            "id": 53,
+            "position": [
+              4.9492633563454955,
+              3.1549659926525027
+            ],
+            "edges": [
+              66,
+              68,
+              97,
+              100,
+              101,
+              102
+            ]
+          },
+          {
+            "id": 69,
+            "position": [
+              5.15682945645293,
+              4.0706315360901275
+            ],
+            "edges": [
+              99,
+              101,
+              128,
+              129,
+              130,
+              131
+            ]
+          },
+          {
+            "id": 155,
+            "position": [
+              10.925623375345957,
+              8.85643436738686
+            ],
+            "edges": [
+              266,
+              294,
+              296,
+              297
+            ]
+          },
+          {
+            "id": 156,
+            "position": [
+              11.901564343763729,
+              8.90447209582241
+            ],
+            "edges": [
+              268,
+              296,
+              298,
+              299
+            ]
+          },
+          {
+            "id": 171,
+            "position": [
+              10.881903337378954,
+              10.087275583013824
+            ],
+            "edges": [
+              297,
+              326,
+              327
+            ]
+          },
+          {
+            "id": 172,
+            "position": [
+              11.98853298808866,
+              10.103427435291968
+            ],
+            "edges": [
+              299,
+              326,
+              328
+            ]
+          },
+          {
+            "id": 181,
+            "position": [
+              5.043771456953083,
+              11.126639780127126
+            ],
+            "edges": [
+              316,
+              340,
+              342,
+              343
+            ]
+          },
+          {
+            "id": 182,
+            "position": [
+              5.973312705365071,
+              11.04871429664617
+            ],
+            "edges": [
+              318,
+              342,
+              344,
+              345,
+              346
+            ]
+          },
+          {
+            "id": 197,
+            "position": [
+              4.983553468847812,
+              12.063549572805123
+            ],
+            "edges": [
+              343,
+              372,
+              374,
+              375
+            ]
+          },
+          {
+            "id": 198,
+            "position": [
+              6.068249485189589,
+              11.941103374566234
+            ],
+            "edges": [
+              345,
+              374,
+              376,
+              377
+            ]
+          },
+          {
+            "id": 201,
+            "position": [
+              8.897350489148824,
+              11.949308661237415
+            ],
+            "edges": [
+              352,
+              381,
+              382
+            ]
+          },
+          {
+            "id": 202,
+            "position": [
+              10.150780533631249,
+              12.033928974348523
+            ],
+            "edges": [
+              354,
+              381,
+              383,
+              384,
+              385
+            ]
+          },
+          {
+            "id": 217,
+            "position": [
+              8.868838321432383,
+              13.113652720301056
+            ],
+            "edges": [
+              382,
+              411,
+              414,
+              415,
+              416
+            ]
+          },
+          {
+            "id": 218,
+            "position": [
+              9.950003953115363,
+              12.860898504758584
+            ],
+            "edges": [
+              384,
+              414,
+              417,
+              418
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "id": 4,
+            "vertices": [
+              2,
+              3
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 5,
+            "vertices": [
+              3,
+              4
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 6,
+            "vertices": [
+              3,
+              19
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 7,
+            "vertices": [
+              4,
+              5
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 8,
+            "vertices": [
+              4,
+              20
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 9,
+            "vertices": [
+              5,
+              6
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 10,
+            "vertices": [
+              5,
+              21
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 14,
+            "vertices": [
+              7,
+              23
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 16,
+            "vertices": [
+              8,
+              24
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 34,
+            "vertices": [
+              18,
+              19
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 36,
+            "vertices": [
+              19,
+              20
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 37,
+            "vertices": [
+              19,
+              35
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 38,
+            "vertices": [
+              20,
+              21
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 39,
+            "vertices": [
+              20,
+              36
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 40,
+            "vertices": [
+              21,
+              22
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 41,
+            "vertices": [
+              21,
+              37
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 42,
+            "vertices": [
+              22,
+              23
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 43,
+            "vertices": [
+              23,
+              24
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 44,
+            "vertices": [
+              23,
+              39
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 45,
+            "vertices": [
+              24,
+              25
+            ],
+            "state": "line"
+          },
+          {
+            "id": 46,
+            "vertices": [
+              24,
+              40
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 47,
+            "vertices": [
+              24,
+              41
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 65,
+            "vertices": [
+              36,
+              52
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 66,
+            "vertices": [
+              36,
+              53
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 68,
+            "vertices": [
+              37,
+              53
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 69,
+            "vertices": [
+              38,
+              39
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 71,
+            "vertices": [
+              39,
+              40
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 72,
+            "vertices": [
+              39,
+              55
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 73,
+            "vertices": [
+              39,
+              56
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 74,
+            "vertices": [
+              40,
+              56
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 96,
+            "vertices": [
+              51,
+              52
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 97,
+            "vertices": [
+              52,
+              53
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 98,
+            "vertices": [
+              52,
+              68
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 99,
+            "vertices": [
+              52,
+              69
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 100,
+            "vertices": [
+              53,
+              54
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 101,
+            "vertices": [
+              53,
+              69
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 102,
+            "vertices": [
+              53,
+              70
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 128,
+            "vertices": [
+              68,
+              69
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 129,
+            "vertices": [
+              69,
+              70
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 130,
+            "vertices": [
+              69,
+              85
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 131,
+            "vertices": [
+              69,
+              86
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 266,
+            "vertices": [
+              139,
+              155
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 268,
+            "vertices": [
+              140,
+              156
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 294,
+            "vertices": [
+              154,
+              155
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 296,
+            "vertices": [
+              155,
+              156
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 297,
+            "vertices": [
+              155,
+              171
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 298,
+            "vertices": [
+              156,
+              157
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 299,
+            "vertices": [
+              156,
+              172
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 316,
+            "vertices": [
+              165,
+              181
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 318,
+            "vertices": [
+              166,
+              182
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 326,
+            "vertices": [
+              171,
+              172
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 327,
+            "vertices": [
+              171,
+              187
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 328,
+            "vertices": [
+              172,
+              173
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 340,
+            "vertices": [
+              180,
+              181
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 342,
+            "vertices": [
+              181,
+              182
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 343,
+            "vertices": [
+              181,
+              197
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 344,
+            "vertices": [
+              182,
+              183
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 345,
+            "vertices": [
+              182,
+              198
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 346,
+            "vertices": [
+              182,
+              199
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 352,
+            "vertices": [
+              185,
+              201
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 354,
+            "vertices": [
+              186,
+              202
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 372,
+            "vertices": [
+              196,
+              197
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 374,
+            "vertices": [
+              197,
+              198
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 375,
+            "vertices": [
+              197,
+              213
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 376,
+            "vertices": [
+              198,
+              199
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 377,
+            "vertices": [
+              198,
+              214
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 381,
+            "vertices": [
+              201,
+              202
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 382,
+            "vertices": [
+              201,
+              217
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 383,
+            "vertices": [
+              202,
+              203
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 384,
+            "vertices": [
+              202,
+              218
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 385,
+            "vertices": [
+              202,
+              219
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 411,
+            "vertices": [
+              216,
+              217
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 414,
+            "vertices": [
+              217,
+              218
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 415,
+            "vertices": [
+              217,
+              233
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 416,
+            "vertices": [
+              217,
+              234
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 417,
+            "vertices": [
+              218,
+              219
+            ],
+            "state": "unknown"
+          },
+          {
+            "id": 418,
+            "vertices": [
+              218,
+              234
+            ],
+            "state": "unknown"
+          }
+        ],
+        "notes": "",
+        "checkpoints": [
+          "forced",
+          "current"
+        ],
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [],
+      "metrics": {
+        "assigned": 52,
+        "wrong": 0,
+        "lines": 39,
+        "crosses": 13,
+        "unknown": 420,
+        "unmet_clues": [
+          3,
+          4,
+          5,
+          6,
+          10,
+          22,
+          24,
+          31,
+          32,
+          34,
+          40,
+          43,
+          49,
+          55,
+          57,
+          58,
+          60,
+          62,
+          64,
+          70,
+          71,
+          73,
+          75,
+          77,
+          79,
+          80,
+          83,
+          84,
+          85,
+          88,
+          96,
+          97,
+          101,
+          104,
+          107,
+          108,
+          110,
+          111,
+          112,
+          118,
+          121,
+          123,
+          125,
+          126,
+          128,
+          129,
+          131,
+          132,
+          135,
+          137,
+          140,
+          144,
+          145,
+          146,
+          147,
+          149,
+          153,
+          154,
+          157,
+          158,
+          160,
+          162,
+          164,
+          165,
+          167,
+          168,
+          171,
+          173,
+          180,
+          183,
+          184,
+          187,
+          188,
+          189,
+          192,
+          196,
+          198,
+          199,
+          200,
+          205,
+          206,
+          210,
+          212,
+          215,
+          216
+        ],
+        "open_vertices": [
+          16,
+          24,
+          32,
+          58,
+          75,
+          80,
+          96,
+          97,
+          128,
+          143,
+          144,
+          160
+        ],
+        "components": 6,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 6,
+      "seconds": 160.002,
+      "tool": "restore",
+      "progress": "Observation: The forced checkpoint leaves most boundaries of the seven clues unknown.\nChoice: The fuller board provides more constraints for local repairs.\nAction: Restore current to work through the short clues.\nUpdate: The observation confirmed the checkpoint gives little direct guidance in these regions.",
+      "arguments": {
+        "name": "current"
+      },
+      "result": {
+        "ok": true,
+        "restored": "current",
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 0,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 1,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 2,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 4,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 6,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 7,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 8,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 9,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 11,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 14,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 19,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 36,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 38,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 40,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 41,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 42,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 46,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 58,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 61,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 64,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 65,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 67,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 68,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 69,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 70,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 71,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 72,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 74,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 93,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 94,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 95,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 96,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 97,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 100,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 105,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 106,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 107,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 111,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 123,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 124,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 127,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 129,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 130,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 131,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 132,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 133,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 134,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 137,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 139,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 141,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 154,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 155,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 158,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 161,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 162,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 163,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 165,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 166,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 168,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 172,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 174,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 175,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 177,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 185,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 189,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 190,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 191,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 192,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 193,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 195,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 197,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 199,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 200,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 202,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 206,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 207,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 208,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 210,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 215,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 216,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 217,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 220,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 221,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 226,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 230,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 231,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 235,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 237,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 238,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 240,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 243,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 244,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 246,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 247,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 248,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 249,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 250,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 251,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 252,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 253,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 254,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 255,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 258,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 260,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 261,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 265,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 269,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 270,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 273,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 274,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 276,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 277,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 279,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 280,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 282,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 284,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 285,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 286,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 287,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 288,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 289,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 290,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 294,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 295,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 296,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 297,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 298,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 300,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 301,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 302,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 303,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 305,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 306,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 309,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 312,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 314,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 315,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 316,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 320,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 321,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 323,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 324,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 325,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 327,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 329,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 331,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 332,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 333,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 334,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 335,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 338,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 340,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 344,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 345,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 347,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 350,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 351,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 352,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 354,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 355,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 356,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 357,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 358,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 359,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 360,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 362,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 364,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 367,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 369,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 376,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 379,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 380,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 381,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 382,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 383,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 384,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 387,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 389,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 392,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 393,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 394,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 396,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 397,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 399,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 400,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 401,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 403,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 404,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 405,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 406,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 410,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 413,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 415,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 417,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 418,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 424,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 426,
+          "before": -1,
+          "after": 0
+        },
+        {
+          "edge": 427,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 428,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 433,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 435,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 436,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 437,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 438,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 440,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 441,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 444,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 448,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 449,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 451,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 454,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 455,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 456,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 459,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 461,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 464,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 467,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 468,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 470,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 271,
+        "wrong": 58,
+        "lines": 220,
+        "crosses": 51,
+        "unknown": 201,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          180
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 58,
+      "summary_labels_present": true
+    },
+    {
+      "request": 7,
+      "seconds": 355.182,
+      "tool": "mark",
+      "progress": "Observation: Face 180 needs three lines, and face 189 needs a line at vertex 217.\nChoice: Deduction from these two clues forces 381 and 384 at vertex 202.\nAction: Select 384 and exclude the other incident edges at 202.\nUpdate: The fuller board is restored.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 384,
+            "state": "line"
+          },
+          {
+            "edge": 383,
+            "state": "cross"
+          },
+          {
+            "edge": 354,
+            "state": "cross"
+          },
+          {
+            "edge": 385,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 4,
+        "violations": [
+          {
+            "kind": "vertex_branch",
+            "vertex": 218,
+            "lines": 3
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          384,
+          414,
+          417,
+          418
+        ]
+      },
+      "changes": [
+        {
+          "edge": 383,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 384,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 385,
+          "before": -1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 272,
+        "wrong": 56,
+        "lines": 220,
+        "crosses": 52,
+        "unknown": 200,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          165
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107,
+          203
+        ],
+        "components": 3,
+        "local_violations": [
+          {
+            "kind": "vertex_branch",
+            "vertex": 218,
+            "lines": 3
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -2,
+      "summary_labels_present": true
+    },
+    {
+      "request": 8,
+      "seconds": 370.738,
+      "tool": "mark",
+      "progress": "Observation: Vertex 218 has three selected edges after adding 384.\nChoice: Hypothesis: retaining 418 keeps the existing continuation through vertex 234.\nAction: Remove 417 to repair the branch.\nUpdate: The last mark identified vertex 218 as the immediate repair target.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 417,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 417,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 272,
+        "wrong": 55,
+        "lines": 219,
+        "crosses": 53,
+        "unknown": 200,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          165,
+          199
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107,
+          203,
+          219
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 9,
+      "seconds": 419.821,
+      "tool": "mark",
+      "progress": "Observation: Removing 417 leaves face 199 one line short and opens the route at 219.\nChoice: Hypothesis: a route through 219, 235, 252 and 220 can satisfy faces 183 and 199 together.\nAction: Reroute those two faces and the adjacent vertices.\nUpdate: The branch at 218 is cleared.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 420,
+            "state": "line"
+          },
+          {
+            "edge": 447,
+            "state": "line"
+          },
+          {
+            "edge": 422,
+            "state": "line"
+          },
+          {
+            "edge": 419,
+            "state": "line"
+          },
+          {
+            "edge": 449,
+            "state": "cross"
+          },
+          {
+            "edge": 387,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 6,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 387,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 419,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 420,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 422,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 447,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 449,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 276,
+        "wrong": 53,
+        "lines": 221,
+        "crosses": 55,
+        "unknown": 196,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          135,
+          162,
+          165
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -2,
+      "summary_labels_present": true
+    },
+    {
+      "request": 10,
+      "seconds": 428.067,
+      "tool": "mark",
+      "progress": "Observation: Faces 165 and 135 are short, and face 154 can exchange 324 for 353.\nChoice: Hypothesis: shifting the path from vertex 170 to vertices 172 and 187 serves these clues.\nAction: Replace the vertical route and select the two missing sides of face 135.\nUpdate: The lower-right detour passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 353,
+            "state": "line"
+          },
+          {
+            "edge": 326,
+            "state": "line"
+          },
+          {
+            "edge": 299,
+            "state": "line"
+          },
+          {
+            "edge": 324,
+            "state": "cross"
+          },
+          {
+            "edge": 327,
+            "state": "cross"
+          },
+          {
+            "edge": 295,
+            "state": "cross"
+          },
+          {
+            "edge": 294,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 7,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 294,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 295,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 299,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 324,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 326,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 327,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 353,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 279,
+        "wrong": 49,
+        "lines": 220,
+        "crosses": 59,
+        "unknown": 193,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          121,
+          162
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107,
+          155,
+          156
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -4,
+      "summary_labels_present": true
+    },
+    {
+      "request": 11,
+      "seconds": 436.464,
+      "tool": "mark",
+      "progress": "Observation: Face 121 lost 294, and the new path ends at 155 and 156.\nChoice: Hypothesis: the two sides of face 122 can join those ends to the paths above.\nAction: Replace 265 with 266 and 268.\nUpdate: The prior checks allow this continuation.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 266,
+            "state": "line"
+          },
+          {
+            "edge": 268,
+            "state": "line"
+          },
+          {
+            "edge": 265,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 3,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 265,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 266,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 268,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 281,
+        "wrong": 48,
+        "lines": 221,
+        "crosses": 60,
+        "unknown": 191,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          162
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 12,
+      "seconds": 536.988,
+      "tool": "mark",
+      "progress": "Observation: Face 162 needs one more edge and faces 158 and 168 share the corner at 182.\nChoice: Hypothesis: selecting 374 can satisfy 162 while exchanging the diagonals at the neighboring clues.\nAction: Reroute at 182 and extend the new path to 213.\nUpdate: The face 122 change passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 374,
+            "state": "line"
+          },
+          {
+            "edge": 346,
+            "state": "line"
+          },
+          {
+            "edge": 375,
+            "state": "line"
+          },
+          {
+            "edge": 376,
+            "state": "cross"
+          },
+          {
+            "edge": 344,
+            "state": "cross"
+          },
+          {
+            "edge": 404,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 6,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 344,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 346,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 374,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 375,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 376,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 404,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 284,
+        "wrong": 45,
+        "lines": 221,
+        "crosses": 63,
+        "unknown": 188,
+        "unmet_clues": [
+          3,
+          22,
+          43
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107,
+          183,
+          214
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -3,
+      "summary_labels_present": true
+    },
+    {
+      "request": 13,
+      "seconds": 544.12,
+      "tool": "mark",
+      "progress": "Observation: Removing 404 leaves vertex 214 with one line and face 198 still requires two.\nChoice: Hypothesis: turning through 231 and 246 preserves face 198 and connects the open ends.\nAction: Reroute the path along the bottom edge.\nUpdate: The clue swaps near 182 were locally accepted.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 407,
+            "state": "line"
+          },
+          {
+            "edge": 439,
+            "state": "line"
+          },
+          {
+            "edge": 463,
+            "state": "line"
+          },
+          {
+            "edge": 409,
+            "state": "line"
+          },
+          {
+            "edge": 438,
+            "state": "cross"
+          },
+          {
+            "edge": 440,
+            "state": "cross"
+          },
+          {
+            "edge": 379,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 7,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 379,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 407,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 409,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 438,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 439,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 440,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 463,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 288,
+        "wrong": 44,
+        "lines": 222,
+        "crosses": 66,
+        "unknown": 184,
+        "unmet_clues": [
+          3,
+          22,
+          43
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107,
+          183,
+          199
+        ],
+        "components": 5,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 14,
+      "seconds": 552.448,
+      "tool": "mark",
+      "progress": "Observation: The changed paths leave open ends at vertices 183 and 199 near faces 147 and 153.\nChoice: Hypothesis: edges 322 and 349 can replace the upper sides of face 153 while 378 continues from 199.\nAction: Reconnect the ends and restore the neighboring clue counts.\nUpdate: The bottom-edge exchange passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 378,
+            "state": "line"
+          },
+          {
+            "edge": 322,
+            "state": "line"
+          },
+          {
+            "edge": 349,
+            "state": "line"
+          },
+          {
+            "edge": 350,
+            "state": "cross"
+          },
+          {
+            "edge": 347,
+            "state": "cross"
+          },
+          {
+            "edge": 321,
+            "state": "cross"
+          },
+          {
+            "edge": 323,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 7,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 321,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 322,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 323,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 347,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 349,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 350,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 378,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 291,
+        "wrong": 41,
+        "lines": 221,
+        "crosses": 70,
+        "unknown": 181,
+        "unmet_clues": [
+          3,
+          22,
+          43
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          107
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -3,
+      "summary_labels_present": true
+    },
+    {
+      "request": 15,
+      "seconds": 604.549,
+      "tool": "mark",
+      "progress": "Observation: Vertex 107 needs a continuation, and faces 96, 110 and 111 constrain entry through 108.\nChoice: Deduction: rerouting away from 177 forces edges 173 and 140 through faces 79 and 71.\nAction: Move the line across faces 62 and 71 and free vertex 107 for reconnection.\nUpdate: The lower-center changes remain locally valid.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 173,
+            "state": "line"
+          },
+          {
+            "edge": 140,
+            "state": "line"
+          },
+          {
+            "edge": 136,
+            "state": "line"
+          },
+          {
+            "edge": 177,
+            "state": "cross"
+          },
+          {
+            "edge": 139,
+            "state": "cross"
+          },
+          {
+            "edge": 137,
+            "state": "cross"
+          },
+          {
+            "edge": 107,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 7,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 107,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 136,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 137,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 139,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 140,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 173,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 177,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 294,
+        "wrong": 37,
+        "lines": 220,
+        "crosses": 74,
+        "unknown": 178,
+        "unmet_clues": [
+          3,
+          22,
+          43,
+          80
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          56,
+          106,
+          107
+        ],
+        "components": 5,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -4,
+      "summary_labels_present": true
+    },
+    {
+      "request": 16,
+      "seconds": 612.277,
+      "tool": "mark",
+      "progress": "Observation: Vertices 106 and 107 both have a single line and share edge 203.\nChoice: Hypothesis: joining these two ends supplies the missing line of face 80.\nAction: Select 203.\nUpdate: The reroute through face 71 was accepted.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 203,
+            "state": "line"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 203,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 295,
+        "wrong": 37,
+        "lines": 221,
+        "crosses": 74,
+        "unknown": 177,
+        "unmet_clues": [
+          3,
+          22,
+          43
+        ],
+        "open_vertices": [
+          4,
+          5,
+          19,
+          56
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 17,
+      "seconds": 658.761,
+      "tool": "mark",
+      "progress": "Observation: Faces 3 and 4 can share edge 8 while face 6 can use 43 in place of 14.\nChoice: Hypothesis: this top-row route will also supply one edge of face 22.\nAction: Select the top-row changes and remove the conflicting sides.\nUpdate: Joining 106 to 107 passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 7,
+            "state": "line"
+          },
+          {
+            "edge": 36,
+            "state": "line"
+          },
+          {
+            "edge": 12,
+            "state": "line"
+          },
+          {
+            "edge": 43,
+            "state": "line"
+          },
+          {
+            "edge": 38,
+            "state": "cross"
+          },
+          {
+            "edge": 65,
+            "state": "cross"
+          },
+          {
+            "edge": 11,
+            "state": "cross"
+          },
+          {
+            "edge": 14,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 8,
+        "violations": [
+          {
+            "kind": "face_excess",
+            "face": 5,
+            "required": 2,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 22,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 24,
+            "lines": 3
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          9,
+          10,
+          12,
+          16,
+          40,
+          42,
+          43,
+          45,
+          46,
+          47
+        ]
+      },
+      "changes": [
+        {
+          "edge": 7,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 11,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 12,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 14,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 36,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 38,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 43,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 65,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 43,
+        "lines": 221,
+        "crosses": 76,
+        "unknown": 175,
+        "unmet_clues": [
+          5,
+          43
+        ],
+        "open_vertices": [
+          21,
+          36,
+          52,
+          56
+        ],
+        "components": 3,
+        "local_violations": [
+          {
+            "kind": "face_excess",
+            "face": 5,
+            "required": 2,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 22,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 24,
+            "lines": 3
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 6,
+      "summary_labels_present": true
+    },
+    {
+      "request": 18,
+      "seconds": 665.942,
+      "tool": "mark",
+      "progress": "Observation: Face 5 has three lines, and vertices 22 and 24 branch.\nChoice: Deduction under this route: 40 and 46 conflict with the new selected edges.\nAction: Remove 40 and 46 to clear the reported violations.\nUpdate: The feedback identifies these immediate repairs.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 40,
+            "state": "cross"
+          },
+          {
+            "edge": 46,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 2,
+        "violations": [
+          {
+            "kind": "vertex_dead_end",
+            "vertex": 40
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          46,
+          71,
+          74
+        ]
+      },
+      "changes": [
+        {
+          "edge": 40,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 46,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 43,
+        "lines": 219,
+        "crosses": 78,
+        "unknown": 175,
+        "unmet_clues": [
+          22,
+          43
+        ],
+        "open_vertices": [
+          36,
+          40,
+          52,
+          56
+        ],
+        "components": 4,
+        "local_violations": [
+          {
+            "kind": "vertex_dead_end",
+            "vertex": 40
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": true
+    },
+    {
+      "request": 19,
+      "seconds": 672.999,
+      "tool": "mark",
+      "progress": "Observation: Vertex 40 has only edge 74 and its previous continuation is crossed.\nChoice: Deduction under this route: edge 71 completes vertex 40 and face 22.\nAction: Select edge 71.\nUpdate: Repair feedback moved the target to vertex 40.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 71,
+            "state": "line"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [
+          {
+            "kind": "vertex_branch",
+            "vertex": 39,
+            "lines": 3
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          44,
+          69,
+          71,
+          72,
+          73
+        ]
+      },
+      "changes": [
+        {
+          "edge": 71,
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 44,
+        "lines": 220,
+        "crosses": 77,
+        "unknown": 175,
+        "unmet_clues": [
+          43
+        ],
+        "open_vertices": [
+          36,
+          52,
+          56
+        ],
+        "components": 3,
+        "local_violations": [
+          {
+            "kind": "vertex_branch",
+            "vertex": 39,
+            "lines": 3
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 20,
+      "seconds": 707.298,
+      "tool": "mark",
+      "progress": "Observation: The new edge 71 branches at vertex 39 alongside 69 and 72.\nChoice: Hypothesis: retaining 72 lets face 40 continue through vertex 55.\nAction: Cross 69 to remove the immediate branch.\nUpdate: The move to 71 resolved the dead end at 40.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 69,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [
+          {
+            "kind": "vertex_dead_end",
+            "vertex": 38
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          67,
+          69,
+          70
+        ]
+      },
+      "changes": [
+        {
+          "edge": 69,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 43,
+        "lines": 219,
+        "crosses": 78,
+        "unknown": 175,
+        "unmet_clues": [
+          40,
+          43
+        ],
+        "open_vertices": [
+          36,
+          38,
+          52,
+          56
+        ],
+        "components": 4,
+        "local_violations": [
+          {
+            "kind": "vertex_dead_end",
+            "vertex": 38
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 21,
+      "seconds": 713.728,
+      "tool": "mark",
+      "progress": "Observation: Vertex 38 has edge 70 with both other incident edges crossed.\nChoice: Deduction under the current choice: 67 is its available replacement for 69.\nAction: Select 67.\nUpdate: The feedback isolates this dead end.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 67,
+            "state": "line"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [
+          {
+            "kind": "face_excess",
+            "face": 34,
+            "required": 3,
+            "lines": 4
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 37,
+            "lines": 3
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          41,
+          64,
+          67,
+          68,
+          70,
+          100
+        ]
+      },
+      "changes": [
+        {
+          "edge": 67,
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 42,
+        "lines": 220,
+        "crosses": 77,
+        "unknown": 175,
+        "unmet_clues": [
+          34,
+          40,
+          43
+        ],
+        "open_vertices": [
+          36,
+          52,
+          56
+        ],
+        "components": 4,
+        "local_violations": [
+          {
+            "kind": "face_excess",
+            "face": 34,
+            "required": 3,
+            "lines": 4
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 37,
+            "lines": 3
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 22,
+      "seconds": 732.694,
+      "tool": "mark",
+      "progress": "Observation: Edge 67 has made face 34 overfull and vertex 37 branch.\nChoice: Hypothesis: keeping 64 and removing 68 resolves both constraints with one change.\nAction: Cross 68.\nUpdate: The reported face and vertex share 68.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 68,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 68,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 297,
+        "wrong": 41,
+        "lines": 219,
+        "crosses": 78,
+        "unknown": 175,
+        "unmet_clues": [
+          40,
+          43
+        ],
+        "open_vertices": [
+          36,
+          52,
+          53,
+          56
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 23,
+      "seconds": 742.163,
+      "tool": "mark",
+      "progress": "Observation: Vertex 53 needs a continuation and face 43 still needs one line.\nChoice: Hypothesis: using 97 lets face 24 retain 65, with face 32 using 92 instead of 94.\nAction: Shift the left-hand route across faces 24, 32 and 43.\nUpdate: Removing 68 cleared both violations at face 34.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 65,
+            "state": "line"
+          },
+          {
+            "edge": 97,
+            "state": "line"
+          },
+          {
+            "edge": 92,
+            "state": "line"
+          },
+          {
+            "edge": 96,
+            "state": "cross"
+          },
+          {
+            "edge": 94,
+            "state": "cross"
+          },
+          {
+            "edge": 93,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 6,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 65,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 92,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 93,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 94,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 96,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 97,
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 298,
+        "wrong": 36,
+        "lines": 219,
+        "crosses": 79,
+        "unknown": 174,
+        "unmet_clues": [
+          40
+        ],
+        "open_vertices": [
+          56,
+          65
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -5,
+      "summary_labels_present": true
+    },
+    {
+      "request": 24,
+      "seconds": 755.284,
+      "tool": "mark",
+      "progress": "Observation: Face 40 is one short and a line through 132 reaches the shared corner with face 60.\nChoice: Hypothesis: exchanging 133 for 131 keeps face 58 satisfied while 106 continues from 72.\nAction: Reroute the three adjacent paths.\nUpdate: The shift through face 43 passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 132,
+            "state": "line"
+          },
+          {
+            "edge": 131,
+            "state": "line"
+          },
+          {
+            "edge": 106,
+            "state": "line"
+          },
+          {
+            "edge": 133,
+            "state": "cross"
+          },
+          {
+            "edge": 130,
+            "state": "cross"
+          },
+          {
+            "edge": 134,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 6,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 106,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 130,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 131,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 132,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 133,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 134,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 298,
+        "wrong": 30,
+        "lines": 219,
+        "crosses": 79,
+        "unknown": 174,
+        "unmet_clues": [],
+        "open_vertices": [
+          65,
+          85
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -6,
+      "summary_labels_present": true
+    },
+    {
+      "request": 25,
+      "seconds": 768.796,
+      "tool": "mark",
+      "progress": "Observation: The changes leave open ends at 65 and 85 beside faces 64, 77 and 85.\nChoice: Hypothesis: connecting 85 through 84 and 81 through 82 preserves all three counts.\nAction: Shift the lines onto 163, 164, 159 and 157.\nUpdate: The latest center changes passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 163,
+            "state": "line"
+          },
+          {
+            "edge": 164,
+            "state": "line"
+          },
+          {
+            "edge": 159,
+            "state": "line"
+          },
+          {
+            "edge": 157,
+            "state": "line"
+          },
+          {
+            "edge": 162,
+            "state": "cross"
+          },
+          {
+            "edge": 123,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 6,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 123,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 157,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 159,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 162,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 163,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 164,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 301,
+        "wrong": 27,
+        "lines": 221,
+        "crosses": 80,
+        "unknown": 171,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 5,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -3,
+      "summary_labels_present": true
+    },
+    {
+      "request": 26,
+      "seconds": 777.015,
+      "tool": "submit",
+      "progress": "Observation: The outstanding clue deficits and visible open ends have received repairs.",
+      "arguments": {},
+      "result": {
+        "ok": true,
+        "success": false,
+        "repair_required": false,
+        "repair_edges": [],
+        "violations": []
+      },
+      "changes": [],
+      "metrics": {
+        "assigned": 301,
+        "wrong": 27,
+        "lines": 221,
+        "crosses": 80,
+        "unknown": 171,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 5,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": false
+    },
+    {
+      "request": 27,
+      "seconds": 884.466,
+      "tool": "mark",
+      "progress": "Observation: Tracing the lower edge shows a separate circuit through vertices 214, 215 and 232.\nChoice: Hypothesis: exchanging 410 for 412 can join it to the path through 199 without changing face 188's count.\nAction: Reconnect the two circuits across faces 174 and 188.\nUpdate: The failed submission calls for checking connectivity.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 412,
+            "state": "line"
+          },
+          {
+            "edge": 379,
+            "state": "line"
+          },
+          {
+            "edge": 410,
+            "state": "cross"
+          },
+          {
+            "edge": 378,
+            "state": "cross"
+          },
+          {
+            "edge": 380,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 5,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 378,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 379,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 380,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 410,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 412,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 302,
+        "wrong": 23,
+        "lines": 220,
+        "crosses": 82,
+        "unknown": 170,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -4,
+      "summary_labels_present": true
+    },
+    {
+      "request": 28,
+      "seconds": 939.182,
+      "tool": "mark",
+      "progress": "Observation: The circuit through 36 and 52 is closed, and face 10 admits a second two-edge boundary route.\nChoice: Hypothesis: using 31 and 33 can bring the outer path to 19 from the other side.\nAction: Swap the upper-left boundary route to start joining the isolated circuits.\nUpdate: The lower-edge reconnection passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 31,
+            "state": "line"
+          },
+          {
+            "edge": 33,
+            "state": "line"
+          },
+          {
+            "edge": 34,
+            "state": "line"
+          },
+          {
+            "edge": 5,
+            "state": "line"
+          },
+          {
+            "edge": 0,
+            "state": "cross"
+          },
+          {
+            "edge": 1,
+            "state": "cross"
+          },
+          {
+            "edge": 2,
+            "state": "cross"
+          },
+          {
+            "edge": 4,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 8,
+        "violations": [
+          {
+            "kind": "face_excess",
+            "face": 3,
+            "required": 3,
+            "lines": 4
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 4,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 19,
+            "lines": 3
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          5,
+          6,
+          7,
+          8,
+          34,
+          36,
+          37
+        ]
+      },
+      "changes": [
+        {
+          "edge": 0,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 1,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 2,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 4,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 5,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 31,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 33,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 34,
+          "before": -1,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 306,
+        "wrong": 19,
+        "lines": 220,
+        "crosses": 86,
+        "unknown": 166,
+        "unmet_clues": [
+          3
+        ],
+        "open_vertices": [],
+        "components": 4,
+        "local_violations": [
+          {
+            "kind": "face_excess",
+            "face": 3,
+            "required": 3,
+            "lines": 4
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 4,
+            "lines": 3
+          },
+          {
+            "kind": "vertex_branch",
+            "vertex": 19,
+            "lines": 3
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -4,
+      "summary_labels_present": true
+    },
+    {
+      "request": 29,
+      "seconds": 949.184,
+      "tool": "mark",
+      "progress": "Observation: Face 3 is overfull and the new lines branch at vertices 4 and 19.\nChoice: Deduction under the new route: 7 and 36 can be removed while preserving the three sides of face 3.\nAction: Cross 7 and 36.\nUpdate: The feedback identifies both conflicts in the upper-left exchange.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 7,
+            "state": "cross"
+          },
+          {
+            "edge": 36,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 2,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 7,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 36,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 306,
+        "wrong": 17,
+        "lines": 218,
+        "crosses": 88,
+        "unknown": 166,
+        "unmet_clues": [
+          4,
+          24
+        ],
+        "open_vertices": [
+          5,
+          20
+        ],
+        "components": 4,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -2,
+      "summary_labels_present": true
+    },
+    {
+      "request": 30,
+      "seconds": 956.516,
+      "tool": "mark",
+      "progress": "Observation: Face 24 can replace 36 with 39, and face 4 now requires 10.\nChoice: Hypothesis: edges 39 and 41 join the small circuit to the rerouted outer path.\nAction: Reconnect through 36 and 37 and take the upper path through 7.\nUpdate: The earlier branches are clear.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 10,
+            "state": "line"
+          },
+          {
+            "edge": 39,
+            "state": "line"
+          },
+          {
+            "edge": 41,
+            "state": "line"
+          },
+          {
+            "edge": 11,
+            "state": "line"
+          },
+          {
+            "edge": 14,
+            "state": "line"
+          },
+          {
+            "edge": 64,
+            "state": "cross"
+          },
+          {
+            "edge": 12,
+            "state": "cross"
+          },
+          {
+            "edge": 42,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 8,
+        "violations": [
+          {
+            "kind": "face_excess",
+            "face": 6,
+            "required": 1,
+            "lines": 2
+          }
+        ],
+        "repair_required": true,
+        "repair_edges": [
+          13,
+          14,
+          16,
+          43
+        ]
+      },
+      "changes": [
+        {
+          "edge": 10,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 11,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 12,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 14,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 39,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 41,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 42,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 64,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 308,
+        "wrong": 11,
+        "lines": 220,
+        "crosses": 88,
+        "unknown": 164,
+        "unmet_clues": [
+          6
+        ],
+        "open_vertices": [],
+        "components": 3,
+        "local_violations": [
+          {
+            "kind": "face_excess",
+            "face": 6,
+            "required": 1,
+            "lines": 2
+          }
+        ],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -6,
+      "summary_labels_present": true
+    },
+    {
+      "request": 31,
+      "seconds": 975.892,
+      "tool": "mark",
+      "progress": "Observation: Face 6 has both 14 and 43 selected for a clue of one.\nChoice: Deduction under the new route: 14 occupies its only line.\nAction: Cross 43.\nUpdate: Only face 6 is flagged.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 43,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 1,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 43,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 308,
+        "wrong": 10,
+        "lines": 219,
+        "crosses": 89,
+        "unknown": 164,
+        "unmet_clues": [
+          22
+        ],
+        "open_vertices": [
+          23,
+          24
+        ],
+        "components": 3,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -1,
+      "summary_labels_present": true
+    },
+    {
+      "request": 32,
+      "seconds": 1012.32,
+      "tool": "mark",
+      "progress": "Observation: Vertices 23 and 24 each need one continuation and face 22 needs two lines.\nChoice: Hypothesis: using both vertical sides can join the circuit through vertex 39 to the outer route.\nAction: Exchange 71 for 44 and 46.\nUpdate: Removing 43 restored the local constraints.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 44,
+            "state": "line"
+          },
+          {
+            "edge": 46,
+            "state": "line"
+          },
+          {
+            "edge": 71,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 3,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 44,
+          "before": -1,
+          "after": 1
+        },
+        {
+          "edge": 46,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 71,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "metrics": {
+        "assigned": 309,
+        "wrong": 8,
+        "lines": 220,
+        "crosses": 89,
+        "unknown": 163,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 2,
+        "local_violations": [],
+        "solution_lines_exact": false,
+        "valid_loop": false
+      },
+      "wrong_delta": -2,
+      "summary_labels_present": true
+    },
+    {
+      "request": 33,
+      "seconds": 1159.987,
+      "tool": "mark",
+      "progress": "Observation: Two traced circuits run along opposite sides of face 123, whose clue is two.\nChoice: Hypothesis: taking its horizontal sides joins those circuits, and the triangle pair above can preserve face 101.\nAction: Swap the sides of 123 and exchange the adjacent boundary lines at 80 and 97.\nUpdate: The previous upper reconnection passed local checks.",
+      "arguments": {
+        "updates": [
+          {
+            "edge": 243,
+            "state": "line"
+          },
+          {
+            "edge": 274,
+            "state": "line"
+          },
+          {
+            "edge": 155,
+            "state": "line"
+          },
+          {
+            "edge": 158,
+            "state": "line"
+          },
+          {
+            "edge": 244,
+            "state": "cross"
+          },
+          {
+            "edge": 246,
+            "state": "cross"
+          },
+          {
+            "edge": 154,
+            "state": "cross"
+          },
+          {
+            "edge": 185,
+            "state": "cross"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "applied": 8,
+        "violations": [],
+        "repair_required": false,
+        "repair_edges": []
+      },
+      "changes": [
+        {
+          "edge": 154,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 155,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 158,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 185,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 243,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "edge": 244,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 246,
+          "before": 1,
+          "after": 0
+        },
+        {
+          "edge": 274,
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "metrics": {
+        "assigned": 309,
+        "wrong": 0,
+        "lines": 220,
+        "crosses": 89,
+        "unknown": 163,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 1,
+        "local_violations": [],
+        "solution_lines_exact": true,
+        "valid_loop": true
+      },
+      "wrong_delta": -8,
+      "summary_labels_present": true
+    },
+    {
+      "request": 34,
+      "seconds": 1168.188,
+      "tool": "submit",
+      "progress": "Observation: The face 123 exchange connected the last separately traced circuit.",
+      "arguments": {},
+      "result": {
+        "ok": true,
+        "success": true,
+        "repair_required": false,
+        "repair_edges": [],
+        "violations": []
+      },
+      "changes": [],
+      "metrics": {
+        "assigned": 309,
+        "wrong": 0,
+        "lines": 220,
+        "crosses": 89,
+        "unknown": 163,
+        "unmet_clues": [],
+        "open_vertices": [],
+        "components": 1,
+        "local_violations": [],
+        "solution_lines_exact": true,
+        "valid_loop": true
+      },
+      "wrong_delta": 0,
+      "summary_labels_present": false
+    }
+  ],
+  "tool_counts": {
+    "mark": 27,
+    "submit": 3,
+    "checkpoint": 1,
+    "restore": 2,
+    "observe": 1
+  },
+  "local_error_responses": 8,
+  "rejected_requests": 0,
+  "repeat_edit_edges": 11,
+  "repeated_edits": 11,
+  "mark_edits": 116,
+  "restore_edits": 438,
+  "first_all_clues_satisfied": 24,
+  "repair_episodes": [
+    {
+      "from_request": 7,
+      "cleared_at": 8
+    },
+    {
+      "from_request": 17,
+      "cleared_at": 22
+    },
+    {
+      "from_request": 28,
+      "cleared_at": 29
+    },
+    {
+      "from_request": 30,
+      "cleared_at": 31
+    }
+  ],
+  "incomplete_summaries": [
+    26,
+    34
+  ],
+  "input_sha256": "1903d97d5517b5c948172e907ebf885b4c520042584a41ed754ecd9d6b44bbea",
+  "instructions_sha256": "b278bde6741cc72190b72eda9552ec81379ccb57c5f4bb76af00407321f22820"
+}

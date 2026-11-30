@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "models": ["gpt-6.2-astra", "gpt-6.2-sol"],
+  "reasoning_effort": "low",
+  "execution": "fresh native subagents; explicit spawn model and reasoning_effort overrides",
+  "budget_per_participant": {"seconds": 2700, "environment_requests": 159, "max_edges_per_mark": 8},
+  "baseline": "propagation-comparison-r1",
+  "earlier_baseline": "strategy-comparison-r1",
+  "changed_conditions": ["high to low reasoning effort", "public action records expanded to include checkable basis, assumptions, and revisions without a sentence or character cap"],
+  "unchanged_conditions": ["same initial partial board", "same full-view input", "same empty notes and supplied checkpoint", "incremental feedback and repair-first restrictions", "local forced lines and crosses before switching regions, instruction-only"],
+  "prior_history_provided": false,
+  "generation_tokens_measured": false,
+  "records": "Public task-facing explanation written before each action; no reconstruction of hidden deliberation or missing records",
+  "access": "Own public session directory and fixed environment adapter execution only; no computational solving, source inspection, external information, or other participant files",
+  "interventions": [
+    {
+      "cause": "Sol asked whether compact read-only formatting of its large public JSON file is allowed",
+      "recipients": ["astra", "sol"],
+      "identical_message": "Yes. Read-only JSON parsing and compact formatting of your own public files is allowed: select existing face/vertex/edge entries or fields and print their stored values. No derived counts, graph traversal, deduction, search for moves, or calculated state updates. This clarification is being sent identically to both participants; original limits unchanged."
+    },
+    {
+      "cause": "Sol asked for remaining wall-clock time",
+      "recipients": ["sol"],
+      "message": "Timing only: latest check was 1,239.4 seconds elapsed, leaving about 1,460.6 seconds (24 minutes 21 seconds) of your original 45-minute limit. You had used 42 of 159 requests. Continue independently within the unchanged limits; no puzzle hints or evaluation information supplied."
+    },
+    {
+      "cause": "No new Sol environment action for about nine minutes; check for operational blocking",
+      "recipients": ["sol"],
+      "message": "Operational check only: no environment request has been recorded since request42, about9 minutes ago. Are you actively working on the next action, or blocked on a tool/permission/parent response? Your timing question was answered: at elapsed1239.4s, 1460.6s remained. Original45-minute limit remains; this is not a solving hint or request to change strategy.",
+      "participant_reply": "Actively working, request 43 now sent and 44 incoming. I worked through the upper-right contradiction manually and have a viable replacement branch to propagate with the remaining time."
+    },
+    {
+      "cause": "Sol estimated two minutes remaining; correct it using the original session clock",
+      "recipients": ["sol"],
+      "message": "Timing correction only: latest session clock check was 2,412.6 seconds elapsed, leaving 287.4 seconds (4 minutes 47 seconds) of the ORIGINAL 2,700-second budget. You have used 74 of 159 requests. Continue independently; stop at the original limit, with no extension. No puzzle evaluation or hints are being supplied."
+    }
+  ]
+}
